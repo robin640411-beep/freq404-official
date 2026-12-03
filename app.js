@@ -17,27 +17,158 @@
     const heroImg = document.getElementById("heroBgImg");
     if (!heroImg) return;
     heroImg.src = DATA.band.hero_image;
-    document.getElementById("heroTagline").textContent = DATA.band.tagline;
-    document.getElementById("heroSubtitle").textContent = DATA.band.subtitle;
+    const tagEl = document.getElementById("heroTagline");
+    if (tagEl) tagEl.textContent = DATA.band.tagline;
+    const subEl = document.getElementById("heroSubtitle");
+    if (subEl) subEl.textContent = DATA.band.subtitle;
 
-    const totalDailyPages = DATA.daily.reduce((sum, e) => sum + e.page_count, 0);
-    const stats = [
-      { num: `001–00${DATA.hyakumonogatari.published_count}`, label: `百物語已顯字（共 ${DATA.hyakumonogatari.total_chapter_count} 篇）` },
-      { num: `${DATA.hyakumonogatari.total_story_count} 則`, label: "神秘事件簿完整順序檔案" },
-      { num: `${DATA.daily.length} 話`, label: `404 日常篇（共 ${totalDailyPages} 頁群聊）` },
-      { num: `${DATA.music.tracks.length} 首+`, label: "SUNO 原創樂曲串流" },
-    ];
-    document.getElementById("heroStats").innerHTML = stats
-      .map(
-        (s) => `
-        <div class="stat-card">
-          <div class="stat-num">${s.num}</div>
-          <div class="stat-label">${s.label}</div>
-        </div>`
-      )
-      .join("");
+    const statsEl = document.getElementById("heroStats");
+    if (statsEl) {
+      const totalDailyPages = DATA.daily.reduce((sum, e) => sum + e.page_count, 0);
+      const stats = [
+        { num: `001–00${DATA.hyakumonogatari.published_count}`, label: `百物語已顯字（共 ${DATA.hyakumonogatari.total_chapter_count} 篇）` },
+        { num: `${DATA.hyakumonogatari.total_story_count} 則`, label: "神秘事件簿完整順序檔案" },
+        { num: `${DATA.daily.length} 話`, label: `404 日常篇（共 ${totalDailyPages} 頁群聊）` },
+        { num: `${DATA.music.tracks.length} 首`, label: "SUNO 原創樂曲串流" },
+      ];
+      statsEl.innerHTML = stats
+        .map(
+          (s) => `
+          <div class="stat-card">
+            <div class="stat-num">${s.num}</div>
+            <div class="stat-label">${s.label}</div>
+          </div>`
+        )
+        .join("");
+    }
 
     initHeroWave();
+  }
+
+  /* ---------- Home Page: Latest Hyakumonogatari + Latest Daily ---------- */
+  function renderHomeLatest() {
+    const grid = document.getElementById("latestGrid");
+    if (!grid) return;
+
+    const H = DATA.hyakumonogatari;
+    const latestHyakuIdx = H.ordered_chapters.length - 1;
+    const latestHyaku = H.ordered_chapters[latestHyakuIdx];
+    const latestStory = H.stories.find((s) => s.number === latestHyaku.story_number);
+
+    const latestDailyIdx = DATA.daily.length - 1;
+    const latestDaily = DATA.daily[latestDailyIdx];
+
+    grid.innerHTML = `
+      <article class="latest-card latest-hyaku">
+        <div class="latest-cover" id="openLatestHyakuCover">
+          <img src="${latestHyaku.cover}" alt="${latestHyaku.story_code} ${latestStory ? latestStory.title : ""}" />
+          <span class="latest-pill crimson">最新百物語 · ${latestHyaku.stage_label}</span>
+        </div>
+        <div class="latest-content">
+          <div class="latest-code">${latestHyaku.story_code} · 共 ${latestHyaku.page_count} 頁群聊 · ${latestHyaku.photos.length} 張異常照</div>
+          <h3 class="latest-title">${latestStory ? latestStory.title : latestHyaku.story_code}</h3>
+          <p class="latest-summary">${latestHyaku.summary || (latestStory ? latestStory.summary : "")}</p>
+          <div class="latest-actions">
+            <button type="button" class="btn btn-crimson btn-sm" id="openLatestHyakuBtn">立即閱讀最新篇 →</button>
+            <a href="hyakumonogatari.html" class="btn btn-secondary btn-sm">全部百物語（001→100）</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="latest-card latest-daily">
+        <div class="latest-cover" id="openLatestDailyCover">
+          <img src="${latestDaily.cover}" alt="日常 ${latestDaily.number} ${latestDaily.title}" />
+          <span class="latest-pill amber">最新日常 · DAILY #${latestDaily.number}</span>
+        </div>
+        <div class="latest-content">
+          <div class="latest-code">DAILY #${latestDaily.number}${latestDaily.is_prologue ? "（百物語序章）" : ""} · 共 ${latestDaily.page_count} 頁群聊</div>
+          <h3 class="latest-title">${latestDaily.title}</h3>
+          <p class="latest-summary">${latestDaily.premise}</p>
+          <div class="latest-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="openLatestDailyBtn">立即閱讀最新日常 →</button>
+            <a href="daily.html" class="btn btn-secondary btn-sm">全部日常（001–009）</a>
+          </div>
+        </div>
+      </article>
+    `;
+
+    const openHyaku = () => openHyakuReader(latestHyakuIdx);
+    const openDaily = () => openDailyReader(latestDailyIdx);
+    document.getElementById("openLatestHyakuCover")?.addEventListener("click", openHyaku);
+    document.getElementById("openLatestHyakuBtn")?.addEventListener("click", openHyaku);
+    document.getElementById("openLatestDailyCover")?.addEventListener("click", openDaily);
+    document.getElementById("openLatestDailyBtn")?.addEventListener("click", openDaily);
+  }
+
+  /* ---------- Home Page: Random SUNO Track Spotlight ---------- */
+  let currentSunoIdx = -1;
+  function renderRandomSuno(forceDifferent = false) {
+    const box = document.getElementById("randomSunoCard");
+    if (!box) return;
+    const tracks = DATA.music.tracks || [];
+    if (!tracks.length) return;
+
+    let nextIdx = Math.floor(Math.random() * tracks.length);
+    if (forceDifferent && tracks.length > 1) {
+      while (nextIdx === currentSunoIdx) {
+        nextIdx = Math.floor(Math.random() * tracks.length);
+      }
+    }
+    currentSunoIdx = nextIdx;
+    const t = tracks[currentSunoIdx];
+
+    box.innerHTML = `
+      <a class="suno-cover-box" href="${t.song_url || DATA.music.profile_url}" target="_blank" rel="noopener noreferrer">
+        <img src="${t.cover}" alt="《${t.title}》歌曲封面" />
+        <span class="suno-cover-badge">TRACK ${t.no} / ${tracks.length}</span>
+      </a>
+      <div class="suno-player-panel">
+        <div class="suno-song-header">
+          <div>
+            <span class="mono-badge">SUNO · @robin640411</span>
+            <h3 class="suno-song-title">《${t.title}》</h3>
+            <p class="suno-song-tags">${t.mood}</p>
+          </div>
+        </div>
+        <div class="suno-embed-wrap">
+          <iframe src="${t.embed_url}" title="SUNO 播放：${t.title}" loading="lazy" allow="autoplay; encrypted-media"></iframe>
+        </div>
+        <div class="suno-card-actions">
+          <button type="button" class="btn btn-suno btn-sm" id="btnShuffleSuno">🎲 換一首隨機歌曲</button>
+          <a class="btn btn-secondary btn-sm" href="${t.song_url || DATA.music.profile_url}" target="_blank" rel="noopener noreferrer">在 SUNO 開啟此曲 ↗</a>
+          <a class="btn btn-secondary btn-sm" href="${DATA.music.profile_url}" target="_blank" rel="noopener noreferrer">全部 ${tracks.length} 首作品 ↗</a>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("btnShuffleSuno")?.addEventListener("click", () => {
+      renderRandomSuno(true);
+    });
+  }
+
+  /* ---------- Home Page: Clean 4-Member Showcase ---------- */
+  function renderHomeMembers() {
+    const grid = document.getElementById("homeMemberGrid");
+    if (!grid) return;
+
+    grid.innerHTML = DATA.members
+      .map(
+        (m) => `
+      <a class="home-member-card" href="members.html#${m.id}" style="--m-accent:${m.accent}">
+        <div class="home-member-photo">
+          <img src="${m.images.portrait}" alt="${m.name}（${m.real_name}）" loading="lazy" />
+        </div>
+        <div class="home-member-body">
+          <div class="home-member-name">
+            <span>${m.name}</span>
+            <span class="home-member-real">${m.real_name}</span>
+          </div>
+          <div class="home-member-role">${m.roles.slice(0, 2).join(" / ")} · ${m.grade}</div>
+          <p class="home-member-quote">${m.quote}</p>
+        </div>
+      </a>`
+      )
+      .join("");
   }
 
   function initHeroWave() {
@@ -81,7 +212,8 @@
   }
 
   /* ---------- Members ---------- */
-  let activeMemberId = DATA.members[0].id;
+  const hashMember = (window.location.hash || "").replace("#", "");
+  let activeMemberId = DATA.members.some((m) => m.id === hashMember) ? hashMember : DATA.members[0].id;
   let activeVisualKey = "portrait";
 
   const VISUAL_LABELS = [
@@ -871,6 +1003,9 @@
   }
 
   renderHero();
+  renderHomeLatest();
+  renderRandomSuno(false);
+  renderHomeMembers();
   renderMembers();
   renderRelationshipsAndRoutine();
   renderDaily();

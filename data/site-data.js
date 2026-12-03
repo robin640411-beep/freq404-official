@@ -5452,57 +5452,228 @@ window.FREQ404_DATA = {
     "tracks": [
       {
         "no": "01",
-        "title": "秋天的雪",
-        "mood": "City Pop · 旋律系",
-        "note": "秋雪代表意象・清亮吉他與夜風旋律"
+        "id": "7ace5962-1f37-4773-a429-d541e09c8496",
+        "title": "消失的她 (Remastered)",
+        "cover": "https://cdn2.suno.ai/cdd89a02-b106-4aac-92df-dc5be6b98718.jpeg",
+        "mood": "Female Vocals, Female Rap, Soprano Opera Lead, Math Rock…",
+        "song_url": "https://suno.com/song/7ace5962-1f37-4773-a429-d541e09c8496",
+        "embed_url": "https://suno.com/embed/7ace5962-1f37-4773-a429-d541e09c8496"
       },
       {
         "no": "02",
-        "title": "冬天的月",
-        "mood": "抒情 · 低音線條",
-        "note": "冬月代表意象・沉穩貝斯與冬夜月光"
+        "id": "0b273a2a-a189-45d7-816a-0bf6f32d3bfd",
+        "title": "I FEEL GOOD (Remastered)",
+        "cover": "https://cdn2.suno.ai/0b273a2a-a189-45d7-816a-0bf6f32d3bfd_5ca6d5a0.jpeg",
+        "mood": "City Pop, Math Pop, Jazz-hop",
+        "song_url": "https://suno.com/song/0b273a2a-a189-45d7-816a-0bf6f32d3bfd",
+        "embed_url": "https://suno.com/embed/0b273a2a-a189-45d7-816a-0bf6f32d3bfd"
       },
       {
         "no": "03",
-        "title": "光影之間",
-        "mood": "Dreamy · 和聲色彩",
-        "note": "春花延伸和弦與午後光線感"
+        "id": "14900099-d19e-4411-9f33-28e4666f4181",
+        "title": "2B鉛筆之戰 (Remastered)",
+        "cover": "https://cdn2.suno.ai/14900099-d19e-4411-9f33-28e4666f4181_d0acddc1.jpeg",
+        "mood": "Symphonic Math Rock, J-Rock, Orchestral Rock, Military Ma…",
+        "song_url": "https://suno.com/song/14900099-d19e-4411-9f33-28e4666f4181",
+        "embed_url": "https://suno.com/embed/14900099-d19e-4411-9f33-28e4666f4181"
       },
       {
         "no": "04",
-        "title": "聖誕限定",
-        "mood": "冬日企劃 · 28鏡MV",
-        "note": "對應聖誕28鏡視覺企劃主題曲"
+        "id": "6e590dcd-bceb-4cfd-831c-3eb078e109da",
+        "title": "奶奶的小星星",
+        "cover": "https://cdn2.suno.ai/6e590dcd-bceb-4cfd-831c-3eb078e109da_592cf5e3.jpeg",
+        "mood": "Lullaby, City Pop, Soft Jazz, Girl Band, Children's Choir…",
+        "song_url": "https://suno.com/song/6e590dcd-bceb-4cfd-831c-3eb078e109da",
+        "embed_url": "https://suno.com/embed/6e590dcd-bceb-4cfd-831c-3eb078e109da"
       },
       {
         "no": "05",
-        "title": "高嶺之花",
-        "mood": "華麗 · 樂團編制",
-        "note": "張力滿載的主副歌動態與三重和聲"
+        "id": "9c68f30b-351c-46f2-b32f-d3d4955fcc40",
+        "title": "阿姨洗鐵路",
+        "cover": "https://cdn2.suno.ai/9c68f30b-351c-46f2-b32f-d3d4955fcc40_3621a314.jpeg",
+        "mood": "Math Pop × City Pop, bright playful romantic Mandarin fem…",
+        "song_url": "https://suno.com/song/9c68f30b-351c-46f2-b32f-d3d4955fcc40",
+        "embed_url": "https://suno.com/embed/9c68f30b-351c-46f2-b32f-d3d4955fcc40"
       },
       {
         "no": "06",
-        "title": "我喜歡你",
-        "mood": "青春告白 · 直球節奏",
-        "note": "輕快推進的鼓點與清爽副歌"
+        "id": "69fc7656-bc0a-40e4-8bd8-702763ed4e48",
+        "title": "聖誕限定",
+        "cover": "https://cdn2.suno.ai/69fc7656-bc0a-40e4-8bd8-702763ed4e48_c6f448b7.jpeg",
+        "mood": "Shibuya-kei J-Pop, Kawaii Jazz Fusion",
+        "song_url": "https://suno.com/song/69fc7656-bc0a-40e4-8bd8-702763ed4e48",
+        "embed_url": "https://suno.com/embed/69fc7656-bc0a-40e4-8bd8-702763ed4e48"
       },
       {
         "no": "07",
-        "title": "千年的詠嘆調",
-        "mood": "戲劇 · 交響跨界",
-        "note": "宏大氛圍與情緒層次編曲"
+        "id": "d7ba9e9f-6d90-488b-85cb-d4bdc0be8f0d",
+        "title": "光影之間",
+        "cover": "https://cdn2.suno.ai/d7ba9e9f-6d90-488b-85cb-d4bdc0be8f0d_447b66cb.jpeg",
+        "mood": "Chamber Soul with Impressionist Pop, 92 BPM, spacious ref…",
+        "song_url": "https://suno.com/song/d7ba9e9f-6d90-488b-85cb-d4bdc0be8f0d",
+        "embed_url": "https://suno.com/embed/d7ba9e9f-6d90-488b-85cb-d4bdc0be8f0d"
       },
       {
         "no": "08",
-        "title": "豪情萬丈",
-        "mood": "東方搖滾 · 高能量",
-        "note": "爽快律動與高能量演奏"
+        "id": "343fa59c-3782-4dce-82b6-b5054fded35e",
+        "title": "高嶺之花",
+        "cover": "https://cdn2.suno.ai/343fa59c-3782-4dce-82b6-b5054fded35e_b99fbabc.jpeg",
+        "mood": "Ballad with folk R&B phrasing; premium audiophile studio…",
+        "song_url": "https://suno.com/song/343fa59c-3782-4dce-82b6-b5054fded35e",
+        "embed_url": "https://suno.com/embed/343fa59c-3782-4dce-82b6-b5054fded35e"
       },
       {
         "no": "09",
+        "id": "a17eb6f8-f56b-45ac-90ac-d89f08b427cd",
         "title": "白馬王子救救我",
-        "mood": "俏皮 · 流行搖滾",
-        "note": "活潑節奏與趣味反差感"
+        "cover": "https://cdn2.suno.ai/a17eb6f8-f56b-45ac-90ac-d89f08b427cd_dcc51632.jpeg",
+        "mood": "Spanish paso doble with flamenco pop and sophisti-pop, 19…",
+        "song_url": "https://suno.com/song/a17eb6f8-f56b-45ac-90ac-d89f08b427cd",
+        "embed_url": "https://suno.com/embed/a17eb6f8-f56b-45ac-90ac-d89f08b427cd"
+      },
+      {
+        "no": "10",
+        "id": "bd36e92f-140b-4de2-bb9e-2ff1220e793d",
+        "title": "我喜歡你",
+        "cover": "https://cdn2.suno.ai/bd36e92f-140b-4de2-bb9e-2ff1220e793d_fba7f686.jpeg",
+        "mood": "City Pop, laid-back jazzy groove, soft airy female lead w…",
+        "song_url": "https://suno.com/song/bd36e92f-140b-4de2-bb9e-2ff1220e793d",
+        "embed_url": "https://suno.com/embed/bd36e92f-140b-4de2-bb9e-2ff1220e793d"
+      },
+      {
+        "no": "11",
+        "id": "402f5a67-267a-4fec-a01b-d787efae31c5",
+        "title": "豪情萬丈",
+        "cover": "https://cdn2.suno.ai/402f5a67-267a-4fec-a01b-d787efae31c5_54e3b388.jpeg",
+        "mood": "Chinese rock, alternative rock, operatic rock",
+        "song_url": "https://suno.com/song/402f5a67-267a-4fec-a01b-d787efae31c5",
+        "embed_url": "https://suno.com/embed/402f5a67-267a-4fec-a01b-d787efae31c5"
+      },
+      {
+        "no": "12",
+        "id": "9ec533e8-c5d1-4ea1-954d-8cc0b54dd626",
+        "title": "我的鯨魚室友",
+        "cover": "https://cdn2.suno.ai/67c91fb2-7969-4d5e-b3ca-1810768923e1.jpeg",
+        "mood": "Math pop, city pop and J-rock with early-70s soul accents…",
+        "song_url": "https://suno.com/song/9ec533e8-c5d1-4ea1-954d-8cc0b54dd626",
+        "embed_url": "https://suno.com/embed/9ec533e8-c5d1-4ea1-954d-8cc0b54dd626"
+      },
+      {
+        "no": "13",
+        "id": "c25f2cbf-8afe-423a-9882-69ec591b3c53",
+        "title": "故園無此聲",
+        "cover": "https://cdn2.suno.ai/c25f2cbf-8afe-423a-9882-69ec591b3c53_254db61b.jpeg",
+        "mood": "Bossa Nova, City Pop, and Jazz Pop fused with Post-Rock a…",
+        "song_url": "https://suno.com/song/c25f2cbf-8afe-423a-9882-69ec591b3c53",
+        "embed_url": "https://suno.com/embed/c25f2cbf-8afe-423a-9882-69ec591b3c53"
+      },
+      {
+        "no": "14",
+        "id": "111e6470-8f12-4ed8-bc74-ba374eed04dd",
+        "title": "燈火闌珊處",
+        "cover": "https://cdn2.suno.ai/111e6470-8f12-4ed8-bc74-ba374eed04dd_ab3dad5a.jpeg",
+        "mood": "City Pop fused with Rap, R&B, Ambient Pop, Math Pop, Post…",
+        "song_url": "https://suno.com/song/111e6470-8f12-4ed8-bc74-ba374eed04dd",
+        "embed_url": "https://suno.com/embed/111e6470-8f12-4ed8-bc74-ba374eed04dd"
+      },
+      {
+        "no": "15",
+        "id": "3f3e0834-1f1d-4cd4-a1a0-af236a7c7171",
+        "title": "長安的雨．虞美人",
+        "cover": "https://cdn2.suno.ai/3f3e0834-1f1d-4cd4-a1a0-af236a7c7171_06cb1e0c.jpeg",
+        "mood": "A cinematic and avant-garde musical narrative fusing Math…",
+        "song_url": "https://suno.com/song/3f3e0834-1f1d-4cd4-a1a0-af236a7c7171",
+        "embed_url": "https://suno.com/embed/3f3e0834-1f1d-4cd4-a1a0-af236a7c7171"
+      },
+      {
+        "no": "16",
+        "id": "92313c0c-7ac8-423e-afd6-4449f047c799",
+        "title": "一個哈欠的夏天",
+        "cover": "https://cdn2.suno.ai/92313c0c-7ac8-423e-afd6-4449f047c799_299fd2d3.jpeg",
+        "mood": "[Genre: City Pop, Jazz Pop, Bossa Nova, Girl Band]\n[Style…",
+        "song_url": "https://suno.com/song/92313c0c-7ac8-423e-afd6-4449f047c799",
+        "embed_url": "https://suno.com/embed/92313c0c-7ac8-423e-afd6-4449f047c799"
+      },
+      {
+        "no": "17",
+        "id": "3ecbd022-41e3-44e4-a587-c9c8afab3af0",
+        "title": "沉默的土裡",
+        "cover": "https://cdn2.suno.ai/3ecbd022-41e3-44e4-a587-c9c8afab3af0_0a4f33a7.jpeg",
+        "mood": "Retro 80s Japanese city pop meets smooth jazz and chiptun…",
+        "song_url": "https://suno.com/song/3ecbd022-41e3-44e4-a587-c9c8afab3af0",
+        "embed_url": "https://suno.com/embed/3ecbd022-41e3-44e4-a587-c9c8afab3af0"
+      },
+      {
+        "no": "18",
+        "id": "497a2833-711a-4082-87a2-2803950b330e",
+        "title": "獨坐角落的敬亭山 (Cover) (Remastered)",
+        "cover": "https://cdn2.suno.ai/497a2833-711a-4082-87a2-2803950b330e_96dd871a.jpeg",
+        "mood": "pop, rock",
+        "song_url": "https://suno.com/song/497a2833-711a-4082-87a2-2803950b330e",
+        "embed_url": "https://suno.com/embed/497a2833-711a-4082-87a2-2803950b330e"
+      },
+      {
+        "no": "19",
+        "id": "dcc72f91-6a50-40c4-9383-1fccb28376ce",
+        "title": "頻率錯位的衛星",
+        "cover": "https://cdn2.suno.ai/dcc72f91-6a50-40c4-9383-1fccb28376ce_5d946396.jpeg",
+        "mood": "City Pop with math-pop guitar patterns and a spacey post-…",
+        "song_url": "https://suno.com/song/dcc72f91-6a50-40c4-9383-1fccb28376ce",
+        "embed_url": "https://suno.com/embed/dcc72f91-6a50-40c4-9383-1fccb28376ce"
+      },
+      {
+        "no": "20",
+        "id": "6726ccdc-b90a-4c80-a7cc-32473aaf21c3",
+        "title": "漂木与幻境 (Remastered)",
+        "cover": "https://cdn2.suno.ai/6726ccdc-b90a-4c80-a7cc-32473aaf21c3_eb839618.jpeg",
+        "mood": "Tape-saturated Math Pop with City Pop, J-Rock, Alternativ…",
+        "song_url": "https://suno.com/song/6726ccdc-b90a-4c80-a7cc-32473aaf21c3",
+        "embed_url": "https://suno.com/embed/6726ccdc-b90a-4c80-a7cc-32473aaf21c3"
+      },
+      {
+        "no": "21",
+        "id": "90215af7-f231-4327-9725-2c2f184e56c7",
+        "title": "愛來了 情亮了",
+        "cover": "https://cdn2.suno.ai/90215af7-f231-4327-9725-2c2f184e56c7_b350cf17.jpeg",
+        "mood": "80s Japanese city pop, jazz pop and pop rap; soft, airy f…",
+        "song_url": "https://suno.com/song/90215af7-f231-4327-9725-2c2f184e56c7",
+        "embed_url": "https://suno.com/embed/90215af7-f231-4327-9725-2c2f184e56c7"
+      },
+      {
+        "no": "22",
+        "id": "698e2779-8929-47a9-af95-74b82ecead24",
+        "title": "不知道說明書",
+        "cover": "https://cdn2.suno.ai/698e2779-8929-47a9-af95-74b82ecead24_ca16ce4e.jpeg",
+        "mood": "Math pop with jazz-rap phrasing; polished city-pop color…",
+        "song_url": "https://suno.com/song/698e2779-8929-47a9-af95-74b82ecead24",
+        "embed_url": "https://suno.com/embed/698e2779-8929-47a9-af95-74b82ecead24"
+      },
+      {
+        "no": "23",
+        "id": "4b47ac32-98b9-47ec-bd8d-b645f1a19ef7",
+        "title": "衝浪板上的電吉他",
+        "cover": "https://cdn2.suno.ai/4b47ac32-98b9-47ec-bd8d-b645f1a19ef7_85948371.jpeg",
+        "mood": "Math pop with city-pop polish; layered synth-brass accent…",
+        "song_url": "https://suno.com/song/4b47ac32-98b9-47ec-bd8d-b645f1a19ef7",
+        "embed_url": "https://suno.com/embed/4b47ac32-98b9-47ec-bd8d-b645f1a19ef7"
+      },
+      {
+        "no": "24",
+        "id": "0b90ae8c-a165-49d0-b780-9c26a5292022",
+        "title": "數學搖滾不及格 (Remastered)",
+        "cover": "https://cdn2.suno.ai/0b90ae8c-a165-49d0-b780-9c26a5292022_c8ddd39f.jpeg",
+        "mood": "math pop, chill hop, jazz rap",
+        "song_url": "https://suno.com/song/0b90ae8c-a165-49d0-b780-9c26a5292022",
+        "embed_url": "https://suno.com/embed/0b90ae8c-a165-49d0-b780-9c26a5292022"
+      },
+      {
+        "no": "25",
+        "id": "1e751ef6-0ad9-4868-a4b2-c8742331b95b",
+        "title": "逃離熱島的街頭樂隊",
+        "cover": "https://cdn2.suno.ai/1e751ef6-0ad9-4868-a4b2-c8742331b95b_f23c99a7.jpeg",
+        "mood": "Math pop with City Pop, stop-start 7/8 shifting into buoy…",
+        "song_url": "https://suno.com/song/1e751ef6-0ad9-4868-a4b2-c8742331b95b",
+        "embed_url": "https://suno.com/embed/1e751ef6-0ad9-4868-a4b2-c8742331b95b"
       }
     ]
   }

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0c12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>神木高中百物語｜頻率404 · FREQ 404</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="hyakumonogatari">
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="signal-dot" aria-hidden="true"></span>
+        <span class="brand-main">頻率404</span>
+        <span class="brand-sub">FREQ 404</span>
+      </a>
+      <nav class="main-nav" aria-label="主導覽">
+        <a href="index.html">首頁</a>
+        <a href="hyakumonogatari.html" class="nav-active">神木高中百物語</a>
+        <a href="daily.html">404 日常</a>
+        <a href="members.html">成員介紹</a>
+      </nav>
+      <a class="nav-suno-btn" href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">
+        <span>♫ SUNO 頻道</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-hyaku section-subpage" id="hyakumonogatari">
+      <div class="container">
+        <div class="page-breadcrumb">
+          <a href="index.html">← 返回頻率404 首頁</a>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <p class="eyebrow hyaku-eyebrow">SHENMU HIGH SCHOOL HYAKUMONOGATARI</p>
+            <h1 class="section-title">神木高中百物語</h1>
+          </div>
+          <p class="section-desc">
+            秋雪在樹下撿到一本封面寫著「怪談研究社」的神秘事件簿——但神木高中根本不存在這個社團。100 件異常事件依序顯字，並一件件找上頻率404。
+          </p>
+        </div>
+
+        <!-- Casebook World Banner -->
+        <div class="casebook-banner">
+          <div class="casebook-cover-wrap">
+            <img id="casebookCoverImg" alt="神秘事件簿 封面" class="casebook-cover" />
+          </div>
+          <div class="casebook-info">
+            <div class="casebook-badges">
+              <span class="hyaku-badge">嚴格依序收錄 001 → 100</span>
+              <span class="hyaku-badge-outline" id="hyakuProgressBadge">已顯字 001–009 · 共 30 篇</span>
+            </div>
+            <h3>神木學園與神秘事件簿</h3>
+            <p id="hyakuWorldDesc"></p>
+            <p class="casebook-rule">
+              <strong>顯字規則：</strong>目前事件實際解決後，下一個事件才會顯現標題與內容；未輪到的編號仍保持空白。下方依嚴格順序收錄 <strong>001 至 009</strong> 每一階段，並附完整 100 則順序目錄。
+            </p>
+            <div class="casebook-actions">
+              <button type="button" class="btn btn-crimson" id="btnStartHyaku001">
+                從 001 發現篇開始依序閱讀 →
+              </button>
+              <button type="button" class="btn btn-secondary" id="btnReadPrologue">
+                先看序章：009 樹下附一本書
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Published Ordered Stories 001 -> 009 -->
+        <div class="sub-block">
+          <div class="sub-head-row">
+            <div>
+              <p class="eyebrow hyaku-eyebrow">CHRONOLOGICAL ARCHIVE · 001 — 009</p>
+              <h3>已顯字事件（依編號與階段順序排列）</h3>
+            </div>
+            <div class="order-legend">
+              <span class="dot-resolved"></span>已解決
+              <span class="dot-progress"></span>進行中
+            </div>
+          </div>
+          <div class="hyaku-story-list" id="hyakuPublishedList"></div>
+        </div>
+
+        <!-- Complete 001-100 Ordered Casebook Index -->
+        <div class="sub-block">
+          <div class="sub-head-row">
+            <div>
+              <p class="eyebrow hyaku-eyebrow">COMPLETE INDEX · 001 — 100</p>
+              <h3>神秘事件簿・百物語完整順序目錄</h3>
+            </div>
+            <label class="spoiler-toggle">
+              <input type="checkbox" id="revealAllToggle" />
+              <span class="toggle-track"></span>
+              <span class="toggle-label">展開未顯字候選檔案（010–100）</span>
+            </label>
+          </div>
+
+          <div class="index-controls">
+            <div class="category-pills" id="categoryPills"></div>
+            <div class="search-box">
+              <input type="search" id="hyakuSearch" placeholder="搜尋編號（如 004、042）或關鍵字..." aria-label="搜尋百物語目錄" />
+            </div>
+          </div>
+
+          <div class="index-grid" id="hyakuIndexGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">◉ 頻率404 · FREQ 404</div>
+        <p class="footer-note">四個季節，四種性格，最後落在同一個頻率。</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">首頁</a>
+        <a href="hyakumonogatari.html">神木高中百物語</a>
+        <a href="daily.html">404 日常</a>
+        <a href="members.html">成員介紹</a>
+        <a href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">SUNO 音樂 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="手機快速導覽">
+    <a href="index.html" class="mnav-item" data-section="hero">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+      <span class="mnav-label">首頁</span>
+    </a>
+    <a href="hyakumonogatari.html" class="mnav-item active" data-section="hyakumonogatari">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span class="mnav-label">百物語</span>
+    </a>
+    <a href="daily.html" class="mnav-item" data-section="daily">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg>
+      <span class="mnav-label">日常</span>
+    </a>
+    <a href="members.html" class="mnav-item" data-section="members">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span class="mnav-label">成員</span>
+    </a>
+    <a href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer" class="mnav-item" data-section="music">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <span class="mnav-label">SUNO</span>
+    </a>
+  </nav>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="回到頂部" hidden>↑</button>
+
+  <!-- Interactive Comic & Photo Reader Modal -->
+  <div class="modal-backdrop" id="readerModal" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-shell">
+      <div class="reader-header">
+        <div class="reader-title-group">
+          <span class="reader-badge" id="readerBadge"></span>
+          <h3 id="readerTitle"></h3>
+        </div>
+        <div class="reader-header-controls">
+          <div class="reader-tabs" id="readerViewTabs">
+            <button type="button" class="pill active" data-tab="comic">群聊漫畫</button>
+            <button type="button" class="pill" data-tab="photos">現場照片</button>
+          </div>
+          <div class="reader-mode-toggle" id="readerModeToggle">
+            <button type="button" class="pill active" data-mode="page">單頁翻閱</button>
+            <button type="button" class="pill" data-mode="scroll">長條捲動</button>
+          </div>
+          <button type="button" class="icon-close" id="readerClose" aria-label="關閉閱讀器">✕</button>
+        </div>
+      </div>
+      <div class="reader-progress-track" aria-hidden="true">
+        <div class="reader-progress-fill" id="readerProgressFill"></div>
+      </div>
+      <div class="reader-meta-wrap" id="readerMetaWrap">
+        <button type="button" class="reader-meta-toggle" id="readerMetaToggle" aria-expanded="false">
+          <span>章節摘要與現場成員</span>
+          <span class="meta-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div class="reader-meta-bar" id="readerMetaBar"></div>
+      </div>
+      <div class="reader-body" id="readerBody"></div>
+      <div class="reader-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="btnPrevChapter">← 上一章</button>
+        <div class="reader-page-nav" id="readerPageNav">
+          <button type="button" class="btn btn-secondary btn-sm" id="btnPrevPage">‹ 上一頁</button>
+          <span class="page-counter" id="pageCounter">1 / 1</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="btnNextPage">下一頁 ›</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="btnNextChapter">下一章 →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+    <div class="lightbox-shell">
+      <button type="button" class="icon-close lightbox-close" id="lightboxClose" aria-label="關閉">✕</button>
+      <img id="lightboxImg" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="data/site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
