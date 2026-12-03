@@ -188,9 +188,9 @@
       const { width, height } = canvas;
       ctx.clearRect(0, 0, width, height);
       const lines = [
-        { amp: 18, freq: 0.008, speed: 0.02, color: "rgba(233, 180, 76, 0.55)" },
-        { amp: 12, freq: 0.013, speed: -0.015, color: "rgba(224, 82, 82, 0.35)" },
-        { amp: 9, freq: 0.018, speed: 0.025, color: "rgba(79, 209, 197, 0.28)" },
+        { amp: 16, freq: 0.008, speed: 0.018, color: "rgba(245, 244, 240, 0.45)" },
+        { amp: 11, freq: 0.013, speed: -0.014, color: "rgba(182, 204, 218, 0.35)" },
+        { amp: 8, freq: 0.018, speed: 0.022, color: "rgba(176, 201, 190, 0.3)" },
       ];
       lines.forEach((l) => {
         ctx.beginPath();

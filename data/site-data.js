@@ -68,8 +68,8 @@ window.FREQ404_DATA = {
         "turnaround_back": "assets/characters/27602dc47b61.webp"
       },
       "color_name": "深森林綠 × 琥珀黃",
-      "accent": "#e9b44c",
-      "accent_secondary": "#2d6a4f",
+      "accent": "#365c4b",
+      "accent_secondary": "#2b473a",
       "core_keyword": "創意與旋律",
       "quote": "「有些話直接說出來太浪費了，我想先看看能不能寫成歌。」",
       "stage_voice": "清亮但不尖，帶自然氣音；中音區有少年感，高音不追求硬吼，副歌常由三重和聲把空間撐開。",
@@ -134,8 +134,8 @@ window.FREQ404_DATA = {
         "turnaround_back": "assets/characters/4299b4f60cbf.webp"
       },
       "color_name": "深海軍藍 × 象牙白",
-      "accent": "#7da2ff",
-      "accent_secondary": "#1e3a5f",
+      "accent": "#354f6b",
+      "accent_secondary": "#263a50",
       "core_keyword": "結構與決策",
       "quote": "「我的工作不是讓所有人聽我的，是讓四個人的聲音最後還能聽起來像同一首歌。」",
       "stage_voice": "中低音偏厚、穩定，是三重和聲的低聲部支柱；不搶主旋律，但一拿掉就會明顯變薄。",
@@ -199,8 +199,8 @@ window.FREQ404_DATA = {
         "turnaround_back": "assets/characters/cba85d54eb22.webp"
       },
       "color_name": "奶茶棕 × 淡櫻粉",
-      "accent": "#f2b8c6",
-      "accent_secondary": "#a67c5b",
+      "accent": "#8f6e5c",
+      "accent_secondary": "#745849",
       "core_keyword": "和聲與色彩",
       "quote": "「旋律已經很好了，我只是幫它換一種光。」",
       "stage_voice": "柔亮、有氣息感，中高音漂亮；常負責三度／六度上方和聲，讓副歌突然變得開闊。",
@@ -262,8 +262,8 @@ window.FREQ404_DATA = {
         "turnaround_back": "assets/characters/fac362abd802.webp"
       },
       "color_name": "紫羅蘭 × 亮橘色",
-      "accent": "#fb923c",
-      "accent_secondary": "#8b5cf6",
+      "accent": "#a66346",
+      "accent_secondary": "#864e36",
       "core_keyword": "節奏與動能",
       "quote": "「想那麼久幹嘛？先打一遍，不對再改。」",
       "stage_voice": "明亮、有彈性，最適合節奏型短句、喊聲與高能量回應；是三重和聲裡的生命力。",
