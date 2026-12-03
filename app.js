@@ -135,8 +135,8 @@
         </div>
         <div class="suno-card-actions">
           <button type="button" class="btn btn-suno btn-sm" id="btnShuffleSuno">🎲 換一首隨機歌曲</button>
-          <a class="btn btn-secondary btn-sm" href="${t.song_url || DATA.music.profile_url}" target="_blank" rel="noopener noreferrer">在 SUNO 開啟此曲 ↗</a>
-          <a class="btn btn-secondary btn-sm" href="${DATA.music.profile_url}" target="_blank" rel="noopener noreferrer">全部 ${tracks.length} 首作品 ↗</a>
+          <a class="btn btn-secondary btn-sm" href="${t.song_url || DATA.music.playlist_url || DATA.music.profile_url}" target="_blank" rel="noopener noreferrer">在 SUNO 開啟此曲 ↗</a>
+          <a class="btn btn-secondary btn-sm" href="${DATA.music.playlist_url || DATA.music.profile_url}" target="_blank" rel="noopener noreferrer">完整 404 歌單（${tracks.length} 首）↗</a>
         </div>
       </div>
     `;
