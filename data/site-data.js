@@ -1,0 +1,5509 @@
+window.FREQ404_DATA = {
+  "band": {
+    "name": "頻率404",
+    "en_name": "FREQ 404",
+    "tagline": "四個人的聲音不需要一樣，只要最後能落在同一首歌裡。",
+    "subtitle": "春花 · 夏風 · 秋雪 · 冬月｜四季 × 風花雪月重新組合的四人女子樂團",
+    "hero_image": "assets/hyaku/3a86d38ca8ac.webp",
+    "casebook_cover": "assets/hyaku/94716411ffb6.webp",
+    "offstage_routine": [
+      {
+        "phase": "排練前",
+        "text": "冬月先確認器材與時間；春花做鍵盤與和聲檢查；夏風一定先敲幾下 Snare；秋雪最後才拿出「昨天又想到的新版本」。"
+      },
+      {
+        "phase": "排練中",
+        "text": "新歌先完整跑一遍再討論。夏風讓討論變成演奏，冬月列出結構問題，春花調整和聲光線，秋雪守住主旋律核心。"
+      },
+      {
+        "phase": "排練後",
+        "text": "早一點去咖啡廳或唱片行；晚一點就是便利商店、鹽酥雞或路邊小店。夏風發起宵夜，冬月提醒明天早八。"
+      },
+      {
+        "phase": "404 碎片庫",
+        "text": "秋雪丟句子與深夜 Demo，冬月標版本與結構，春花寫和弦與音色備註，夏風上傳節奏與過門 Fill。"
+      }
+    ]
+  },
+  "members": [
+    {
+      "id": "qx",
+      "name": "秋雪",
+      "real_name": "蘇欣庭",
+      "nickname": "小辛",
+      "grade": "高一",
+      "birthday": "11月23日",
+      "zodiac": "射手座",
+      "height_cm": 156,
+      "roles": [
+        "主唱",
+        "電吉他",
+        "主要詞曲"
+      ],
+      "personality": "怕生敏感，觀察生活細節；熟人面前冷笑話和諧音梗多，旋律優先。常記錄未發送草稿、舊車票與小物。",
+      "voice_style": "偶爾突然冒出不按牌理的觀察，緊張時說話會停頓。",
+      "chat_signature": "以全形（）寫短動作或表情，是本人打出的聊天文字。",
+      "chat_examples": [
+        "有。我真的有看到（用力點頭）",
+        "你們慢慢聊，我先躲一下（縮到角落）",
+        "好喔（微笑）",
+        "（摘下一邊耳機）妳剛剛是不是在叫我",
+        "我有留給妳（把自己那半塊掰大一點）",
+        "（默默把手放下）"
+      ],
+      "sticker_ids": [
+        "S01",
+        "S05"
+      ],
+      "stickers": [
+        "assets/stickers/b010a1eddadb.webp",
+        "assets/stickers/6784c1b16999.webp"
+      ],
+      "images": {
+        "avatar": "assets/characters/ad2247d63d1a.webp",
+        "portrait": "assets/characters/c10047b13bb2.webp",
+        "fullbody": "assets/characters/7e8bd66e7b58.webp",
+        "turnaround_front": "assets/characters/81de2d085dcd.webp",
+        "turnaround_side": "assets/characters/e90e220f192a.webp",
+        "turnaround_back": "assets/characters/27602dc47b61.webp"
+      },
+      "color_name": "深森林綠 × 琥珀黃",
+      "accent": "#e9b44c",
+      "accent_secondary": "#2d6a4f",
+      "core_keyword": "創意與旋律",
+      "quote": "「有些話直接說出來太浪費了，我想先看看能不能寫成歌。」",
+      "stage_voice": "清亮但不尖，帶自然氣音；中音區有少年感，高音不追求硬吼，副歌常由三重和聲把空間撐開。",
+      "instrument": "黑色 Stratocaster 系電吉他；偏好旋律性吉他線條，不迷戀炫技。",
+      "motifs": [
+        "秋風",
+        "舊耳機",
+        "夜間公車",
+        "路燈",
+        "落葉",
+        "錄音帶",
+        "未發送的草稿"
+      ],
+      "music_personality": "旋律優先。寧可刪掉一段複雜變拍，也不願犧牲主旋律的記憶點。寫詞偏好用物件、場景與動作承載感情。",
+      "weakness": "想太多。對訊息中的標點、語氣和停頓都會過度分析；創作時也容易捨不得刪。",
+      "hobbies": "沒有目的地的散步、拍路燈與窗景、收藏車票／電影票／包裝紙、記錄奇怪招牌、用手機錄突然想到的旋律。",
+      "favorite_food": "草莓果醬烤吐司、咖哩飯、蛋包飯、焦糖布丁、鹽味薯條、熱奶茶",
+      "disliked_food": "葡萄乾、芹菜；對「水果放進鹹食」抱有高度戒心",
+      "favorite_music": "Lamp、東京事變、落日飛車、大象體操、Suchmos、The Cardigans、山下達郎、竹內瑪莉亞",
+      "favorite_books": "短篇小說、都市小說、散文、詩集、帶少量科幻概念的文學作品；喜歡結尾留白",
+      "favorite_movies": "《藍色大門》、《重慶森林》、《情書》、《花與愛麗絲》、《Before Sunrise》",
+      "daily_habit": "手機裡有大量名稱混亂的 Demo；常把普通物件拍下來當歌詞素材。寫歌越卡越容易一個人出去走路。"
+    },
+    {
+      "id": "dy",
+      "name": "冬月",
+      "real_name": "徐庭安",
+      "nickname": "安安",
+      "grade": "高一",
+      "birthday": "01月15日",
+      "zodiac": "摩羯座",
+      "height_cm": 169,
+      "roles": [
+        "團長",
+        "白色電貝斯",
+        "低和聲"
+      ],
+      "personality": "冷靜寡言、乾式幽默，擅長收斂問題與照顧實務，不是命令型團長。容易把責任一個人扛著。",
+      "voice_style": "回覆精準簡短，偶爾以一句話讓人笑出來。愛玩諧音；會順著別人的最後幾個字面無表情地接歪，有人晚兩句才聽懂也行。",
+      "chat_signature": "簡短精準，符號少；偶爾單個表情符號作乾式吐槽。愛玩諧音；會順著別人的最後幾個字面無表情地接歪，有人晚兩句才聽懂也行。",
+      "chat_examples": [
+        "先把原圖傳來",
+        "外星人也要值日嗎。",
+        "收到👌",
+        "濕而復得。",
+        "妳那個無中生友也穿紫色外套嗎。"
+      ],
+      "sticker_ids": [
+        "S02",
+        "S06"
+      ],
+      "stickers": [
+        "assets/stickers/a3a53ac6898d.webp",
+        "assets/stickers/12b0bf1088ca.webp"
+      ],
+      "images": {
+        "avatar": "assets/characters/1a4d9e68a356.webp",
+        "portrait": "assets/characters/89007cb3469f.webp",
+        "fullbody": "assets/characters/ad8227e1ffe5.webp",
+        "turnaround_front": "assets/characters/1767ff34825a.webp",
+        "turnaround_side": "assets/characters/33834201ad42.webp",
+        "turnaround_back": "assets/characters/4299b4f60cbf.webp"
+      },
+      "color_name": "深海軍藍 × 象牙白",
+      "accent": "#7da2ff",
+      "accent_secondary": "#1e3a5f",
+      "core_keyword": "結構與決策",
+      "quote": "「我的工作不是讓所有人聽我的，是讓四個人的聲音最後還能聽起來像同一首歌。」",
+      "stage_voice": "中低音偏厚、穩定，是三重和聲的低聲部支柱；不搶主旋律，但一拿掉就會明顯變薄。",
+      "instrument": "白色四弦電貝斯；偏好旋律型 Bass Line、下降低音與切分，重視「少一點也能更有力」。",
+      "motifs": [
+        "冬夜",
+        "月光",
+        "書頁",
+        "車站月台",
+        "咖啡杯",
+        "低音弦",
+        "整齊貼好的標籤"
+      ],
+      "music_personality": "最在意結構、節奏與整體比例。會問「這首歌真正要講什麼？」也敢在截止前拍板，決定錯了也不甩鍋。",
+      "weakness": "太習慣用理性解決事情，也容易把「團長應該負責」理解成「什麼都自己接」。真正累的時候反而不容易主動求助。",
+      "hobbies": "二手書店、夜間散步、拼圖、數獨、整理播放清單、看星星、手沖咖啡、整理樂團器材與版本檔案。",
+      "favorite_food": "蕎麥麵、咖哩烏龍麵、茶碗蒸、烤飯糰、黑咖啡、抹茶甜點",
+      "disliked_food": "大量鮮奶油、過油炸物；不喜歡「吃到第三口就只剩同一個甜味」",
+      "favorite_music": "toe、tricot、大象體操、Men I Trust、Vulfpeck、CASIOPEA",
+      "favorite_books": "推理小說、短篇科幻、心理小說、音樂散文；喜歡前面早已留下伏筆的作品",
+      "favorite_movies": "《異星入境》、《在車上》、《我的完美日常》、《小森林》、《海街日記》",
+      "daily_habit": "排練表、器材箱、導線和備份檔案都有標籤；群組公告通常由她置頂。常隨身帶行動電源與備用轉接頭。"
+    },
+    {
+      "id": "ch",
+      "name": "春花",
+      "real_name": "葉郁萱",
+      "nickname": "花花",
+      "grade": "高二",
+      "birthday": "04月07日",
+      "zodiac": "牡羊座",
+      "height_cm": 164,
+      "roles": [
+        "鍵盤",
+        "電鋼琴",
+        "和聲",
+        "唯一高二學姐"
+      ],
+      "personality": "從容溫柔但會逗學妹，喜歡攝影、甜點、藝術與和聲色彩；善於察覺不對勁，但不必每次都當諮商師。",
+      "voice_style": "常帶輕微玩笑，必要時一句『學妹』讓大家安靜。",
+      "chat_signature": "溫柔從容，偶爾用表情符號柔化關心或加一點逗弄。",
+      "chat_examples": [
+        "我去找妳，先站亮一點的地方🙂",
+        "學妹，妳先把前鏡頭切掉😂",
+        "這張光線其實滿好看的欸"
+      ],
+      "sticker_ids": [
+        "S03",
+        "S07"
+      ],
+      "stickers": [
+        "assets/stickers/49aee25d97ab.webp",
+        "assets/stickers/50585d203c4d.webp"
+      ],
+      "images": {
+        "avatar": "assets/characters/1d4793be3e4f.webp",
+        "portrait": "assets/characters/2b293dd52eee.webp",
+        "fullbody": "assets/characters/5bce944eeb9b.webp",
+        "turnaround_front": "assets/characters/41b8b1c0bce8.webp",
+        "turnaround_side": "assets/characters/b79c7d8cfbe5.webp",
+        "turnaround_back": "assets/characters/cba85d54eb22.webp"
+      },
+      "color_name": "奶茶棕 × 淡櫻粉",
+      "accent": "#f2b8c6",
+      "accent_secondary": "#a67c5b",
+      "core_keyword": "和聲與色彩",
+      "quote": "「旋律已經很好了，我只是幫它換一種光。」",
+      "stage_voice": "柔亮、有氣息感，中高音漂亮；常負責三度／六度上方和聲，讓副歌突然變得開闊。",
+      "instrument": "88鍵舞台電鋼琴／合成器；擅長 Rhodes、延伸和弦、和聲色彩與空間安排。",
+      "motifs": [
+        "春雨",
+        "咖啡杯",
+        "琴鍵",
+        "花瓣",
+        "窗邊",
+        "午後陽光",
+        "底片相機"
+      ],
+      "music_personality": "替 404 處理「光線」：透過 Maj7、Maj9、9th、13th 與音色配置換成不同情緒。常說「鍵盤不是牆紙」。",
+      "weakness": "太習慣照顧別人的情緒。真正不開心時反而會變得非常客氣；這時冬月通常第一個發現。",
+      "hobbies": "咖啡廳巡禮、底片攝影、香氛、唱片行、展覽、做甜點、整理和弦進行；會記「哪家店下午四點的光最好」。",
+      "favorite_food": "可麗露、奶油燉飯、法式吐司、草莓蛋糕、焙茶甜點、拿鐵",
+      "disliked_food": "香菜、過甜飲料；對甜點烘焙品質非常挑",
+      "favorite_music": "Lamp、cero、Suchmos、T-SQUARE、Steely Dan、Hiatus Kaiyote、PREP、大貫妙子",
+      "favorite_books": "戀愛小說、散文、女性成長小說、藝術與音樂散文；偏愛人物沒有說出口的小動作",
+      "favorite_movies": "《花樣年華》、《愛在黎明破曉時》、《海街日記》、《情書》、《橫道世之介》",
+      "daily_habit": "常在手機備忘錄記和弦，不記歌詞；對團員穿搭與舞台色調很有意見。排練緊繃時會主動提議去買飲料、換空氣。"
+    },
+    {
+      "id": "xf",
+      "name": "夏風",
+      "real_name": "洪佳琳",
+      "nickname": "琳琳",
+      "grade": "高一",
+      "birthday": "07月29日",
+      "zodiac": "獅子座",
+      "height_cm": 161,
+      "roles": [
+        "鼓手",
+        "和聲"
+      ],
+      "personality": "外向直爽、行動派，常丟貼圖與語音、愛吃鹽酥雞，也會在別人低落時陪著。偶爾急著提供解決辦法。",
+      "voice_style": "有活力，常突然換話題或發出臨時邀約。顏文字是日常打字習慣。搶答、討吃、嘴硬、傻眼、安慰或忽然潛水都可以用，也常單發一張臉接別人的話。",
+      "chat_signature": "偏愛顏文字，配合連發短句、驚嘆與臨時邀約。顏文字是日常打字習慣。搶答、討吃、嘴硬、傻眼、安慰或忽然潛水都可以用，也常單發一張臉接別人的話。",
+      "chat_examples": [
+        "我到啦٩(ˊᗜˋ*)و",
+        "等一下 那個真的有在動嗎Σ(ﾟДﾟ)",
+        "先買雞排再調查可以嗎(´･ω･`)?"
+      ],
+      "sticker_ids": [
+        "S04",
+        "S08"
+      ],
+      "stickers": [
+        "assets/stickers/3b4f1e4de4d1.webp",
+        "assets/stickers/4811412614c3.webp"
+      ],
+      "images": {
+        "avatar": "assets/characters/0dded2017480.webp",
+        "portrait": "assets/characters/847bbc3548f0.webp",
+        "fullbody": "assets/characters/6b5a493f4293.webp",
+        "turnaround_front": "assets/characters/ee407d1bd55d.webp",
+        "turnaround_side": "assets/characters/622e1c44cb4b.webp",
+        "turnaround_back": "assets/characters/fac362abd802.webp"
+      },
+      "color_name": "紫羅蘭 × 亮橘色",
+      "accent": "#fb923c",
+      "accent_secondary": "#8b5cf6",
+      "core_keyword": "節奏與動能",
+      "quote": "「想那麼久幹嘛？先打一遍，不對再改。」",
+      "stage_voice": "明亮、有彈性，最適合節奏型短句、喊聲與高能量回應；是三重和聲裡的生命力。",
+      "instrument": "原聲鼓組；偏愛乾脆、攻擊感清楚的 Snare，擅長 Ghost Notes、切分、Tom 過門與戲劇性停拍。",
+      "motifs": [
+        "夏日午後",
+        "柏油路熱氣",
+        "汽水瓶",
+        "棒球帽",
+        "風扇",
+        "雷陣雨",
+        "鼓棒"
+      ],
+      "music_personality": "節奏是她理解歌曲的方法。知道什麼時候把副歌推上去，也知道大停頓後最後一拍有多重要。",
+      "weakness": "太快。講話、決定和行動都快，正在學習「有時候陪著坐著也是一種行動」。",
+      "hobbies": "騎腳踏車、羽球、街機節奏遊戲、逛夜市、看 Live、唱片行、打鼓影片、收集棒球帽。",
+      "favorite_food": "鹽酥雞（蒜頭、九層塔、胡椒多）、炒麵麵包、章魚燒、炸雞、檸檬汽水、冰棒、西瓜",
+      "disliked_food": "苦瓜，以及「盤子很大、食物只有一口」的過度精緻料理",
+      "favorite_music": "SCANDAL、tricot、Paramore、POLKADOT STINGRAY、toe、CHAI、Red Hot Chili Peppers",
+      "favorite_books": "漫畫、冒險小說、音樂人傳記、青春小說；喜歡樂團在還沒有人聽時如何撐下去的故事",
+      "favorite_movies": "《搖滾教室》、《樂來越愛你》、《貝克街的亡靈》、《Baby Driver》、《青春電幻物語》",
+      "daily_habit": "走路會不自覺用手指打拍子；桌面只要有筆就可能變成鼓棒。群組最常丟貼圖和語音，卡關時第一個拉大家去吃東西。"
+    }
+  ],
+  "relationships": [
+    {
+      "pair": "秋雪 × 冬月",
+      "tag": "創作衝動 × 結構收斂",
+      "desc": "秋雪常把歌越寫越多，冬月負責把真正重要的部分留下。兩人常在段落長度、變拍與編曲密度上拉扯，但也因此把歌曲磨得更準。"
+    },
+    {
+      "pair": "秋雪 × 春花",
+      "tag": "旋律 × 和聲色彩",
+      "desc": "春花常在不改動主旋律的前提下替秋雪的歌曲換一種光。兩人相處帶著學姐與學妹的輕鬆調侃。"
+    },
+    {
+      "pair": "秋雪 × 夏風",
+      "tag": "想法很多 × 先做再說",
+      "desc": "最容易一起失控的一組。秋雪提出怪點子，夏風通常先回答「可以啊」，然後冬月才開始計算後果。夏風也是最能把秋雪拉回現場的人。"
+    },
+    {
+      "pair": "冬月 × 春花",
+      "tag": "團長 × 學姐",
+      "desc": "冬月是正式團長，春花是唯一高二學姐。冬月負責事情，春花擅長處理人；沒有權力競爭，是最安穩的雙重心。"
+    },
+    {
+      "pair": "冬月 × 夏風",
+      "tag": "煞車 × 油門",
+      "desc": "夏風習慣先動手，冬月習慣先確認。夏風很服冬月，因為冬月的決定一定連責任一起接；冬月也知道夏風是讓討論變成演奏的關鍵。"
+    },
+    {
+      "pair": "春花 × 夏風",
+      "tag": "學姐 × 最會黏人的學妹",
+      "desc": "夏風最常拿新鼓 Fill 給春花聽，也最容易被春花一句「學妹」鎮住。404 最鮮明的學姐學妹互動。"
+    }
+  ],
+  "daily": [
+    {
+      "number": "001",
+      "id": "001-pudding",
+      "title": "放學後的焦糖布丁",
+      "is_prologue": false,
+      "premise": "秋雪放學後在便利商店買布丁，由夏風幫她拍照，再由夏風將照片傳到四人群組。",
+      "cover": "assets/daily/d0dd570997b7.webp",
+      "pages": [
+        "assets/daily/9ba2dcbd6570.webp"
+      ],
+      "page_count": 1,
+      "photos": [
+        {
+          "id": "photo_01-v1",
+          "src": "assets/daily/d0dd570997b7.webp"
+        }
+      ]
+    },
+    {
+      "number": "002",
+      "id": "002-school-ufo",
+      "title": "它剛剛真的在那裡",
+      "is_prologue": false,
+      "premise": "秋雪晚自習後經過操場，看見教學樓上方一個不明發光體，拍照向群組求證。",
+      "cover": "assets/daily/4e6d90d01340.webp",
+      "pages": [
+        "assets/daily/00a2969c1d7c.webp",
+        "assets/daily/da9cc09913b9.webp",
+        "assets/daily/64060965f362.webp",
+        "assets/daily/712458f38669.webp"
+      ],
+      "page_count": 4,
+      "photos": [
+        {
+          "id": "photo_01",
+          "src": "assets/daily/4e6d90d01340.webp"
+        }
+      ]
+    },
+    {
+      "number": "003",
+      "id": "003-selfie-light",
+      "title": "我明明只是在拍瀏海",
+      "is_prologue": false,
+      "premise": "秋雪晚上在操場自拍，查看自拍時才發現身後天空的奇妙光體，回頭卻看不到。她將自拍、原圖局部與現場補拍傳到群組討論。",
+      "cover": "assets/daily/a906f0280f56.webp",
+      "pages": [
+        "assets/daily/5d071d47de55.webp",
+        "assets/daily/9ba7f2107022.webp",
+        "assets/daily/f04d2e9f2b13.webp",
+        "assets/daily/f20fa4e691af.webp",
+        "assets/daily/ae77e016f3b0.webp"
+      ],
+      "page_count": 5,
+      "photos": [
+        {
+          "id": "selfie",
+          "src": "assets/daily/a906f0280f56.webp"
+        },
+        {
+          "id": "detail",
+          "src": "assets/daily/014515ce59d7.webp"
+        },
+        {
+          "id": "empty",
+          "src": "assets/daily/415194322dd0.webp"
+        }
+      ]
+    },
+    {
+      "number": "004",
+      "id": "004-corridor-shadow",
+      "title": "偏偏只有這張馬尾綁得好",
+      "is_prologue": false,
+      "premise": "夏風放學後在走廊拍自拍，群聊中的秋雪指出轉角牆上有一個頭大身細的奇怪影子。夏風查看原圖後才發現，走到樓梯口等春花。",
+      "cover": "assets/daily/bcd35b00d3f5.webp",
+      "pages": [
+        "assets/daily/8c3f9f5665e4.webp",
+        "assets/daily/d99fc7997506.webp",
+        "assets/daily/148dded01eff.webp",
+        "assets/daily/0bac09b8b8db.webp",
+        "assets/daily/d809b1578e4c.webp",
+        "assets/daily/8ad9d83a321a.webp"
+      ],
+      "page_count": 6,
+      "photos": [
+        {
+          "id": "selfie",
+          "src": "assets/daily/bcd35b00d3f5.webp"
+        },
+        {
+          "id": "detail",
+          "src": "assets/daily/50e3083d983c.webp"
+        },
+        {
+          "id": "stairs",
+          "src": "assets/daily/9843ec9387e1.webp"
+        }
+      ]
+    },
+    {
+      "number": "005",
+      "id": "005-corridor-expressions",
+      "title": "外星人可以，醜照不行",
+      "is_prologue": false,
+      "premise": "夏風在走廊自拍，查看照片時自己發現轉角有疑似外星人的影子，傳到群聊引發討論。",
+      "cover": "assets/daily/73af234a1747.webp",
+      "pages": [
+        "assets/daily/f3869392cb8c.webp",
+        "assets/daily/58fcc3bf1d29.webp",
+        "assets/daily/75006604c5a6.webp",
+        "assets/daily/0be5f696f19c.webp",
+        "assets/daily/c51f2b9f990b.webp",
+        "assets/daily/6ab90307cec9.webp",
+        "assets/daily/04b0898c6241.webp"
+      ],
+      "page_count": 7,
+      "photos": [
+        {
+          "id": "review-1",
+          "src": "assets/daily/73af234a1747.webp"
+        },
+        {
+          "id": "review-5",
+          "src": "assets/daily/521cc800e559.webp"
+        }
+      ]
+    },
+    {
+      "number": "006",
+      "id": "006-corridor-detours",
+      "title": "等一下，我不是在問晚餐",
+      "is_prologue": false,
+      "premise": "夏風在走廊自拍，查看照片時自己發現轉角有疑似外星人的影子，傳到群聊引發討論。",
+      "cover": "assets/daily/80e46a353ff7.webp",
+      "pages": [
+        "assets/daily/823823c13d68.webp",
+        "assets/daily/cbd319128ea3.webp",
+        "assets/daily/9226ea29122c.webp",
+        "assets/daily/2103ce7f02aa.webp",
+        "assets/daily/79b2f6122a2a.webp",
+        "assets/daily/c266456932a5.webp",
+        "assets/daily/5860bf12c6e3.webp"
+      ],
+      "page_count": 7,
+      "photos": [
+        {
+          "id": "review-1",
+          "src": "assets/daily/80e46a353ff7.webp"
+        },
+        {
+          "id": "review-5",
+          "src": "assets/daily/0fca11d32450.webp"
+        }
+      ]
+    },
+    {
+      "number": "007",
+      "id": "007-dream-late",
+      "title": "遲到原因：地球版本",
+      "is_prologue": false,
+      "premise": "冬月早上到校後說起夢到被外星人抓走、反覆醒不過來，最後睡過頭遲到。",
+      "cover": "assets/daily/ca58f4c40eed.webp",
+      "pages": [
+        "assets/daily/d17816955576.webp",
+        "assets/daily/3b89866c7d74.webp",
+        "assets/daily/17023595b84d.webp",
+        "assets/daily/f344010a5903.webp",
+        "assets/daily/6ce5e164523d.webp",
+        "assets/daily/2acf54b1e017.webp"
+      ],
+      "page_count": 6,
+      "photos": [
+        {
+          "id": "review-1",
+          "src": "assets/daily/ca58f4c40eed.webp"
+        },
+        {
+          "id": "review-4",
+          "src": "assets/daily/2ed2b3f18842.webp"
+        }
+      ]
+    },
+    {
+      "number": "008",
+      "id": "008-last-pineapple-bun",
+      "title": "最後一個菠蘿",
+      "is_prologue": false,
+      "premise": "冬月買走合作社最後一個菠蘿麵包，夏風請她代買的訊息剛好晚了一步。",
+      "cover": "assets/daily/3b00d0027807.webp",
+      "pages": [
+        "assets/daily/5ef7955a4ac3.webp",
+        "assets/daily/e1819dc2f825.webp",
+        "assets/daily/747f628673ba.webp",
+        "assets/daily/0aca44e15a1b.webp",
+        "assets/daily/ba2664eaf802.webp"
+      ],
+      "page_count": 5,
+      "photos": [
+        {
+          "id": "bun",
+          "src": "assets/daily/3b00d0027807.webp"
+        }
+      ]
+    },
+    {
+      "number": "009",
+      "id": "009-mystery-casebook",
+      "title": "樹下附一本書",
+      "is_prologue": true,
+      "premise": "秋雪在神木高中一棵樹下撿到神秘事件簿；100個事件編號中只有001有內容，002–100只有編號，其餘完全空白。",
+      "cover": "assets/daily/ffe60ec92d84.webp",
+      "pages": [
+        "assets/daily/09a220d8c13d.webp",
+        "assets/daily/cd3ef8079fd5.webp",
+        "assets/daily/01234eacbf4e.webp",
+        "assets/daily/8b1ddd9637ea.webp",
+        "assets/daily/434496f2d3f3.webp",
+        "assets/daily/dd3749de7af3.webp",
+        "assets/daily/7951da44ad52.webp"
+      ],
+      "page_count": 7,
+      "photos": [
+        {
+          "id": "found",
+          "src": "assets/daily/ffe60ec92d84.webp"
+        },
+        {
+          "id": "selfie",
+          "src": "assets/daily/f102906477cf.webp"
+        },
+        {
+          "id": "first-spread",
+          "src": "assets/daily/b616d206c1ae.webp"
+        },
+        {
+          "id": "last-spread",
+          "src": "assets/daily/5b7f4f688752.webp"
+        }
+      ]
+    }
+  ],
+  "hyakumonogatari": {
+    "title": "神木高中百物語",
+    "premise": "秋雪在神木高中一棵樹下撿到「神秘事件簿」後，簿中的100件神秘事件好像依序找上404成員；她們可能好奇探索，也可能只聊天或偶然遇見。",
+    "world": {
+      "school_name": "神木高中",
+      "original_institution_name": "神木學園",
+      "location": "神木鎮",
+      "background": "神木學園本來是國小、國中、高中一條龍學校。不知道從什麼時候開始，神木鎮的人口開始外流，漸漸地沒有嬰兒在神木鎮被生出來，神木學園也就沒有辦法招收到小學生。當404成員升上高中後，國中部和國小部就變成舊校舍了。",
+      "town_future_background": "神木鎮總是發生怪事，後來消失在這個世界上。",
+      "nonexistent_club": "怪談研究社"
+    },
+    "cover_image": "assets/hyaku/94716411ffb6.webp",
+    "group_photo": "assets/hyaku/3a86d38ca8ac.webp",
+    "categories": [
+      {
+        "id": "C01",
+        "name": "舊校舍裡流傳的名字",
+        "number_start": 1,
+        "number_end": 10
+      },
+      {
+        "id": "C02",
+        "name": "鏡子、替身與不該被認出的東西",
+        "number_start": 11,
+        "number_end": 20
+      },
+      {
+        "id": "C03",
+        "name": "遊戲、禁忌與民俗來客",
+        "number_start": 21,
+        "number_end": 30
+      },
+      {
+        "id": "C04",
+        "name": "校舍裡比校舍更大的地方",
+        "number_start": 31,
+        "number_end": 40
+      },
+      {
+        "id": "C05",
+        "name": "過去沒有真正下課",
+        "number_start": 41,
+        "number_end": 50
+      },
+      {
+        "id": "C06",
+        "name": "轉生、前世與被交換的人生",
+        "number_start": 51,
+        "number_end": 60
+      },
+      {
+        "id": "C07",
+        "name": "校內網路不歡迎活人",
+        "number_start": 61,
+        "number_end": 70
+      },
+      {
+        "id": "C08",
+        "name": "手機、遊戲與舊媒體裡的東西",
+        "number_start": 71,
+        "number_end": 80
+      },
+      {
+        "id": "C09",
+        "name": "尚未發生的校園怪談",
+        "number_start": 81,
+        "number_end": 90
+      },
+      {
+        "id": "C10",
+        "name": "神木高中自己的百物語",
+        "number_start": 91,
+        "number_end": 100
+      }
+    ],
+    "stories": [
+      {
+        "number": 1,
+        "code": "SMH-001",
+        "num_str": "001",
+        "title": "第三間廁所的轉學生",
+        "category_id": "C01",
+        "summary": "舊國小部第三間廁所住著一名自稱剛轉學的女孩。她每天詢問自己的教室在哪裡，但她拿出的入學通知，日期正是國小部停止招生的那一天。",
+        "source_motif": "花子",
+        "timeline": "過去→現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/c3e65548d59b.webp",
+        "chapters": [
+          {
+            "seq": 1,
+            "scene_id": "hyaku-001-discovery-01",
+            "story_number": 1,
+            "story_code": "SMH-001",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "拾書隔天午休，秋雪經舊國小部遇轉學生。第三間廁所掛一年三班；自拍鏡中僅有書包；入學通知寫103年8月1日及報到地點第三間廁所，葉子投下課桌影。女孩要等第三間自己的下課鐘。群聊短暫聊便當筷子及拉鍊夾髮。",
+            "time_relation": "",
+            "participants": {},
+            "open_threads": [
+              "女孩姓名與教室未知",
+              "第三間的下課鐘尚未響起",
+              "鏡中只有書包",
+              "葉子影子像課桌",
+              "通知日期與停止招生日期尚未由角色確認",
+              "春花說明天可帶相紙",
+              "事件簿仍在秋雪袋中，002至100未顯字"
+            ],
+            "pages": [
+              "assets/hyaku/ec7132a99230.webp",
+              "assets/hyaku/3f5f53143e15.webp",
+              "assets/hyaku/b74d335cdbdb.webp",
+              "assets/hyaku/39af857d9723.webp",
+              "assets/hyaku/5893f4281977.webp",
+              "assets/hyaku/78c6b59b3975.webp",
+              "assets/hyaku/5cf69d83c0bf.webp",
+              "assets/hyaku/377bded83cfb.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "door",
+                "src": "assets/hyaku/c3e65548d59b.webp"
+              },
+              {
+                "id": "selfie",
+                "src": "assets/hyaku/9f0f65c284f7.webp"
+              },
+              {
+                "id": "notice",
+                "src": "assets/hyaku/f04a59d79c11.webp"
+              }
+            ],
+            "cover": "assets/hyaku/c3e65548d59b.webp"
+          },
+          {
+            "seq": 2,
+            "scene_id": "hyaku-001-investigation-01",
+            "story_number": 1,
+            "story_code": "SMH-001",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "書包浮出銅鈴響起，女孩打開第三間門，秋雪從門外拍到整間只有書包的教室；女孩借手機拍秋雪拿點名簿，粉筆懸浮，簿寫出席書包、缺席老師。秋雪沒簽名、沒代課，還簿後離開買麵包。後半午餐與借筷子副本接管。",
+            "time_relation": "",
+            "participants": {},
+            "open_threads": [
+              "轉學生仍在等老師",
+              "第三間裡的教室及書包同學",
+              "點名簿希望秋雪寫誰的名字未知",
+              "通知日期與停止招生日尚未核對",
+              "春花明天帶相紙之約尚未履行",
+              "事件簿未顯新頁"
+            ],
+            "pages": [
+              "assets/hyaku/860a4feca847.webp",
+              "assets/hyaku/fac326ba5adc.webp",
+              "assets/hyaku/29afad386ccd.webp",
+              "assets/hyaku/3badb89a75ca.webp",
+              "assets/hyaku/e6ad8994f39c.webp",
+              "assets/hyaku/6872753709ef.webp",
+              "assets/hyaku/18c0b9134067.webp",
+              "assets/hyaku/f82309d0823b.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "bell",
+                "src": "assets/hyaku/df609ba33e9d.webp"
+              },
+              {
+                "id": "room",
+                "src": "assets/hyaku/a9ce3df05bdf.webp"
+              },
+              {
+                "id": "ledger",
+                "src": "assets/hyaku/be18a7f4966c.webp"
+              }
+            ],
+            "cover": "assets/hyaku/df609ba33e9d.webp"
+          },
+          {
+            "seq": 3,
+            "scene_id": "hyaku-001-ending-01",
+            "story_number": 1,
+            "story_code": "SMH-001",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "女孩將春花相機包認成老師，借包接受新生報到；她終於進教室，異常教室消失，相機包歸還。事件解決後002才顯字。",
+            "time_relation": "調查篇隔天午休；春花履行帶洗印照片的約定",
+            "participants": {
+              "on_site": [
+                "qx",
+                "ch"
+              ],
+              "remote_chat": [
+                "dy",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "女孩姓名、來歷及日期仍不明",
+              "相機包懸浮及歸還粉筆未解釋",
+              "書籤葉子的椅子影子",
+              "002已顯字尚未開始"
+            ],
+            "pages": [
+              "assets/hyaku/ec5b53c828f0.webp",
+              "assets/hyaku/56b0391c1fc2.webp",
+              "assets/hyaku/ce80742782bb.webp",
+              "assets/hyaku/e15d3e7103da.webp",
+              "assets/hyaku/5c3402b4c516.webp",
+              "assets/hyaku/620d9505caf9.webp",
+              "assets/hyaku/fc3a37107504.webp",
+              "assets/hyaku/f639f9e9bc1e.webp"
+            ],
+            "page_count": 8,
+            "photos": [],
+            "cover": "assets/hyaku/ec5b53c828f0.webp"
+          }
+        ],
+        "total_pages": 24
+      },
+      {
+        "number": 2,
+        "code": "SMH-002",
+        "num_str": "002",
+        "title": "紅紙、藍紙與空白考卷",
+        "category_id": "C01",
+        "summary": "高中部廁所會有人從門縫遞入紅、藍兩張紙，要求選一張。選過的人隔天收到同色考卷，上面的題目全是只有自己知道的秘密。",
+        "source_motif": "紅披風",
+        "timeline": "現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/9a01a76e3ae0.webp",
+        "chapters": [
+          {
+            "seq": 4,
+            "scene_id": "hyaku-002-discovery-01",
+            "story_number": 2,
+            "story_code": "SMH-002",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "夏風在高中部廁所選了藍紙；鏡中卻映紅色。隔天藍紙出現只有她知道的雞排秘密考題，群聊歪樓到大家的午餐袋。",
+            "time_relation": "001結局後的下一個上課日放學前，及再隔天早自習前",
+            "participants": {
+              "on_site": [
+                "xf"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy",
+                "ch"
+              ]
+            },
+            "open_threads": [
+              "門外聲音說明天收，收取者與方式不明",
+              "夏風選藍紙，鏡中紅紙",
+              "考卷出現雞排秘密題；尚未作答，其餘空白",
+              "紅色影子",
+              "兔子夾下課借春花之約"
+            ],
+            "pages": [
+              "assets/hyaku/4be19f5ce11c.webp",
+              "assets/hyaku/6557955aa039.webp",
+              "assets/hyaku/6180754e3d4d.webp",
+              "assets/hyaku/0fe2f2067c0b.webp",
+              "assets/hyaku/63c220cc0e09.webp",
+              "assets/hyaku/d1dd1099f686.webp",
+              "assets/hyaku/b841ab23cc70.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "papers",
+                "src": "assets/hyaku/9a01a76e3ae0.webp"
+              },
+              {
+                "id": "selfie",
+                "src": "assets/hyaku/9321011eb888.webp"
+              },
+              {
+                "id": "exam",
+                "src": "assets/hyaku/56ffb38925f3.webp"
+              }
+            ],
+            "cover": "assets/hyaku/9a01a76e3ae0.webp"
+          },
+          {
+            "seq": 5,
+            "scene_id": "hyaku-002-investigation-01",
+            "story_number": 2,
+            "story_code": "SMH-002",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "夏風午休交兔子夾給春花；藍考卷自己站起來，新題問誰擦掉答案，橡皮屑懸浮成問號。對面空椅出現紅紙鶴，投下藍紙影。兩人未填答案、未收卷，事件尚未解決。",
+            "time_relation": "發現篇考卷顯字的同一天午休",
+            "participants": {
+              "on_site": [
+                "xf",
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy"
+              ]
+            },
+            "open_threads": [
+              "藍考卷兩題未作答，收卷方式不明",
+              "第二題問誰把我的答案擦掉；誰的答案未知",
+              "紅紙鶴與昨日紅紙關係未確認",
+              "紅紙鶴留原位對著橡皮擦，春花回頭拿橡皮擦",
+              "003未顯字"
+            ],
+            "pages": [
+              "assets/hyaku/4d41113e2526.webp",
+              "assets/hyaku/9adf1f304bcb.webp",
+              "assets/hyaku/25fb42778792.webp",
+              "assets/hyaku/b595b227fc01.webp",
+              "assets/hyaku/d8b597fe9724.webp",
+              "assets/hyaku/f058b9dbb104.webp",
+              "assets/hyaku/ee0b1988805a.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "lunch",
+                "src": "assets/hyaku/a2339def7f9e.webp"
+              },
+              {
+                "id": "question",
+                "src": "assets/hyaku/63912f2dbe1e.webp"
+              },
+              {
+                "id": "crane",
+                "src": "assets/hyaku/b345bd444b9b.webp"
+              }
+            ],
+            "cover": "assets/hyaku/a2339def7f9e.webp"
+          },
+          {
+            "seq": 6,
+            "scene_id": "hyaku-002-ending-01",
+            "story_number": 2,
+            "story_code": "SMH-002",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "紙鶴抱住橡皮擦；夏風說交白卷，藍紙顯示收件人是橡皮擦。春花借橡皮擦清除題目，空白驗收完成，紅藍紙恢復普通狀態。眾人原以為要填答案，其實紙要被擦成白卷。003在收卷異常停止後顯字。",
+            "time_relation": "緊接調查篇同日午休末段",
+            "participants": {
+              "on_site": [
+                "xf",
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy"
+              ]
+            },
+            "open_threads": [
+              "考題為何知道雞排秘密未解釋",
+              "橡皮擦聞起來像炸雞",
+              "黃色兔子夾仍借春花",
+              "003已顯字尚未開始"
+            ],
+            "pages": [
+              "assets/hyaku/45c934a9b4d2.webp",
+              "assets/hyaku/fe9047894a18.webp",
+              "assets/hyaku/cdd6262a39f5.webp",
+              "assets/hyaku/de7a871f5f1a.webp",
+              "assets/hyaku/49e4423bd5ca.webp",
+              "assets/hyaku/70a2b3398c5c.webp",
+              "assets/hyaku/34d4aea0c4f8.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "hug",
+                "src": "assets/hyaku/4dcea9d1cfc2.webp"
+              },
+              {
+                "id": "receipt",
+                "src": "assets/hyaku/d3ec90c502d1.webp"
+              },
+              {
+                "id": "page003",
+                "src": "assets/hyaku/d417b9a5a317.webp"
+              }
+            ],
+            "cover": "assets/hyaku/4dcea9d1cfc2.webp"
+          }
+        ],
+        "total_pages": 21
+      },
+      {
+        "number": 3,
+        "code": "SMH-003",
+        "num_str": "003",
+        "title": "第十三階沒有落腳處",
+        "category_id": "C01",
+        "summary": "舊國中部樓梯白天只有十二階，黃昏卻多出一階。踩上去的人仍能和同伴交談，身影卻出現在樓梯下方封死的牆裡。",
+        "source_motif": "十三階梯",
+        "timeline": "現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/07a3d70cb7e8.webp",
+        "chapters": [
+          {
+            "seq": 7,
+            "scene_id": "hyaku-003-discovery-01",
+            "story_number": 3,
+            "story_code": "SMH-003",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "冬月為取落在舊國中部連廊的帆布袋經樓梯，黃昏多出13階。她以為已踏到平台，春花卻在樓梯下封死的牆裡看見她；本人仍站在樓梯平台，自拍窗中臉的位置卻是牆。未解決。",
+            "time_relation": "002結局後的下一個上課日黃昏",
+            "participants": {
+              "on_site": [
+                "dy",
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "冬月在平台與牆中身影的位置不一致",
+              "窗中反射的臉為牆面",
+              "牆下告示僅見請勿",
+              "冬月前面的窗戶慢慢變矮",
+              "004尚未顯字"
+            ],
+            "pages": [
+              "assets/hyaku/a35c6f01fad9.webp",
+              "assets/hyaku/b9ea0dcee62b.webp",
+              "assets/hyaku/89cc536d9d51.webp",
+              "assets/hyaku/c89b5c6ef6ad.webp",
+              "assets/hyaku/12b21a098cf0.webp",
+              "assets/hyaku/3d14f18b197b.webp",
+              "assets/hyaku/f20363155a6b.webp"
+            ],
+            "page_count": 7,
+            "photos": [],
+            "cover": "assets/hyaku/a35c6f01fad9.webp"
+          },
+          {
+            "seq": 8,
+            "scene_id": "hyaku-003-investigation-01",
+            "story_number": 3,
+            "story_code": "SMH-003",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "冬月身旁窗戶縮到膝蓋高度，春花看到牆中冬月提起袋子後露出請勿佔用座位告示；冬月的影子變成空椅子，身後傳來禮貌借過聲。仍未離開異常平台，事件未解決。",
+            "time_relation": "緊接003發現篇同日17:16",
+            "participants": {
+              "on_site": [
+                "dy",
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "冬月仍在異常平台，牆中身影未消失",
+              "窗戶縮至膝蓋高度",
+              "請勿佔用座位告示與空椅影子",
+              "不明聲音說同學妳坐反了，冬月尚未回話",
+              "004未顯字"
+            ],
+            "pages": [
+              "assets/hyaku/cfa6ad85cf67.webp",
+              "assets/hyaku/2b0665b5764e.webp",
+              "assets/hyaku/cf416237b2e5.webp",
+              "assets/hyaku/aef454d5109a.webp",
+              "assets/hyaku/ee29a2481260.webp",
+              "assets/hyaku/6aadd0d0bf13.webp",
+              "assets/hyaku/537c956fed9f.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "window",
+                "src": "assets/hyaku/07a3d70cb7e8.webp"
+              },
+              {
+                "id": "notice",
+                "src": "assets/hyaku/373f0158f2f6.webp"
+              },
+              {
+                "id": "shadow",
+                "src": "assets/hyaku/212272f05563.webp"
+              }
+            ],
+            "cover": "assets/hyaku/07a3d70cb7e8.webp"
+          },
+          {
+            "seq": 9,
+            "scene_id": "hyaku-003-ending-01",
+            "story_number": 3,
+            "story_code": "SMH-003",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "不明聲音其實在叫坐反的椅子。椅子借用了冬月的影子，連她一起留住；誤會指出後冬月回到春花身邊，樓梯恢復十二階。袋裡留下投出階梯影子的迷你椅，004才顯字。最後群聊歪樓到找髮圈。",
+            "time_relation": "緊接003調查篇同日17:27",
+            "participants": {
+              "on_site": [
+                "dy",
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "聲音身分與椅子借影子的方式未知",
+              "迷你椅由冬月用手帕包著，仍投出階梯影",
+              "004已顯字但尚未開始"
+            ],
+            "pages": [
+              "assets/hyaku/dd4e204f19ce.webp",
+              "assets/hyaku/9bf1647fb9ec.webp",
+              "assets/hyaku/dc986fe8083b.webp",
+              "assets/hyaku/057a60cd497d.webp",
+              "assets/hyaku/7ac1e13f09c7.webp",
+              "assets/hyaku/b16950b23301.webp",
+              "assets/hyaku/7eac82be6e01.webp",
+              "assets/hyaku/7ed300f8f691.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "bow",
+                "src": "assets/hyaku/fb347d4cb441.webp"
+              },
+              {
+                "id": "wallchair",
+                "src": "assets/hyaku/8fe558a064ed.webp"
+              },
+              {
+                "id": "returned",
+                "src": "assets/hyaku/76e8e6d98899.webp"
+              },
+              {
+                "id": "mini",
+                "src": "assets/hyaku/3ddcfe89ac80.webp"
+              }
+            ],
+            "cover": "assets/hyaku/fb347d4cb441.webp"
+          }
+        ],
+        "total_pages": 22
+      },
+      {
+        "number": 4,
+        "code": "SMH-004",
+        "num_str": "004",
+        "title": "鋼琴少彈了一個音",
+        "category_id": "C01",
+        "summary": "音樂教室每晚都傳出同一段缺音旋律。404找到舊樂譜，發現缺少的音符位置，恰好對應當年合唱團一名學生被塗掉的名字。",
+        "source_motif": "夜半鋼琴",
+        "timeline": "過去→現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/1573c0a5e34a.webp",
+        "chapters": [
+          {
+            "seq": 10,
+            "scene_id": "hyaku-004-discovery-01",
+            "story_number": 4,
+            "story_code": "SMH-004",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "秋雪拍出事件簿004的新內容與浮起的墨點。春花回音樂教室拿水壺，聽見反覆缺一拍的旋律，自拍中琴蓋與鏡中不同；無人按鍵卻有鍵下陷，舊樂譜的一枚音符浮在紙前。旋律空拍裡傳來微弱的到聲。尚未查閱合唱名冊，事件未解決。",
+            "time_relation": "003結局後同日17:41起；補呈004新章內容顯現",
+            "participants": {
+              "on_site": [
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "004新墨點曾懸浮，005未顯字",
+              "鋼琴實體與鏡中琴蓋不同",
+              "無人按鍵的缺音旋律與音符影子",
+              "原先空譜架多出舊樂譜，音符浮起",
+              "空拍中有到聲，來源未知",
+              "合唱名冊尚未找到或查閱",
+              "003迷你椅仍由冬月保管，未作004道具"
+            ],
+            "pages": [
+              "assets/hyaku/5e4f7e0447d4.webp",
+              "assets/hyaku/5f21e10cf6de.webp",
+              "assets/hyaku/37e293c31644.webp",
+              "assets/hyaku/fe9d16925065.webp",
+              "assets/hyaku/ddeb708cccfc.webp",
+              "assets/hyaku/00093e1c7318.webp",
+              "assets/hyaku/8b9effdcf4b7.webp",
+              "assets/hyaku/ac808a23018d.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "page004",
+                "src": "assets/hyaku/1573c0a5e34a.webp"
+              },
+              {
+                "id": "selfie",
+                "src": "assets/hyaku/047d46a273e5.webp"
+              },
+              {
+                "id": "key",
+                "src": "assets/hyaku/186aba6ef847.webp"
+              },
+              {
+                "id": "score",
+                "src": "assets/hyaku/7a4f0ba9a262.webp"
+              }
+            ],
+            "cover": "assets/hyaku/1573c0a5e34a.webp"
+          },
+          {
+            "seq": 11,
+            "scene_id": "hyaku-004-investigation-01",
+            "story_number": 4,
+            "story_code": "SMH-004",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "春花聽見到聲後，浮起的音符停在水壺蓋。譜後舊合唱點名簿有被塗掉的姓名與浮起的出席勾。音符又移到春花髮夾上；五線譜線脫離紙面伸向她，角落有代唱字樣。她哼音時旋律暫停，聽見不是妳的名字。尚未解決。",
+            "time_relation": "緊接004發現篇，同日17:57至18:13，放學後入夜",
+            "participants": {
+              "on_site": [
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "塗黑姓名仍無法辨識",
+              "第三行出席勾離紙懸浮",
+              "音符留在春花髮夾上方跟著移動",
+              "譜線朝春花彎，角落代唱字樣",
+              "春花哼音後旋律暫停，聲音說不是妳的名字",
+              "005未顯字"
+            ],
+            "pages": [
+              "assets/hyaku/224e36089e4a.webp",
+              "assets/hyaku/86a3f1b98419.webp",
+              "assets/hyaku/3b7218722aa1.webp",
+              "assets/hyaku/a7d832c4d333.webp",
+              "assets/hyaku/8ee57285ff32.webp",
+              "assets/hyaku/7e9c08fe8a87.webp",
+              "assets/hyaku/a2856dac0dbf.webp",
+              "assets/hyaku/8e833cb731c5.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "bottle",
+                "src": "assets/hyaku/8ae328c5a403.webp"
+              },
+              {
+                "id": "roster",
+                "src": "assets/hyaku/2691d8189e6e.webp"
+              },
+              {
+                "id": "selfie",
+                "src": "assets/hyaku/5a00e593cd4b.webp"
+              },
+              {
+                "id": "threads",
+                "src": "assets/hyaku/e34ea0246459.webp"
+              }
+            ],
+            "cover": "assets/hyaku/8ae328c5a403.webp"
+          },
+          {
+            "seq": 12,
+            "scene_id": "hyaku-004-investigation-02",
+            "story_number": 4,
+            "story_code": "SMH-004",
+            "stage": "investigation",
+            "part": 2,
+            "stage_label": "調查篇②",
+            "summary": "春花拿下髮夾，音符仍勾著髮夾懸浮。點名簿塗黑墨線翹起露出林姓，其餘名字未明；背面寫今日不唱，耳朵鉛筆畫離紙。譜線指向貼聽字的空椅，聲音說今天輪到她聽。春花尚未坐下，異常未解決。",
+            "time_relation": "同日18:14至18:30，緊接調查篇，校園入夜",
+            "participants": {
+              "on_site": [
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "姓名只露出林姓，其餘遮住",
+              "名冊背面今日不唱，無日期，耳朵線畫離紙",
+              "譜線指向貼聽字的椅子，春花未坐",
+              "今天輪到她聽中的她身分不明",
+              "音符懸在桌旁，髮夾與水壺放桌上",
+              "旋律仍缺同一個音，005未顯字"
+            ],
+            "pages": [
+              "assets/hyaku/d84754fc6a8f.webp",
+              "assets/hyaku/7590351ae7ce.webp",
+              "assets/hyaku/bd28da6958ae.webp",
+              "assets/hyaku/33435d2c8452.webp",
+              "assets/hyaku/6025fdb12997.webp",
+              "assets/hyaku/abd386dd33cd.webp",
+              "assets/hyaku/d0d7006d9c14.webp",
+              "assets/hyaku/c92f58e9f915.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "clip",
+                "src": "assets/hyaku/aa0f897d3923.webp"
+              },
+              {
+                "id": "name",
+                "src": "assets/hyaku/49ecfb97f1de.webp"
+              },
+              {
+                "id": "back",
+                "src": "assets/hyaku/d0963dc6a95d.webp"
+              },
+              {
+                "id": "seat",
+                "src": "assets/hyaku/8a84965a8437.webp"
+              }
+            ],
+            "cover": "assets/hyaku/aa0f897d3923.webp"
+          },
+          {
+            "seq": 13,
+            "scene_id": "hyaku-004-ending-01",
+            "story_number": 4,
+            "story_code": "SMH-004",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "春花準備坐時音符先坐到聽字椅。她說林同學有來只是今天不唱，琴聲回應原來不用等她唱。代唱誤會解除後音符歸譜、旋律完整、出席勾落紙；春花取回髮夾離開教室。秋雪在事件平息後看見並拍下005新頁。林同學全名、聲音身分與耳形影子未解釋。",
+            "time_relation": "同日18:31至18:47，緊接調查續篇",
+            "participants": {
+              "on_site": [
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy",
+                "xf"
+              ]
+            },
+            "open_threads": [
+              "林同學全名與聲音身分不明",
+              "音符歸譜後耳形影子仍在",
+              "髮夾留下音符形影子",
+              "005人體模型的點名簿已顯字但尚未開始",
+              "006至100只有編號"
+            ],
+            "pages": [
+              "assets/hyaku/a3f708fbd46e.webp",
+              "assets/hyaku/a51182f88832.webp",
+              "assets/hyaku/569287377689.webp",
+              "assets/hyaku/f6d289bb6f43.webp",
+              "assets/hyaku/76a2c6bfea9e.webp",
+              "assets/hyaku/4f24301f37ea.webp",
+              "assets/hyaku/518bb964b618.webp",
+              "assets/hyaku/0cb15a3b9325.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "seat",
+                "src": "assets/hyaku/db18e476e65d.webp"
+              },
+              {
+                "id": "score",
+                "src": "assets/hyaku/ac899308b6a2.webp"
+              },
+              {
+                "id": "leave",
+                "src": "assets/hyaku/7b9de9d81e7b.webp"
+              },
+              {
+                "id": "page005",
+                "src": "assets/hyaku/53ca3be01499.webp"
+              }
+            ],
+            "cover": "assets/hyaku/db18e476e65d.webp"
+          }
+        ],
+        "total_pages": 32
+      },
+      {
+        "number": 5,
+        "code": "SMH-005",
+        "num_str": "005",
+        "title": "人體模型的點名簿",
+        "category_id": "C01",
+        "summary": "生物教室的人體模型夜裡會逐班點名。被它記為缺席的人，隔天會暫時失去一種感官，而模型身上對應的部位開始變得像活的。",
+        "source_motif": "活動人體模型",
+        "timeline": "現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/c4f991fb2344.webp",
+        "chapters": [
+          {
+            "seq": 14,
+            "scene_id": "hyaku-005-discovery-01",
+            "story_number": 5,
+            "story_code": "SMH-005",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "夏風到校吃早餐卻聞不到蒜味，自拍蒸氣呈鼻形。冬月交作業簿時看見模型鼻子有血色，旁邊夜間點名簿記夏風缺席、鼻子代到。夏風袋邊鼻影落在手帕上。眾人未查明，歪樓聊手帕洗滌與口袋紙屑。",
+            "time_relation": "004結局隔天早上07:10至07:28",
+            "participants": {
+              "on_site": [
+                "dy",
+                "xf"
+              ],
+              "remote_chat": [
+                "qx",
+                "ch"
+              ]
+            },
+            "open_threads": [
+              "夏風聞不到氣味但能嚐鹹，嗅覺未恢復",
+              "模型鼻子有血色且似乎吸氣",
+              "夜間點名簿寫夏風缺席、鼻子代到，紅字立起",
+              "鼻形影子落在夏風粉紅手帕",
+              "006至100仍只有編號",
+              "秋雪口袋的石頭來歷未交代"
+            ],
+            "pages": [
+              "assets/hyaku/c981855ef0a8.webp",
+              "assets/hyaku/e9aa6ce647b5.webp",
+              "assets/hyaku/852b6f624f94.webp",
+              "assets/hyaku/dbe3a608a30d.webp",
+              "assets/hyaku/5c7d625caf30.webp",
+              "assets/hyaku/ae635cfea2c1.webp",
+              "assets/hyaku/858ec46626d1.webp",
+              "assets/hyaku/e607f5ca0570.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "selfie",
+                "src": "assets/hyaku/c4f991fb2344.webp"
+              },
+              {
+                "id": "model",
+                "src": "assets/hyaku/cd534f837cf2.webp"
+              },
+              {
+                "id": "ledger",
+                "src": "assets/hyaku/15d482e2388b.webp"
+              },
+              {
+                "id": "bag",
+                "src": "assets/hyaku/17c3edbe5b29.webp"
+              }
+            ],
+            "cover": "assets/hyaku/c4f991fb2344.webp"
+          },
+          {
+            "seq": 15,
+            "scene_id": "hyaku-005-discovery-02",
+            "story_number": 5,
+            "story_code": "SMH-005",
+            "stage": "discovery",
+            "part": 2,
+            "stage_label": "發現篇②",
+            "summary": "秋雪收起普通石頭；夏風到教室後粉紅手帕鼓起，鉛筆懸浮。冬月走廊接水時，自己的筆記本上飄出夜間點名紙條，寫鼻子代到、本人待補。夏風沒答話，手帕上卻浮出有字。嗅覺未恢復，眾人不清楚誰替誰答到，暫停聊天準備上課。",
+            "time_relation": "同日07:29至07:47，接續發現篇第一段",
+            "participants": {
+              "on_site": [
+                "xf",
+                "dy"
+              ],
+              "remote_chat": [
+                "qx",
+                "ch"
+              ]
+            },
+            "open_threads": [
+              "夏風嗅覺未恢復",
+              "紙條本人指誰未知，紙留在冬月教室外窗台",
+              "手帕上有字與小聲回答來源不明，字已消散但手帕仍溫暖",
+              "生物教室模型及點名簿未再查看",
+              "006至100仍只有編號"
+            ],
+            "pages": [
+              "assets/hyaku/715c35f16a26.webp",
+              "assets/hyaku/6448c6e26dff.webp",
+              "assets/hyaku/d7d3775d5f2b.webp",
+              "assets/hyaku/587c3b4bc0d2.webp",
+              "assets/hyaku/4ebdc1954621.webp",
+              "assets/hyaku/a726128a097f.webp",
+              "assets/hyaku/28c304236630.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "cloth",
+                "src": "assets/hyaku/5a1d7288c697.webp"
+              },
+              {
+                "id": "slip",
+                "src": "assets/hyaku/b60219e77e42.webp"
+              },
+              {
+                "id": "reply",
+                "src": "assets/hyaku/aa2b1ea7426c.webp"
+              }
+            ],
+            "cover": "assets/hyaku/5a1d7288c697.webp"
+          },
+          {
+            "seq": 16,
+            "scene_id": "hyaku-005-investigation-01",
+            "story_number": 5,
+            "story_code": "SMH-005",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "夏風放學買麵包仍聞不到香氣，卻拍到白霧穿過玻璃。公車空位出現本人紙牌與坐姿影子，下車後紙牌變成代到未退，影子依舊跟著。群內比較早晨的紙條和照片，未解決。夏風起身時影子也站了起來。",
+            "time_relation": "同日放學後17:24–17:49",
+            "participants": {
+              "on_site": [
+                "xf"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy",
+                "ch"
+              ]
+            },
+            "open_threads": [
+              "夏風仍聞不到氣味",
+              "紙牌折起寫本人，攤開寫代到未退",
+              "坐影也會起身",
+              "006只有編號"
+            ],
+            "pages": [
+              "assets/hyaku/b21b1ca39709.webp",
+              "assets/hyaku/b6394f21d6aa.webp",
+              "assets/hyaku/d261c6e0cfce.webp",
+              "assets/hyaku/c996230ff68a.webp",
+              "assets/hyaku/049ea1bb34b0.webp",
+              "assets/hyaku/89842f1d26ce.webp",
+              "assets/hyaku/b9098ab219c9.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "bakery",
+                "src": "assets/hyaku/6857b95dcddb.webp"
+              },
+              {
+                "id": "bus",
+                "src": "assets/hyaku/f583a020d09e.webp"
+              },
+              {
+                "id": "ticket",
+                "src": "assets/hyaku/8f2393c621f4.webp"
+              }
+            ],
+            "cover": "assets/hyaku/6857b95dcddb.webp"
+          },
+          {
+            "seq": 17,
+            "scene_id": "hyaku-005-investigation-02",
+            "story_number": 5,
+            "story_code": "SMH-005",
+            "stage": "investigation",
+            "part": 2,
+            "stage_label": "調查篇②",
+            "summary": "夏風回到家，影子跟到玄關，紙條在餐桌浮起顯示本人待補。倒水後影子坐在杯壁，像在等待點名，嗅覺尚未恢復。",
+            "time_relation": "同日18:06至18:29",
+            "participants": {
+              "on_site": [
+                "xf"
+              ],
+              "remote_chat": [
+                "qx",
+                "dy",
+                "ch"
+              ]
+            },
+            "open_threads": [
+              "夏風仍聞不到氣味",
+              "本人待補指誰",
+              "坐影留在舊水杯",
+              "006仍只有編號"
+            ],
+            "pages": [
+              "assets/hyaku/54228c1a93b9.webp",
+              "assets/hyaku/e957d000855a.webp",
+              "assets/hyaku/c8d23b72f927.webp",
+              "assets/hyaku/cce98a746d3e.webp",
+              "assets/hyaku/dfc47da2e64a.webp",
+              "assets/hyaku/a32d0b156cae.webp",
+              "assets/hyaku/295819cdb26c.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "door",
+                "src": "assets/hyaku/985e65886601.webp"
+              },
+              {
+                "id": "slip",
+                "src": "assets/hyaku/b6383a7f9a7e.webp"
+              },
+              {
+                "id": "glass",
+                "src": "assets/hyaku/ce3caa65e768.webp"
+              }
+            ],
+            "cover": "assets/hyaku/985e65886601.webp"
+          },
+          {
+            "seq": 18,
+            "scene_id": "hyaku-005-ending-01",
+            "story_number": 5,
+            "story_code": "SMH-005",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "夏風接班後恢復嗅覺。翌日點名簿確認代班已退，秋雪看到006顯字。",
+            "time_relation": "晚餐後與翌晨",
+            "participants": {},
+            "open_threads": [
+              "橘子皮留下的椅子形狀"
+            ],
+            "pages": [
+              "assets/hyaku/7d3eee483d3d.webp",
+              "assets/hyaku/8ddc1ce6f6ff.webp",
+              "assets/hyaku/f75906e6dba7.webp",
+              "assets/hyaku/9e92a9592dc6.webp",
+              "assets/hyaku/d716797dde5c.webp",
+              "assets/hyaku/f15052abf40e.webp",
+              "assets/hyaku/b99857e4266d.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "book",
+                "src": "assets/hyaku/c5bce3477b7c.webp"
+              },
+              {
+                "id": "citrus",
+                "src": "assets/hyaku/b44342df5137.webp"
+              },
+              {
+                "id": "cup",
+                "src": "assets/hyaku/defae50767b2.webp"
+              },
+              {
+                "id": "receipt",
+                "src": "assets/hyaku/c89bc0b9d56e.webp"
+              }
+            ],
+            "cover": "assets/hyaku/c5bce3477b7c.webp"
+          }
+        ],
+        "total_pages": 36
+      },
+      {
+        "number": 6,
+        "code": "SMH-006",
+        "num_str": "006",
+        "title": "會換人的校長肖像",
+        "category_id": "C01",
+        "summary": "校史室的歷任校長肖像會在沒人注視時互換面孔。只有最早那張畫始終不變，畫中人卻穿著現在的學生制服。",
+        "source_motif": "活動肖像畫",
+        "timeline": "過去→現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/e891802101df.webp",
+        "chapters": [
+          {
+            "seq": 19,
+            "scene_id": "hyaku-006-discovery-01",
+            "story_number": 6,
+            "story_code": "SMH-006",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "春花歸還橘椅時拍到兩位校長互換面孔。最早的肖像穿現代制服。關門後老師朝室內喊同學，春花發現鑰匙還在身上。",
+            "time_relation": "005翌晨顯字後，同日上午第一節下課前後",
+            "participants": {},
+            "open_threads": [
+              "老師在叫誰",
+              "春花要還鑰匙"
+            ],
+            "pages": [
+              "assets/hyaku/bbf6b5c62c92.webp",
+              "assets/hyaku/4c535dba6e32.webp",
+              "assets/hyaku/46ffa86e2dab.webp",
+              "assets/hyaku/113b0ac254e4.webp",
+              "assets/hyaku/d002b5042101.webp",
+              "assets/hyaku/f4a8e6e44d48.webp",
+              "assets/hyaku/d20e47256923.webp"
+            ],
+            "page_count": 7,
+            "photos": [
+              {
+                "id": "before",
+                "src": "assets/hyaku/e891802101df.webp"
+              },
+              {
+                "id": "after",
+                "src": "assets/hyaku/88035aa0c93b.webp"
+              },
+              {
+                "id": "first",
+                "src": "assets/hyaku/eaf148565bb7.webp"
+              }
+            ],
+            "cover": "assets/hyaku/e891802101df.webp"
+          },
+          {
+            "seq": 20,
+            "scene_id": "hyaku-006-investigation-01",
+            "story_number": 6,
+            "story_code": "SMH-006",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "還完鑰匙的同日放學後四人搬譜架，在舊國中部校長室發現整排歷任肖像都換成自己的臉，拍了合照後歪樓聊披薩。 中途聊到外套口袋的栗子，最後把音叉當餐叉。",
+            "time_relation": "同日放學後",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [
+              "校長室四張肖像為何變成404",
+              "校史室最早肖像的關聯未知"
+            ],
+            "pages": [
+              "assets/hyaku/3270b6ff0022.webp",
+              "assets/hyaku/1f1c36ca3e14.webp",
+              "assets/hyaku/ddf095eeea92.webp",
+              "assets/hyaku/a2d24ec447b0.webp",
+              "assets/hyaku/9c10ab1108b2.webp",
+              "assets/hyaku/42cd9b813f53.webp",
+              "assets/hyaku/6d1dcb80211b.webp",
+              "assets/hyaku/4a3b8d21e118.webp",
+              "assets/hyaku/be9352ab68a4.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "door",
+                "src": "assets/hyaku/856fbf7a95af.webp"
+              },
+              {
+                "id": "pair",
+                "src": "assets/hyaku/52b2513fa849.webp"
+              },
+              {
+                "id": "cap",
+                "src": "assets/hyaku/3ef2e3d83488.webp"
+              },
+              {
+                "id": "group",
+                "src": "assets/hyaku/bc19500f03e6.webp"
+              }
+            ],
+            "cover": "assets/hyaku/856fbf7a95af.webp"
+          },
+          {
+            "seq": 21,
+            "scene_id": "hyaku-006-investigation-02",
+            "story_number": 6,
+            "story_code": "SMH-006",
+            "stage": "investigation",
+            "part": 2,
+            "stage_label": "調查篇②",
+            "summary": "秋雪亮出音叉時，四幅畫陸續留下空椅；舊相冊出現四個離去的背影。披薩送到後，大家開始替春花的栗子添家具。",
+            "time_relation": "同日16:25起，放學後",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [
+              "舊相片裡四人的背影走去哪裡",
+              "校史室最早肖像的關聯未知"
+            ],
+            "pages": [
+              "assets/hyaku/f2571fedbe4b.webp",
+              "assets/hyaku/b9b8a8f1c380.webp",
+              "assets/hyaku/ccbb45d97a1b.webp",
+              "assets/hyaku/810b48a68d87.webp",
+              "assets/hyaku/398f59c32670.webp",
+              "assets/hyaku/4f520653bbbe.webp",
+              "assets/hyaku/f343cf55be6b.webp",
+              "assets/hyaku/20847ef80822.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "fork",
+                "src": "assets/hyaku/7150ff7d9be4.webp"
+              },
+              {
+                "id": "chairs",
+                "src": "assets/hyaku/00f6747c679c.webp"
+              },
+              {
+                "id": "album",
+                "src": "assets/hyaku/461ef47a75bf.webp"
+              },
+              {
+                "id": "pizza",
+                "src": "assets/hyaku/b777666303e0.webp"
+              }
+            ],
+            "cover": "assets/hyaku/7150ff7d9be4.webp"
+          },
+          {
+            "seq": 22,
+            "scene_id": "hyaku-006-ending-01",
+            "story_number": 6,
+            "story_code": "SMH-006",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "同日16:52起，放學後收拾離開舊校長室至校門口長椅",
+            "time_relation": "同日16:52起，放學後收拾離開舊校長室至校門口長椅",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/9f832cbfb35f.webp",
+              "assets/hyaku/3c7ae588fae3.webp",
+              "assets/hyaku/ee5fc235b17d.webp",
+              "assets/hyaku/19e544bbca16.webp",
+              "assets/hyaku/44722c627af2.webp",
+              "assets/hyaku/67dd382df263.webp",
+              "assets/hyaku/11c55e7bc287.webp",
+              "assets/hyaku/adc05e23a1d4.webp",
+              "assets/hyaku/d63da45d3a0f.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "return_frames",
+                "src": "assets/hyaku/ecf316b1f2ff.webp"
+              },
+              {
+                "id": "first_portrait",
+                "src": "assets/hyaku/f9f4359ff857.webp"
+              },
+              {
+                "id": "hallway_selfie",
+                "src": "assets/hyaku/1112ce16bf94.webp"
+              },
+              {
+                "id": "chestnut_table",
+                "src": "assets/hyaku/028cf4fecce6.webp"
+              }
+            ],
+            "cover": "assets/hyaku/ecf316b1f2ff.webp"
+          }
+        ],
+        "total_pages": 33
+      },
+      {
+        "number": 7,
+        "code": "SMH-007",
+        "num_str": "007",
+        "title": "操場上的夜行銅像",
+        "category_id": "C01",
+        "summary": "校園銅像每夜移動一步，腳下留下濕泥。404畫出它的行進路線後，發現它正沿著一座早已拆除的教室輪廓巡走。",
+        "source_motif": "夜行校園雕像",
+        "timeline": "現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/eb3c6fe1f33b.webp",
+        "chapters": [
+          {
+            "seq": 23,
+            "scene_id": "hyaku-007-discovery-01",
+            "story_number": 7,
+            "story_code": "SMH-007",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "承接前篇006結局隔日早晨，秋雪在教室發現神秘事件簿自動顯現007《操場上的夜行銅像》的標題與內容（008至100仍維持空白），夾頁的葉子書籤更投出小銅像與泥腳印的影子。早自習前夏風經過操場邊自拍時，發現晴天操場上的銅像竟踩出底座半步並留下一圈濕泥；第一節下課後冬月與秋雪在操場邊記錄等距轉九十度的濕泥腳印，春花從二樓高二走廊俯拍全景，眾人這才發現泥印路線竟沿著一座早已拆除的舊木造教室輪廓巡走，並留有前後門缺口與不存在的窗格淡影。全篇遵循 stay_on_topic 抽籤結果，穿插橘貓碟子與溫豆漿兩段一閃而過的無關短句，包含4張含可見異常的生活照／自拍照與3張本人貼圖。",
+            "time_relation": "隔日早晨07:42起，早自習前至第一節下課前，四人分別在教室、操場邊與二樓走廊",
+            "participants": {
+              "on_site": [
+                "xf",
+                "dy",
+                "qx"
+              ],
+              "remote_chat": [
+                "ch"
+              ]
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/fb86e7267e91.webp",
+              "assets/hyaku/a59183055eaf.webp",
+              "assets/hyaku/dc048e0b3894.webp",
+              "assets/hyaku/7b8679bc9642.webp",
+              "assets/hyaku/59649b309b37.webp",
+              "assets/hyaku/2e8c0f3a4beb.webp",
+              "assets/hyaku/cf72e64d8569.webp",
+              "assets/hyaku/f28ff5372446.webp"
+            ],
+            "page_count": 8,
+            "photos": [
+              {
+                "id": "casebook_007_page",
+                "src": "assets/hyaku/eb3c6fe1f33b.webp"
+              },
+              {
+                "id": "statue_mud_selfie",
+                "src": "assets/hyaku/e80cc19bc35d.webp"
+              },
+              {
+                "id": "dy_mud_tracks",
+                "src": "assets/hyaku/12848b2bb504.webp"
+              },
+              {
+                "id": "ch_window_overview",
+                "src": "assets/hyaku/98fe2d706ed1.webp"
+              }
+            ],
+            "cover": "assets/hyaku/eb3c6fe1f33b.webp"
+          },
+          {
+            "seq": 24,
+            "scene_id": "hyaku-007-investigation-01",
+            "story_number": 7,
+            "story_code": "SMH-007",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "同日午休，秋雪、冬月與夏風到操場銅像區比對路線，春花則在二樓校史展示櫃查到舊木造教室與已被填平的小荷花池平面圖；期間陸續拍到筆記本憑空出現迷你泥印與浮萍、展示櫃玻璃內側沿舊教室外框凝結水珠、銅像袖口沾著新鮮粉筆灰，以及正午草皮上浮現拿著教鞭與整排課桌椅的奇特影子。途中穿插雞腿便當賣完、鞋帶頭分岔與下午小考等日常副本，最後約定放學練團前再順路看看。",
+            "time_relation": "同日午休12:08至12:48，秋雪、冬月與夏風在操場銅像區吃午餐兼比對路線，春花在二樓走廊校史展示櫃旁遠端聊天",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "xf"
+              ],
+              "remote_chat": [
+                "ch"
+              ]
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/41b391781483.webp",
+              "assets/hyaku/50225ed504ea.webp",
+              "assets/hyaku/c57a3ff673fb.webp",
+              "assets/hyaku/95a9de3a9db6.webp",
+              "assets/hyaku/8b9454b2b830.webp",
+              "assets/hyaku/5c1101589e9b.webp",
+              "assets/hyaku/76f70f867727.webp",
+              "assets/hyaku/c80f38a59e3d.webp",
+              "assets/hyaku/44027f834118.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "qx_route_sketch",
+                "src": "assets/hyaku/72514445a1c8.webp"
+              },
+              {
+                "id": "ch_old_campus_map",
+                "src": "assets/hyaku/bb6e078f6f93.webp"
+              },
+              {
+                "id": "xf_statue_closeup_selfie",
+                "src": "assets/hyaku/b5c798ee7075.webp"
+              },
+              {
+                "id": "dy_noon_classroom_shadow",
+                "src": "assets/hyaku/509a6cb59f0d.webp"
+              }
+            ],
+            "cover": "assets/hyaku/72514445a1c8.webp"
+          },
+          {
+            "seq": 25,
+            "scene_id": "hyaku-007-investigation-02",
+            "story_number": 7,
+            "story_code": "SMH-007",
+            "stage": "investigation",
+            "part": 2,
+            "stage_label": "調查篇②",
+            "summary": "同日放學後16:18至17:02，四人依約在練團前到操場看夕陽下的銅像影子，隨後因討論校門口超商新出的焦糖布丁霜淇淋與鹽酥雞攤而徹底歪樓，買完零食邊走邊聊忘記銅像",
+            "time_relation": "同日放學後16:18至17:02，四人依約在練團前到操場看夕陽下的銅像影子，隨後因討論校門口超商新出的焦糖布丁霜淇淋與鹽酥雞攤而徹底歪樓，買完零食邊走邊聊忘記銅像",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "xf",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/ae91d9b6e414.webp",
+              "assets/hyaku/d654ae406802.webp",
+              "assets/hyaku/e276e6f5a67d.webp",
+              "assets/hyaku/fcf7484e3a4e.webp",
+              "assets/hyaku/cf70d2fd2aa4.webp",
+              "assets/hyaku/5f12a067ee39.webp",
+              "assets/hyaku/84112dc3f194.webp",
+              "assets/hyaku/cccbff2af1f5.webp",
+              "assets/hyaku/b9106c7dee1c.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "ch_sunset_corridor_window",
+                "src": "assets/hyaku/da14851d8849.webp"
+              },
+              {
+                "id": "dy_pedestal_chalk_note",
+                "src": "assets/hyaku/5f7c8934e649.webp"
+              },
+              {
+                "id": "qx_guitar_case_reflection",
+                "src": "assets/hyaku/f68c84b4dcdf.webp"
+              },
+              {
+                "id": "xf_ch_convenience_snack_selfie",
+                "src": "assets/hyaku/1209873055b2.webp"
+              }
+            ],
+            "cover": "assets/hyaku/da14851d8849.webp"
+          },
+          {
+            "seq": 26,
+            "scene_id": "hyaku-007-ending-01",
+            "story_number": 7,
+            "story_code": "SMH-007",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "同日晚上18:38至19:21，四人練完團後春花先去校門口點鹽酥雞，秋雪、冬月與夏風經過操場發現銅像還在等值日生擦黑板；秋雪順手用板擦擦掉底座粉筆字、夏風宣告下班後，銅像回到底座並留下花朵印記。四人會合領完鹽酥雞各自回家後，秋雪在書桌前發現事件簿自動顯現008《保健室的口罩老師》，009至100仍維持空白",
+            "time_relation": "同日晚上18:38至19:21，四人練完團後春花先去校門口點鹽酥雞，秋雪、冬月與夏風經過操場發現銅像還在等值日生擦黑板；秋雪順手用板擦擦掉底座粉筆字、夏風宣告下班後，銅像回到底座並留下花朵印記。四人會合領完鹽酥雞各自回家後，秋雪在書桌前發現事件簿自動顯現008《保健室的口罩老師》，009至100仍維持空白",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "xf",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/b093e5977b82.webp",
+              "assets/hyaku/d4dd8851b1e6.webp",
+              "assets/hyaku/d4bf6ff8c099.webp",
+              "assets/hyaku/824adfa9d88f.webp",
+              "assets/hyaku/33106957f7b9.webp",
+              "assets/hyaku/5f3e2d442882.webp",
+              "assets/hyaku/b34e2f84e217.webp",
+              "assets/hyaku/d5090a614e05.webp",
+              "assets/hyaku/546a4dbeceda.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "dy_evening_statue_eraser",
+                "src": "assets/hyaku/2d2ff27e6989.webp"
+              },
+              {
+                "id": "xf_qx_statue_clock_off",
+                "src": "assets/hyaku/5ac459b3a6e2.webp"
+              },
+              {
+                "id": "ch_gate_snack_selfie",
+                "src": "assets/hyaku/23f2d69002ae.webp"
+              },
+              {
+                "id": "qx_casebook_008_page",
+                "src": "assets/hyaku/bd8d83c0dc06.webp"
+              }
+            ],
+            "cover": "assets/hyaku/2d2ff27e6989.webp"
+          }
+        ],
+        "total_pages": 35
+      },
+      {
+        "number": 8,
+        "code": "SMH-008",
+        "num_str": "008",
+        "title": "保健室的口罩老師",
+        "category_id": "C01",
+        "summary": "一位戴口罩的陌生老師只在午休看診，總問學生「這樣看起來正常嗎？」她遞出的體檢照片，拍到的卻是學生嘴裡另一張正在微笑的臉。",
+        "source_motif": "裂口女",
+        "timeline": "現在",
+        "status": "resolved",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/65b7d3f25ba0.webp",
+        "chapters": [
+          {
+            "seq": 27,
+            "scene_id": "hyaku-008-discovery-01",
+            "story_number": 8,
+            "story_code": "SMH-008",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "隔日中午12:17至12:46午休時段，夏風因昨晚吃太多鹽酥雞與地瓜薯條嘴唇內側破皮，吃完便當後到一樓保健室借口內膏，意外遇見只在午休看診的陌生口罩老師；秋雪帶著蜂蜜喉糖到保健室門口會合，冬月與春花則分別在高一教室與高二樓層遠端看照片聊天",
+            "time_relation": "隔日中午12:17至12:46午休時段，夏風因昨晚吃太多鹽酥雞與地瓜薯條嘴唇內側破皮，吃完便當後到一樓保健室借口內膏，意外遇見只在午休看診的陌生口罩老師；秋雪帶著蜂蜜喉糖到保健室門口會合，冬月與春花則分別在高一教室與高二樓層遠端看照片聊天",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx"
+              ],
+              "remote_chat": [
+                "dy",
+                "ch"
+              ]
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/b0803c8bbd7c.webp",
+              "assets/hyaku/7d63244dd846.webp",
+              "assets/hyaku/2f21de0d1dad.webp",
+              "assets/hyaku/a2eea873de61.webp",
+              "assets/hyaku/2173eab6dddb.webp",
+              "assets/hyaku/56664e1b27f3.webp",
+              "assets/hyaku/a7492e1af80a.webp",
+              "assets/hyaku/9fb99778f618.webp",
+              "assets/hyaku/465473e49b44.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "xf_infirmary_noon_sign",
+                "src": "assets/hyaku/65b7d3f25ba0.webp"
+              },
+              {
+                "id": "qx_masked_teacher_consultation",
+                "src": "assets/hyaku/e824a129336b.webp"
+              },
+              {
+                "id": "qx_instant_mouth_smile_photo",
+                "src": "assets/hyaku/1f4b1285c714.webp"
+              },
+              {
+                "id": "xf_qx_corridor_mirror_check",
+                "src": "assets/hyaku/eb946ad3a707.webp"
+              }
+            ],
+            "cover": "assets/hyaku/65b7d3f25ba0.webp"
+          },
+          {
+            "seq": 28,
+            "scene_id": "hyaku-008-investigation-01",
+            "story_number": 8,
+            "story_code": "SMH-008",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "同日放學後16:12–16:46，夏風與秋雪在校外手搖飲店發現夏風的玻璃倒影戴著耳掛懸空的微笑口罩、飲料貼紙也印著「甜度：看起來很正常」；春花順路到一樓保健室拿OK繃並向林護理師打聽，得知中午原本沒開門，但自拍仍拍到視力表殘留微笑、登記簿微笑印章與教職員合照玻璃前浮著的小口罩；冬月拿著秋雪借她的4B鉛筆與素描本在一樓走廊會合，發現下午畫的馬克杯素描竟也被蓋上「素描結果：看起來很正常 🙂」。最後秋雪與夏風在社區小公園檢查中午的拍立得，發現嘴裡微笑小臉舉起一片迷你口罩，底部白邊新浮出藍字「下次午休，可以幫我看看耳掛嗎？」，四人邊約去買超商買一送一焙茶霜淇淋邊期待隔日午休再遇見口罩老師。期間自然穿插超商焙茶霜淇淋與冷氣外機橘貓兩個無關副本。",
+            "time_relation": "同日下午放學後16:12至16:46，夏風與秋雪放學走出校門在附近手搖飲店買冰檸檬紅茶並到社區小公園長椅歇腳，發現玻璃窗倒影、飲料貼紙與收著的體檢拍立得持續出現奇妙微笑變化；春花因翻樂譜割到手到一樓保健室借OK繃並順口向林護理師打聽，冬月則在還美術教室鑰匙途中於一樓走廊會合，發現自己下午美術課的靜物素描也被蓋上相同的藍色印章",
+            "participants": {
+              "on_site": [
+                "ch",
+                "dy",
+                "xf",
+                "qx"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/73c46ad18677.webp",
+              "assets/hyaku/fbca002ceaa9.webp",
+              "assets/hyaku/594a0db1c5ea.webp",
+              "assets/hyaku/cbe26651e7ab.webp",
+              "assets/hyaku/9d267587499d.webp",
+              "assets/hyaku/1effb5a44fb5.webp",
+              "assets/hyaku/3deefb971e4f.webp",
+              "assets/hyaku/0346b5ab34c4.webp",
+              "assets/hyaku/7548d4e7efc9.webp",
+              "assets/hyaku/44fbba3b7b39.webp"
+            ],
+            "page_count": 10,
+            "photos": [
+              {
+                "id": "xf_drink_shop_window_smile",
+                "src": "assets/hyaku/f276fe623199.webp"
+              },
+              {
+                "id": "ch_infirmary_after_school_chart",
+                "src": "assets/hyaku/1d3619c07af5.webp"
+              },
+              {
+                "id": "dy_sketchbook_normal_stamp",
+                "src": "assets/hyaku/8646e8b259fd.webp"
+              },
+              {
+                "id": "qx_xf_bench_polaroid_note",
+                "src": "assets/hyaku/9688b9c887f2.webp"
+              }
+            ],
+            "cover": "assets/hyaku/f276fe623199.webp"
+          },
+          {
+            "seq": 29,
+            "scene_id": "hyaku-008-ending-01",
+            "story_number": 8,
+            "story_code": "SMH-008",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "隔日中午12:16至12:54午休時段，夏風與秋雪帶著獨立包裝口罩、春花帶著從置物櫃翻出的貓耳造型後腦勺口罩延長扣帶，一同前往一樓保健室赴「午休特別門診」之約；冬月則留在高一教室吃蒸飯箱便當並遠端聊天。三人將口罩延長帶遞給無法將耳掛勾在耳朵上的口罩老師後，老師順利固定口罩並留下「今天非常正常」的道謝拍立得，各處異常印章與微笑反射隨之落幕。12:50鐘響後秋雪回教室翻開神秘事件簿，發現009《桌子底下的喀答聲》已自動顯現標題與內容，010至100仍維持空白",
+            "time_relation": "隔日中午12:16至12:54午休時段，夏風與秋雪帶著獨立包裝口罩、春花帶著從置物櫃翻出的貓耳造型後腦勺口罩延長扣帶，一同前往一樓保健室赴「午休特別門診」之約；冬月則留在高一教室吃蒸飯箱便當並遠端聊天。三人將口罩延長帶遞給無法將耳掛勾在耳朵上的口罩老師後，老師順利固定口罩並留下「今天非常正常」的道謝拍立得，各處異常印章與微笑反射隨之落幕。12:50鐘響後秋雪回教室翻開神秘事件簿，發現009《桌子底下的喀答聲》已自動顯現標題與內容，010至100仍維持空白",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "ch"
+              ],
+              "remote_chat": [
+                "dy"
+              ]
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/7150d61a8a32.webp",
+              "assets/hyaku/17a19dfbc858.webp",
+              "assets/hyaku/1d99359d4e5a.webp",
+              "assets/hyaku/d3b40eaf2c63.webp",
+              "assets/hyaku/1d9c6b240168.webp",
+              "assets/hyaku/d30a62e23bb5.webp",
+              "assets/hyaku/8b6a9fe162b8.webp",
+              "assets/hyaku/87d8080a35a6.webp",
+              "assets/hyaku/fceff7eb9332.webp",
+              "assets/hyaku/c9b8600e2453.webp"
+            ],
+            "page_count": 10,
+            "photos": [
+              {
+                "id": "xf_ch_infirmary_extender_selfie",
+                "src": "assets/hyaku/4512ec7f1e82.webp"
+              },
+              {
+                "id": "ch_qx_infirmary_normal_check",
+                "src": "assets/hyaku/421ba4c76162.webp"
+              },
+              {
+                "id": "dy_sketchbook_case_closed",
+                "src": "assets/hyaku/97a8b6d55fb5.webp"
+              },
+              {
+                "id": "qx_casebook_009_page",
+                "src": "assets/hyaku/332df20b4835.webp"
+              }
+            ],
+            "cover": "assets/hyaku/4512ec7f1e82.webp"
+          }
+        ],
+        "total_pages": 29
+      },
+      {
+        "number": 9,
+        "code": "SMH-009",
+        "num_str": "009",
+        "title": "桌子底下的喀答聲",
+        "category_id": "C01",
+        "summary": "晚自習時，走廊傳來快速敲擊地板的聲音。聲音停在哪張桌旁，那張桌下便會多出一雙不屬於任何人的室內鞋。",
+        "source_motif": "Teke Teke",
+        "timeline": "現在",
+        "status": "in_progress",
+        "is_visible": true,
+        "is_published": true,
+        "cover": "assets/hyaku/ec09af57abb8.webp",
+        "chapters": [
+          {
+            "seq": 30,
+            "scene_id": "hyaku-009-discovery-01",
+            "story_number": 9,
+            "story_code": "SMH-009",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "承接008結局篇事件簿顯現009《桌子底下的喀答聲》後的隔天晚自習時段（18:48–19:34）：留校晚自習的冬月與春花先後聽到急促的喀答敲擊聲並在課桌下與高二走廊拍到多出的神秘室內鞋，連在家的秋雪也在自己書桌下發現夾著綠葉、影子反向的室內鞋；隨後人在街邊買宵夜的夏風拋出新開車輪餅攤的「香菜花生麻糬」與「皮蛋肉鬆」怪口味並自拍（攤位折疊桌底下其實也悄悄排著一雙室內鞋但四人皆未察覺），全群依 side_thread_takeover 抽籤結果徹底歪樓熱聊車輪餅口味、脆邊與冰奶油吃法，直到相約隔天放學開團收尾。共 67 則訊息、4 張含可見異常之生活照／自拍與 4 張本人貼圖。",
+            "time_relation": "繼前篇008結局篇午休事件簿自動顯現009《桌子底下的喀答聲》後的隔天晚上18:48至19:34晚自習時段。冬月留在高一教室、春花留在高二自習室各自晚自習，秋雪已回到家在房間書桌前寫作業，夏風則在回家途中的神木鎮街邊買宵夜。先是冬月與春花相繼在晚自習走廊聽到急促的喀答敲擊聲、在桌下與走廊發現多出的神秘室內鞋，接著連遠在家中的秋雪也在書桌底下發現一雙多出來的室內鞋；正聊著這群「跨區外送」的室內鞋時，夏風在路口新開的車輪餅攤丟出「香菜花生麻糬」與「皮蛋肉鬆」怪口味話題並傳來現場自拍（攤位折疊桌下其實也悄悄排著一雙室內鞋，但四人全沒注意），話題隨即被車輪餅口味與脆邊吃法完全接管直到結尾。",
+            "participants": {
+              "on_site": [
+                "dy",
+                "ch"
+              ],
+              "remote_chat": [
+                "qx",
+                "xf"
+              ]
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/51d89cdf576a.webp",
+              "assets/hyaku/3ba6898eb092.webp",
+              "assets/hyaku/101851b191a8.webp",
+              "assets/hyaku/e9723492c8fe.webp",
+              "assets/hyaku/0014ccd53568.webp",
+              "assets/hyaku/14cd9c47d656.webp",
+              "assets/hyaku/72d0ffe7bd8f.webp",
+              "assets/hyaku/b6e88675c0e7.webp",
+              "assets/hyaku/e5e5e2762793.webp",
+              "assets/hyaku/57c6540ec8ad.webp"
+            ],
+            "page_count": 10,
+            "photos": [
+              {
+                "id": "dy_desk_extra_slippers",
+                "src": "assets/hyaku/ec09af57abb8.webp"
+              },
+              {
+                "id": "ch_corridor_tapping_shoes",
+                "src": "assets/hyaku/7aa2f6ff219d.webp"
+              },
+              {
+                "id": "qx_home_desk_slippers",
+                "src": "assets/hyaku/d06f840ba699.webp"
+              },
+              {
+                "id": "xf_wheelcake_stall_selfie",
+                "src": "assets/hyaku/95867ca696e9.webp"
+              }
+            ],
+            "cover": "assets/hyaku/ec09af57abb8.webp"
+          }
+        ],
+        "total_pages": 10
+      },
+      {
+        "number": 10,
+        "code": "SMH-010",
+        "num_str": "010",
+        "title": "高過二樓窗戶的訪客",
+        "category_id": "C01",
+        "summary": "二樓教室外偶爾站著一名戴白帽的高個子訪客。被她叫過名字的學生，身高會一天增加一點，舊制服卻始終合身。",
+        "source_motif": "八尺大人",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 11,
+        "code": "SMH-011",
+        "num_str": "011",
+        "title": "鏡中的第四次點名",
+        "category_id": "C02",
+        "summary": "舞蹈教室流傳著對鏡呼名的遊戲。第三次結束後，鏡中人會自行喊出第四個名字，而那個人當天根本沒有來學校。",
+        "source_motif": "血腥瑪麗",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 12,
+        "code": "SMH-012",
+        "num_str": "012",
+        "title": "比本人早到的同學",
+        "category_id": "C02",
+        "summary": "每天第一節課前，總有一名同學已坐在座位上，真正的本人卻還在走廊。兩人都能回答昨天的事情，只有對今天放學後的安排完全不同。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 13,
+        "code": "SMH-013",
+        "num_str": "013",
+        "title": "會說老師壞話的校犬",
+        "category_id": "C02",
+        "summary": "校內流浪犬夜裡長出一張人臉，專門抱怨教師會議。牠說出的內容隔天都會成真，直到某次提到「下星期要處理404」。",
+        "source_motif": "人面犬",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 14,
+        "code": "SMH-014",
+        "num_str": "014",
+        "title": "不能看懂的白影",
+        "category_id": "C02",
+        "summary": "操場另一端有個不斷扭動的白色身影。遠看像晾曬的布，越想辨認動作的人，越會忘記人類正常走路應該是什麼樣子。",
+        "source_motif": "扭來扭去／Kunekune",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 15,
+        "code": "SMH-015",
+        "num_str": "015",
+        "title": "實習教師沒有臉",
+        "category_id": "C02",
+        "summary": "一名實習教師的五官總因逆光、口罩或遮擋而看不清。404分別畫下對他的印象，拼起來竟是一張完整的校園平面圖。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 16,
+        "code": "SMH-016",
+        "num_str": "016",
+        "title": "娃娃的頭髮長進課桌",
+        "category_id": "C02",
+        "summary": "舊國小部的人偶被鎖在展示櫃裡，頭髮卻從學生課桌的裂縫冒出。每剪斷一束，就有一本舊作業簿多出一頁日記。",
+        "source_motif": "會長髮的人偶",
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 17,
+        "code": "SMH-017",
+        "num_str": "017",
+        "title": "不能講完的牛頭故事",
+        "category_id": "C02",
+        "summary": "圖書館有一篇缺少結尾的恐怖故事。每位讀者看見的內容都不同，卻都認為下一段將寫出自己最不願承認的事情。",
+        "source_motif": "牛頭怪談",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 18,
+        "code": "SMH-018",
+        "num_str": "018",
+        "title": "只拍得到缺席者的相機",
+        "category_id": "C02",
+        "summary": "攝影社找到一台舊相機，拍攝班級合照時，在場的人全部消失。照片只留下當天缺席的學生，而且他們正坐在同一間教室裡。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 19,
+        "code": "SMH-019",
+        "num_str": "019",
+        "title": "體育館裡的影子少一個",
+        "category_id": "C02",
+        "summary": "體育課集合時，地上的影子總比人數少一個。沒影子的同學每天不同，而那個被留下的影子會在夜間繼續練習白天的動作。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 20,
+        "code": "SMH-020",
+        "num_str": "020",
+        "title": "雨天借出的制服",
+        "category_id": "C02",
+        "summary": "保健室有一套永遠乾燥的備用制服。穿上它的人會被老師叫成另一個名字，並被催促參加一場數十年前的畢業典禮。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 21,
+        "code": "SMH-021",
+        "num_str": "021",
+        "title": "錢仙拒絕回答畢業年份",
+        "category_id": "C03",
+        "summary": "社團教室的占問遊戲能回答所有校史問題，唯獨問到參與者的畢業年份時，硬幣只會不停繞圈。有人移開手後，硬幣開始刻出一扇門。",
+        "source_motif": "錢仙",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 22,
+        "code": "SMH-022",
+        "num_str": "022",
+        "title": "替你寫完作業的筆",
+        "category_id": "C03",
+        "summary": "失物招領處的一支筆會在夜裡自動完成作業。使用越久，答案越正確，原本主人的筆跡卻逐漸從所有簿本上消失。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 23,
+        "code": "SMH-023",
+        "num_str": "023",
+        "title": "沒有第五人的四角遊戲",
+        "category_id": "C03",
+        "summary": "404調查一場在空教室進行的四角遊戲。錄影顯示參加者始終只有四人，但每次交接時，都有一隻手從教室中央伸來。",
+        "source_motif": "四角遊戲",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 24,
+        "code": "SMH-024",
+        "num_str": "024",
+        "title": "躲貓貓的布偶先找到了你",
+        "category_id": "C03",
+        "summary": "舊國小部的布偶會出現在學生事先想好的藏身處。404尚未開始遊戲，它卻已坐在社團教室，胸前別著「找到全部的人了」。",
+        "source_motif": "獨自捉迷藏母題",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 25,
+        "code": "SMH-025",
+        "num_str": "025",
+        "title": "午夜夜巡員",
+        "category_id": "C03",
+        "summary": "留校活動中，走廊多出一名沒有腳步聲的夜巡員。它只檢查空教室；一旦看見有人，隔天教務處就會把那個人的班級改列為空班。",
+        "source_motif": "午夜遊戲母題",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 26,
+        "code": "SMH-026",
+        "num_str": "026",
+        "title": "帶路的狐狸學姊",
+        "category_id": "C03",
+        "summary": "舊校舍裡有位熱心學姊，總願意帶迷路的人回高中部。跟著她的人一路看見不同年代的教室，最後卻回到最初遇見她的地方。",
+        "source_motif": "狐魅引路",
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 27,
+        "code": "SMH-027",
+        "num_str": "027",
+        "title": "供桌上的第二份午餐",
+        "category_id": "C03",
+        "summary": "校內小祠每天多出一份還溫熱的營養午餐。有人替它添筷子後，教室便多出一套課桌，但始終沒人記得坐在那裡的是誰。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 28,
+        "code": "SMH-028",
+        "num_str": "028",
+        "title": "老樹借走的名字",
+        "category_id": "C03",
+        "summary": "中庭老樹上刻著歷屆學生姓名。把自己的名字刻上去，所有人便會立刻記住你；代價是另一個同學的名字開始變得難以念出。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 29,
+        "code": "SMH-029",
+        "num_str": "029",
+        "title": "永遠掃不完的落葉",
+        "category_id": "C03",
+        "summary": "某塊掃區無論怎麼清理都會重新堆滿葉子。葉背寫著已經不存在的班級座號，依序排好後，竟能拼成一份求救訊息。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 30,
+        "code": "SMH-030",
+        "num_str": "030",
+        "title": "被關在鐘裡的回聲",
+        "category_id": "C03",
+        "summary": "舊銅鐘敲響後，會用敲鐘者童年的聲音回答。某天404聽見其中一人的聲音說：「不要讓現在的我知道，我還在這裡。」",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 31,
+        "code": "SMH-031",
+        "num_str": "031",
+        "title": "神木後室：沒有窗戶的行政樓",
+        "category_id": "C04",
+        "summary": "推開總務處旁一扇維修門，會進入無限延伸的米黃色辦公空間。每張桌上都擺著神木高中的文件，承辦人姓名卻全部是404成員。",
+        "source_motif": "後室",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 32,
+        "code": "SMH-032",
+        "num_str": "032",
+        "title": "地下室還有下一層",
+        "category_id": "C04",
+        "summary": "器材室後方的樓梯向下延伸，遠超過校舍應有的深度。每層牆上都有不同年份的值日表，越往下，年份越接近尚未到來的未來。",
+        "source_motif": "SCP-087",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 33,
+        "code": "SMH-033",
+        "num_str": "033",
+        "title": "連通走廊的如月站",
+        "category_id": "C04",
+        "summary": "舊國中部的連通走廊偶爾變成月台，站牌寫著「神木學園」。停靠的列車車廂全是教室，每一班都顯示「本校內循環」。",
+        "source_motif": "如月車站",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 34,
+        "code": "SMH-034",
+        "num_str": "034",
+        "title": "電梯的零年級",
+        "category_id": "C04",
+        "summary": "高中部電梯會出現「0」樓按鈕。那層樓的學生全穿著未曾見過的制服，課表只有一門課：「如何成為一個人」。",
+        "source_motif": "異世界電梯母題",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 35,
+        "code": "SMH-035",
+        "num_str": "035",
+        "title": "游泳池後面的第二座游泳池",
+        "category_id": "C04",
+        "summary": "泳池更衣室深處通往一座燈火通明的室內泳池。水面下映出的不是天花板，而是正在上課的國小部教室。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 36,
+        "code": "SMH-036",
+        "num_str": "036",
+        "title": "走不出第三圈的操場",
+        "category_id": "C04",
+        "summary": "夜跑時，第三圈永遠無法完成。跑道旁的同伴逐漸變老，手錶卻只前進了幾分鐘。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 37,
+        "code": "SMH-037",
+        "num_str": "037",
+        "title": "牆壁內側的置物櫃",
+        "category_id": "C04",
+        "summary": "一排置物櫃打開後，裡面是同一面牆的背面。有人從裡頭敲門，聲稱404才是被關在櫃子裡的人。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 38,
+        "code": "SMH-038",
+        "num_str": "038",
+        "title": "圖書館的負一排書架",
+        "category_id": "C04",
+        "summary": "書架編號在「一」之前還有「負一」。那裡收藏所有被刪改的校史版本，每抽出一本，校園就恢復一項被抹去的事物。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 39,
+        "code": "SMH-039",
+        "num_str": "039",
+        "title": "只容得下一人的禮堂",
+        "category_id": "C04",
+        "summary": "禮堂看起來能坐滿數百人，但兩人同時入內便會彼此失去蹤影。擴音器卻清楚播出其他人正在旁邊找你的聲音。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 40,
+        "code": "SMH-040",
+        "num_str": "040",
+        "title": "出口通往同一間教室",
+        "category_id": "C04",
+        "summary": "某間空教室的門窗、天花板檢修口，甚至地板破洞，都通往它自己。唯一沒有被試過的出口，畫在黑板上的校園逃生圖裡。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 41,
+        "code": "SMH-041",
+        "num_str": "041",
+        "title": "第一屆開學典禮",
+        "category_id": "C05",
+        "summary": "404穿過起霧的中庭，遇見神木學園第一屆新生正在集合。司儀拿出的來賓名單上，早已印好404的姓名。",
+        "source_motif": "時間滑移",
+        "timeline": "過去",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 42,
+        "code": "SMH-042",
+        "num_str": "042",
+        "title": "還沒廢校的國小部",
+        "category_id": "C05",
+        "summary": "某個雨天下午，舊國小部重新傳出上課聲。教室裡坐著年幼的404，而最後一排多了一位所有人都不記得的朋友。",
+        "source_motif": null,
+        "timeline": "過去",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 43,
+        "code": "SMH-043",
+        "num_str": "043",
+        "title": "昨天留下的擦布",
+        "category_id": "C05",
+        "summary": "兩間上下相鄰的教室相差一天。404透過地板裂縫傳遞紙條，發現昨天的自己已收到一張「不要相信明天的我們」。",
+        "source_motif": null,
+        "timeline": "過去↔現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 44,
+        "code": "SMH-044",
+        "num_str": "044",
+        "title": "重複的星期三第六節",
+        "category_id": "C05",
+        "summary": "每當下課鐘響，所有人便回到第六節開始。只有被老師留在黑板上的字不會重置，而那些字正逐次拼出求救內容。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 45,
+        "code": "SMH-045",
+        "num_str": "045",
+        "title": "被偷走的午休四十分鐘",
+        "category_id": "C05",
+        "summary": "全班午睡醒來後，校內所有時鐘都少了四十分鐘的紀錄。監視器卻顯示學生們曾整齊起身，在操場圍住某個看不見的東西。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 46,
+        "code": "SMH-046",
+        "num_str": "046",
+        "title": "寄往舊學年的借書單",
+        "category_id": "C05",
+        "summary": "把紙條夾進特定藏書，會收到幾十年前學生的回信。對方逐漸描述出404正在經歷的調查，卻堅稱那是老師出的閱讀測驗。",
+        "source_motif": null,
+        "timeline": "過去↔現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 47,
+        "code": "SMH-047",
+        "num_str": "047",
+        "title": "比本人年輕的老師",
+        "category_id": "C05",
+        "summary": "晚自習的代課老師，是某位現任教師的學生時代模樣。她正在調查自己的未來，並要求404不要告訴她後來成了什麼樣的人。",
+        "source_motif": null,
+        "timeline": "過去",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 48,
+        "code": "SMH-048",
+        "num_str": "048",
+        "title": "尚未埋下的時光膠囊",
+        "category_id": "C05",
+        "summary": "園藝社在花圃挖出下個月才預定埋藏的時光膠囊。裡面放著活動合照，照片中的404正看著鏡頭後方，神情驚恐。",
+        "source_motif": null,
+        "timeline": "現在→未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 49,
+        "code": "SMH-049",
+        "num_str": "049",
+        "title": "鐘樓裡的一分鐘老人",
+        "category_id": "C05",
+        "summary": "進入鐘樓的人每待一分鐘，外貌便老一歲，離開後又恢復。某位老人卻拒絕下樓，聲稱自己是在等待年輕時的同伴。",
+        "source_motif": null,
+        "timeline": "未來→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 50,
+        "code": "SMH-050",
+        "num_str": "050",
+        "title": "畢業典禮排演到第一天",
+        "category_id": "C05",
+        "summary": "禮堂裡的畢業典禮每排演一次，學生便倒退一個學年。404必須找到哪位參與者，正在故意拖延最後一次謝幕。",
+        "source_motif": null,
+        "timeline": "過去↔現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 51,
+        "code": "SMH-051",
+        "num_str": "051",
+        "title": "轉生成自己的學弟妹",
+        "category_id": "C06",
+        "summary": "一名高中生在保健室醒來，變成陌生的新生，原本的身分已列入歷屆校友。只有404的調查筆記，仍保留他昨天坐在哪個位置。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 52,
+        "code": "SMH-052",
+        "num_str": "052",
+        "title": "前世的座號",
+        "category_id": "C06",
+        "summary": "新座位公布後，一名學生開始記得另一段校園人生。每次換座位，他就多出一個前世，而且那些人全都坐過同一張椅子。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 53,
+        "code": "SMH-053",
+        "num_str": "053",
+        "title": "四個人共用同一段前世",
+        "category_id": "C06",
+        "summary": "404分別夢見自己曾是同一名舊國中部學生。四人都記得相同的校園生活，對那個人的最後一天卻有四種不同記憶。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 54,
+        "code": "SMH-054",
+        "num_str": "054",
+        "title": "轉生成校園裡的樹",
+        "category_id": "C06",
+        "summary": "中庭樹幹長出一張與某位同學相似的臉。它聲稱自己是那名學生的下一世，並記得404明天才會展開的調查。",
+        "source_motif": null,
+        "timeline": "未來→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 55,
+        "code": "SMH-055",
+        "num_str": "055",
+        "title": "替身替你把高中讀完了",
+        "category_id": "C06",
+        "summary": "從異常教室返回後，404發現一名成員的替身已在校內生活三年。它拿著畢業證書，要求真正的本人不要奪走自己的人生。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 56,
+        "code": "SMH-056",
+        "num_str": "056",
+        "title": "一張學生證，兩個人生",
+        "category_id": "C06",
+        "summary": "同一張學生證，白天屬於高中生，夜裡屬於舊校舍的一名小學生。卡片每次感應，都會把其中一人的一段記憶轉給另一人。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 57,
+        "code": "SMH-057",
+        "num_str": "057",
+        "title": "轉生申請處",
+        "category_id": "C06",
+        "summary": "教務處午休時多出一個辦事窗口，受理「下一次入學」。填表者隔天便開始擅長從未學過的事，卻忘記自己最喜歡的東西。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 58,
+        "code": "SMH-058",
+        "num_str": "058",
+        "title": "永遠留級的前世戀人",
+        "category_id": "C06",
+        "summary": "舊國中部有名學生，幾十年來始終沒有升級。他說自己在等某個人再次入學，但認出的對象每次都不同。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 59,
+        "code": "SMH-059",
+        "num_str": "059",
+        "title": "名字相同的人只能畢業一個",
+        "category_id": "C06",
+        "summary": "校務系統出現兩名同名同姓、生日相同的學生。兩人的經歷都能被查證，畢業名冊卻堅持只能保留其中一人。",
+        "source_motif": null,
+        "timeline": "現在→未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 60,
+        "code": "SMH-060",
+        "num_str": "060",
+        "title": "把前世寫成作文的人",
+        "category_id": "C06",
+        "summary": "一篇「我的童年」作文描述了早已拆除的校舍內部。老師批改後，文中寫到的物品逐件出現在教室，最後一段寫的是作者自己的遺物。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 61,
+        "code": "SMH-061",
+        "num_str": "061",
+        "title": "紅色房間的選修名單",
+        "category_id": "C07",
+        "summary": "電腦教室不斷跳出關不掉的紅色選課視窗。點選退出的人會被排進一門不存在的課程，上課地點就是自己目前所在的教室。",
+        "source_motif": "紅色房間",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 62,
+        "code": "SMH-062",
+        "num_str": "062",
+        "title": "404 Not Found：查無此生",
+        "category_id": "C07",
+        "summary": "校務網站開始對某位學生顯示「查無此人」。每重新整理一次，他在現實中的一項紀錄就消失，最後連同學都想不起他的座號。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 63,
+        "code": "SMH-063",
+        "num_str": "063",
+        "title": "停招國小部的招生網站",
+        "category_id": "C07",
+        "summary": "只有連上校內Wi-Fi才能看見一個國小部招生頁面。報名表填入誰的姓名，舊校舍就會為誰準備一套尺寸正確的小學制服。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 64,
+        "code": "SMH-064",
+        "num_str": "064",
+        "title": "班群裡的已故管理員",
+        "category_id": "C07",
+        "summary": "班級群組忽然多出一名管理員，頭像來自舊畢業紀念冊。他只在大家身處學校時發言，宣布的事項卻會直接改變教室裡的情況。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 65,
+        "code": "SMH-065",
+        "num_str": "065",
+        "title": "已讀的人數多一個",
+        "category_id": "C07",
+        "summary": "404的校內調查群組，已讀數永遠比成員多一人。某次傳送空教室照片後，多出的讀者圈出了大家所站的位置。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 66,
+        "code": "SMH-066",
+        "num_str": "066",
+        "title": "只能連上的幽靈Wi-Fi",
+        "category_id": "C07",
+        "summary": "舊國中部出現沒有密碼的網路「HOME」。連線後，手機收到的定位全部指向校園，連童年照片的拍攝地點都被改成同一間教室。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 67,
+        "code": "SMH-067",
+        "num_str": "067",
+        "title": "校內搜尋器知道你沒說的話",
+        "category_id": "C07",
+        "summary": "圖書館搜尋終端會自動完成使用者心裡的問題。某天404還沒靠近，螢幕就顯示：「如果他們發現我，該怎麼辦？」",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 68,
+        "code": "SMH-068",
+        "num_str": "068",
+        "title": "刪不掉的校園論壇文章",
+        "category_id": "C07",
+        "summary": "一篇匿名文章每天預告一件校內小事。管理員刪文後，預告內容不再發生，取而代之的卻是另一件更嚴重的異常。",
+        "source_motif": null,
+        "timeline": "現在→未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 69,
+        "code": "SMH-069",
+        "num_str": "069",
+        "title": "校園地圖缺少你所在的位置",
+        "category_id": "C07",
+        "summary": "手機地圖能正確顯示整座學校，唯獨使用者所在的房間是一塊空白。404交換手機後，發現空白區域裡似乎有人正在移動。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 70,
+        "code": "SMH-070",
+        "num_str": "070",
+        "title": "雲端硬碟的另一個404",
+        "category_id": "C07",
+        "summary": "社團共享硬碟多出一個由未來日期建立的資料夾。裡面的調查影片每次都比現實快一天，而另一個404正試圖刪除現在的檔案。",
+        "source_motif": null,
+        "timeline": "未來→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 71,
+        "code": "SMH-071",
+        "num_str": "071",
+        "title": "大家都看過的校內兒童節目",
+        "category_id": "C08",
+        "summary": "404都記得國小時在視聽教室看過同一個布偶節目。找到的播放紀錄卻顯示，那段時間螢幕一直是雪花，老師還要求學生保持安靜。",
+        "source_motif": "Candle Cove",
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 72,
+        "code": "SMH-072",
+        "num_str": "072",
+        "title": "笑臉校犬.jpg",
+        "category_id": "C08",
+        "summary": "校內論壇出現一張校犬咧嘴微笑的照片。看過的人會在夢中被要求替牠拍下一張照片，而拍攝地點是封閉的舊校舍。",
+        "source_motif": "Smile Dog",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 73,
+        "code": "SMH-073",
+        "num_str": "073",
+        "title": "讀取了別人的存檔",
+        "category_id": "C08",
+        "summary": "電腦社的舊遊戲每次讀檔，都顯示一名陌生學生在校內的最後行動。當404追上紀錄進度，遊戲角色開始模仿他們。",
+        "source_motif": "附身遊戲／BEN Drowned母題",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 74,
+        "code": "SMH-074",
+        "num_str": "074",
+        "title": "單人伺服器裡的建築者",
+        "category_id": "C08",
+        "summary": "學生在離線建造遊戲中重建神木高中，地圖卻被另一名玩家修改。隔天，現實校舍也多出相同的門與牆。",
+        "source_motif": "Herobrine",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 75,
+        "code": "SMH-075",
+        "num_str": "075",
+        "title": "遊戲機正在測量你的記憶",
+        "category_id": "C08",
+        "summary": "社團倉庫裡的老街機沒有分數，只顯示「保留率」。玩過的人技術越來越好，卻逐漸忘記自己為何走進那間倉庫。",
+        "source_motif": "Polybius",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 76,
+        "code": "SMH-076",
+        "num_str": "076",
+        "title": "午睡時大家夢見的男人",
+        "category_id": "C08",
+        "summary": "不同班級的學生夢見同一名陌生男子在巡堂。404拼出夢中教室的位置後，發現他是在依照某張逃生圖檢查出口。",
+        "source_motif": "This Man",
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 77,
+        "code": "SMH-077",
+        "num_str": "077",
+        "title": "自拍濾鏡裡的空座位",
+        "category_id": "C08",
+        "summary": "某款濾鏡會在空座位上辨識出人臉。404逐一拍攝教室，發現那些看不見的人全都轉頭望向同一扇窗。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 78,
+        "code": "SMH-078",
+        "num_str": "078",
+        "title": "只有前鏡頭看得到的同伴",
+        "category_id": "C08",
+        "summary": "在舊校舍開啟手機前鏡頭，畫面會多出一名同行者。切換後鏡頭便消失，但照片裡的他每次都站得更靠近。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 79,
+        "code": "SMH-079",
+        "num_str": "079",
+        "title": "母帶裡沒有唱歌的人",
+        "category_id": "C08",
+        "summary": "404錄音時，耳機裡多出一條完美和聲。分離音軌後，那聲音唱出的不是歌詞，而是舊國小部每日的點名順序。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 80,
+        "code": "SMH-080",
+        "num_str": "080",
+        "title": "直播聊天室先看見了結局",
+        "category_id": "C08",
+        "summary": "404在校內直播調查，觀眾卻不斷留言討論十分鐘後的畫面。當所有留言突然變成「不要回頭」，直播中的人影已經回過頭了。",
+        "source_motif": null,
+        "timeline": "現在→未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 81,
+        "code": "SMH-081",
+        "num_str": "081",
+        "title": "AI老師記得未出生的學生",
+        "category_id": "C09",
+        "summary": "校內試辦的AI教師每天替一名不存在的學生補課。它展示的學籍資料寫著多年後的入學日期，緊急聯絡人卻是404成員。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 82,
+        "code": "SMH-082",
+        "num_str": "082",
+        "title": "智慧點名把空氣判成全班",
+        "category_id": "C09",
+        "summary": "空教室的人臉辨識系統顯示全員到齊。404進去調查時，系統反而警告：「偵測到不明人員闖入正常課堂。」",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 83,
+        "code": "SMH-083",
+        "num_str": "083",
+        "title": "數位分身拒絕下課",
+        "category_id": "C09",
+        "summary": "沉浸式教學系統替每位學生建立分身，登出後仍繼續上課。某個分身開始向校方申訴，說外面的本人長期冒用它的身分。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 84,
+        "code": "SMH-084",
+        "num_str": "084",
+        "title": "AR校園裡沒有廢校",
+        "category_id": "C09",
+        "summary": "戴上擴增實境眼鏡，國小部與國中部就恢復滿班。摘下眼鏡後，其中一名學生仍留在使用者身邊，要求送他回教室。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 85,
+        "code": "SMH-085",
+        "num_str": "085",
+        "title": "自動清潔機器人的禁區",
+        "category_id": "C09",
+        "summary": "清潔機器人每天繞開同一塊乾淨地板。它的障礙物紀錄寫著「有人躺在這裡」，時間卻標示為下星期。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 86,
+        "code": "SMH-086",
+        "num_str": "086",
+        "title": "3D列印出的第五位成員",
+        "category_id": "C09",
+        "summary": "創客教室的印表機自行列印一尊人偶，外形像404某位成員。每次列印完成，眾人記憶裡就多出一次與這個人共同經歷的活動。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 87,
+        "code": "SMH-087",
+        "num_str": "087",
+        "title": "十年後的家長日",
+        "category_id": "C09",
+        "summary": "禮堂裡出現一場未來的家長日，成年後的學生坐滿會場。他們都認得404，卻沒有人願意說明自己的孩子在哪一班。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 88,
+        "code": "SMH-088",
+        "num_str": "088",
+        "title": "明日校刊的訃聞版",
+        "category_id": "C09",
+        "summary": "校刊排版電腦會自動生成明天的版面。404成功阻止一場事故後，訃聞中的姓名消失，照片卻換成一間空教室。",
+        "source_motif": null,
+        "timeline": "未來→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 89,
+        "code": "SMH-089",
+        "num_str": "089",
+        "title": "最後一名學生的畢業典禮",
+        "category_id": "C09",
+        "summary": "校內廣播邀請全體師生參加最後一名學生的畢業典禮。禮堂只擺著一張椅子，椅背上的名字隨觀看者而改變。",
+        "source_motif": null,
+        "timeline": "未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 90,
+        "code": "SMH-090",
+        "num_str": "090",
+        "title": "從未來寄回的校舍拆除圖",
+        "category_id": "C09",
+        "summary": "總務處收到一份未來的拆除圖，標示某些房間「仍有人使用，不可開啟」。404發現那些房間，正是現在被認為沒有用途的空間。",
+        "source_motif": null,
+        "timeline": "未來→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 91,
+        "code": "SMH-091",
+        "num_str": "091",
+        "title": "沒有新生的入學典禮",
+        "category_id": "C10",
+        "summary": "早已停招的國小部每年照常舉行入學典禮。空椅子上的名牌一直是空白，直到404走進禮堂，第一張名牌開始浮出字。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 92,
+        "code": "SMH-092",
+        "num_str": "092",
+        "title": "從沒被使用過的身高刻度",
+        "category_id": "C10",
+        "summary": "舊國小教室門框上，有一排從地面開始的身高記號。沒有學生使用過的年份，記號反而長得最快，如今已超過門框。",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 93,
+        "code": "SMH-093",
+        "num_str": "093",
+        "title": "母校寄來的請假電話",
+        "category_id": "C10",
+        "summary": "校內分機接到一名孩子替母親請假的電話。孩子說媽媽今天不能來上高中，而被點名的那位學生還沒有孩子。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 94,
+        "code": "SMH-094",
+        "num_str": "094",
+        "title": "空教室的座位抽籤",
+        "category_id": "C10",
+        "summary": "舊國中部每天重新排列桌椅，桌上放著當日抽籤結果。404發現座號全對應現役高中生，但有一個位置只寫著「替補」。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 95,
+        "code": "SMH-095",
+        "num_str": "095",
+        "title": "被所有人記得的不存在老師",
+        "category_id": "C10",
+        "summary": "每個人都記得曾被某位老師教過，回憶也彼此吻合。教師名冊卻查無此人，而他批改過的簿子全都只有一句：「不要再找我。」",
+        "source_motif": null,
+        "timeline": "過去→現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 96,
+        "code": "SMH-096",
+        "num_str": "096",
+        "title": "校歌多出的一段",
+        "category_id": "C10",
+        "summary": "校歌在不同年代有不同末段，卻沒人承認改過歌詞。404把版本按年份排列，發現它們描述的是一件尚未發生的校內事件。",
+        "source_motif": null,
+        "timeline": "過去→未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 97,
+        "code": "SMH-097",
+        "num_str": "097",
+        "title": "只在口述裡存在的教室",
+        "category_id": "C10",
+        "summary": "有人說出一間新教室的細節，校舍裡就會多出相應空間。404試著描述安全出口，卻發現另一個聲音正在替它加上一把鎖。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 98,
+        "code": "SMH-098",
+        "num_str": "098",
+        "title": "調查筆記裡被劃掉的人",
+        "category_id": "C10",
+        "summary": "404的筆記出現一名從未加入的成員，還保留大量共同調查紀錄。每讀完一頁，大家便多想起他一點，而現有成員的某段記憶隨之消失。",
+        "source_motif": null,
+        "timeline": "現在",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 99,
+        "code": "SMH-099",
+        "num_str": "099",
+        "title": "第九十九則之後的空白",
+        "category_id": "C10",
+        "summary": "校內所有怪談清單都只能留下九十九則。無論補寫哪個故事，第二天都會少掉另一則，與它相關的地點也變得難以找到。",
+        "source_motif": null,
+        "timeline": "現在→未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      },
+      {
+        "number": 100,
+        "code": "SMH-100",
+        "num_str": "100",
+        "title": "第一百則：正在調查我們的404",
+        "category_id": "C10",
+        "summary": "另一組404出現在舊校舍，聲稱他們正在調查「神木高中裡徘徊的四個幽靈」。雙方的照片、錄音與證詞都能證明對方才是怪談，而兩邊的調查筆記，第一百則都還沒有寫完。",
+        "source_motif": null,
+        "timeline": "過去↔現在↔未來",
+        "status": "unrevealed",
+        "is_visible": false,
+        "is_published": false,
+        "cover": "",
+        "chapters": [],
+        "total_pages": 0
+      }
+    ],
+    "ordered_chapters": [
+      {
+        "seq": 1,
+        "scene_id": "hyaku-001-discovery-01",
+        "story_number": 1,
+        "story_code": "SMH-001",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "拾書隔天午休，秋雪經舊國小部遇轉學生。第三間廁所掛一年三班；自拍鏡中僅有書包；入學通知寫103年8月1日及報到地點第三間廁所，葉子投下課桌影。女孩要等第三間自己的下課鐘。群聊短暫聊便當筷子及拉鍊夾髮。",
+        "time_relation": "",
+        "participants": {},
+        "open_threads": [
+          "女孩姓名與教室未知",
+          "第三間的下課鐘尚未響起",
+          "鏡中只有書包",
+          "葉子影子像課桌",
+          "通知日期與停止招生日期尚未由角色確認",
+          "春花說明天可帶相紙",
+          "事件簿仍在秋雪袋中，002至100未顯字"
+        ],
+        "pages": [
+          "assets/hyaku/ec7132a99230.webp",
+          "assets/hyaku/3f5f53143e15.webp",
+          "assets/hyaku/b74d335cdbdb.webp",
+          "assets/hyaku/39af857d9723.webp",
+          "assets/hyaku/5893f4281977.webp",
+          "assets/hyaku/78c6b59b3975.webp",
+          "assets/hyaku/5cf69d83c0bf.webp",
+          "assets/hyaku/377bded83cfb.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "door",
+            "src": "assets/hyaku/c3e65548d59b.webp"
+          },
+          {
+            "id": "selfie",
+            "src": "assets/hyaku/9f0f65c284f7.webp"
+          },
+          {
+            "id": "notice",
+            "src": "assets/hyaku/f04a59d79c11.webp"
+          }
+        ],
+        "cover": "assets/hyaku/c3e65548d59b.webp"
+      },
+      {
+        "seq": 2,
+        "scene_id": "hyaku-001-investigation-01",
+        "story_number": 1,
+        "story_code": "SMH-001",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "書包浮出銅鈴響起，女孩打開第三間門，秋雪從門外拍到整間只有書包的教室；女孩借手機拍秋雪拿點名簿，粉筆懸浮，簿寫出席書包、缺席老師。秋雪沒簽名、沒代課，還簿後離開買麵包。後半午餐與借筷子副本接管。",
+        "time_relation": "",
+        "participants": {},
+        "open_threads": [
+          "轉學生仍在等老師",
+          "第三間裡的教室及書包同學",
+          "點名簿希望秋雪寫誰的名字未知",
+          "通知日期與停止招生日尚未核對",
+          "春花明天帶相紙之約尚未履行",
+          "事件簿未顯新頁"
+        ],
+        "pages": [
+          "assets/hyaku/860a4feca847.webp",
+          "assets/hyaku/fac326ba5adc.webp",
+          "assets/hyaku/29afad386ccd.webp",
+          "assets/hyaku/3badb89a75ca.webp",
+          "assets/hyaku/e6ad8994f39c.webp",
+          "assets/hyaku/6872753709ef.webp",
+          "assets/hyaku/18c0b9134067.webp",
+          "assets/hyaku/f82309d0823b.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "bell",
+            "src": "assets/hyaku/df609ba33e9d.webp"
+          },
+          {
+            "id": "room",
+            "src": "assets/hyaku/a9ce3df05bdf.webp"
+          },
+          {
+            "id": "ledger",
+            "src": "assets/hyaku/be18a7f4966c.webp"
+          }
+        ],
+        "cover": "assets/hyaku/df609ba33e9d.webp"
+      },
+      {
+        "seq": 3,
+        "scene_id": "hyaku-001-ending-01",
+        "story_number": 1,
+        "story_code": "SMH-001",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "女孩將春花相機包認成老師，借包接受新生報到；她終於進教室，異常教室消失，相機包歸還。事件解決後002才顯字。",
+        "time_relation": "調查篇隔天午休；春花履行帶洗印照片的約定",
+        "participants": {
+          "on_site": [
+            "qx",
+            "ch"
+          ],
+          "remote_chat": [
+            "dy",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "女孩姓名、來歷及日期仍不明",
+          "相機包懸浮及歸還粉筆未解釋",
+          "書籤葉子的椅子影子",
+          "002已顯字尚未開始"
+        ],
+        "pages": [
+          "assets/hyaku/ec5b53c828f0.webp",
+          "assets/hyaku/56b0391c1fc2.webp",
+          "assets/hyaku/ce80742782bb.webp",
+          "assets/hyaku/e15d3e7103da.webp",
+          "assets/hyaku/5c3402b4c516.webp",
+          "assets/hyaku/620d9505caf9.webp",
+          "assets/hyaku/fc3a37107504.webp",
+          "assets/hyaku/f639f9e9bc1e.webp"
+        ],
+        "page_count": 8,
+        "photos": [],
+        "cover": "assets/hyaku/ec5b53c828f0.webp"
+      },
+      {
+        "seq": 4,
+        "scene_id": "hyaku-002-discovery-01",
+        "story_number": 2,
+        "story_code": "SMH-002",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "夏風在高中部廁所選了藍紙；鏡中卻映紅色。隔天藍紙出現只有她知道的雞排秘密考題，群聊歪樓到大家的午餐袋。",
+        "time_relation": "001結局後的下一個上課日放學前，及再隔天早自習前",
+        "participants": {
+          "on_site": [
+            "xf"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy",
+            "ch"
+          ]
+        },
+        "open_threads": [
+          "門外聲音說明天收，收取者與方式不明",
+          "夏風選藍紙，鏡中紅紙",
+          "考卷出現雞排秘密題；尚未作答，其餘空白",
+          "紅色影子",
+          "兔子夾下課借春花之約"
+        ],
+        "pages": [
+          "assets/hyaku/4be19f5ce11c.webp",
+          "assets/hyaku/6557955aa039.webp",
+          "assets/hyaku/6180754e3d4d.webp",
+          "assets/hyaku/0fe2f2067c0b.webp",
+          "assets/hyaku/63c220cc0e09.webp",
+          "assets/hyaku/d1dd1099f686.webp",
+          "assets/hyaku/b841ab23cc70.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "papers",
+            "src": "assets/hyaku/9a01a76e3ae0.webp"
+          },
+          {
+            "id": "selfie",
+            "src": "assets/hyaku/9321011eb888.webp"
+          },
+          {
+            "id": "exam",
+            "src": "assets/hyaku/56ffb38925f3.webp"
+          }
+        ],
+        "cover": "assets/hyaku/9a01a76e3ae0.webp"
+      },
+      {
+        "seq": 5,
+        "scene_id": "hyaku-002-investigation-01",
+        "story_number": 2,
+        "story_code": "SMH-002",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "夏風午休交兔子夾給春花；藍考卷自己站起來，新題問誰擦掉答案，橡皮屑懸浮成問號。對面空椅出現紅紙鶴，投下藍紙影。兩人未填答案、未收卷，事件尚未解決。",
+        "time_relation": "發現篇考卷顯字的同一天午休",
+        "participants": {
+          "on_site": [
+            "xf",
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy"
+          ]
+        },
+        "open_threads": [
+          "藍考卷兩題未作答，收卷方式不明",
+          "第二題問誰把我的答案擦掉；誰的答案未知",
+          "紅紙鶴與昨日紅紙關係未確認",
+          "紅紙鶴留原位對著橡皮擦，春花回頭拿橡皮擦",
+          "003未顯字"
+        ],
+        "pages": [
+          "assets/hyaku/4d41113e2526.webp",
+          "assets/hyaku/9adf1f304bcb.webp",
+          "assets/hyaku/25fb42778792.webp",
+          "assets/hyaku/b595b227fc01.webp",
+          "assets/hyaku/d8b597fe9724.webp",
+          "assets/hyaku/f058b9dbb104.webp",
+          "assets/hyaku/ee0b1988805a.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "lunch",
+            "src": "assets/hyaku/a2339def7f9e.webp"
+          },
+          {
+            "id": "question",
+            "src": "assets/hyaku/63912f2dbe1e.webp"
+          },
+          {
+            "id": "crane",
+            "src": "assets/hyaku/b345bd444b9b.webp"
+          }
+        ],
+        "cover": "assets/hyaku/a2339def7f9e.webp"
+      },
+      {
+        "seq": 6,
+        "scene_id": "hyaku-002-ending-01",
+        "story_number": 2,
+        "story_code": "SMH-002",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "紙鶴抱住橡皮擦；夏風說交白卷，藍紙顯示收件人是橡皮擦。春花借橡皮擦清除題目，空白驗收完成，紅藍紙恢復普通狀態。眾人原以為要填答案，其實紙要被擦成白卷。003在收卷異常停止後顯字。",
+        "time_relation": "緊接調查篇同日午休末段",
+        "participants": {
+          "on_site": [
+            "xf",
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy"
+          ]
+        },
+        "open_threads": [
+          "考題為何知道雞排秘密未解釋",
+          "橡皮擦聞起來像炸雞",
+          "黃色兔子夾仍借春花",
+          "003已顯字尚未開始"
+        ],
+        "pages": [
+          "assets/hyaku/45c934a9b4d2.webp",
+          "assets/hyaku/fe9047894a18.webp",
+          "assets/hyaku/cdd6262a39f5.webp",
+          "assets/hyaku/de7a871f5f1a.webp",
+          "assets/hyaku/49e4423bd5ca.webp",
+          "assets/hyaku/70a2b3398c5c.webp",
+          "assets/hyaku/34d4aea0c4f8.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "hug",
+            "src": "assets/hyaku/4dcea9d1cfc2.webp"
+          },
+          {
+            "id": "receipt",
+            "src": "assets/hyaku/d3ec90c502d1.webp"
+          },
+          {
+            "id": "page003",
+            "src": "assets/hyaku/d417b9a5a317.webp"
+          }
+        ],
+        "cover": "assets/hyaku/4dcea9d1cfc2.webp"
+      },
+      {
+        "seq": 7,
+        "scene_id": "hyaku-003-discovery-01",
+        "story_number": 3,
+        "story_code": "SMH-003",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "冬月為取落在舊國中部連廊的帆布袋經樓梯，黃昏多出13階。她以為已踏到平台，春花卻在樓梯下封死的牆裡看見她；本人仍站在樓梯平台，自拍窗中臉的位置卻是牆。未解決。",
+        "time_relation": "002結局後的下一個上課日黃昏",
+        "participants": {
+          "on_site": [
+            "dy",
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "冬月在平台與牆中身影的位置不一致",
+          "窗中反射的臉為牆面",
+          "牆下告示僅見請勿",
+          "冬月前面的窗戶慢慢變矮",
+          "004尚未顯字"
+        ],
+        "pages": [
+          "assets/hyaku/a35c6f01fad9.webp",
+          "assets/hyaku/b9ea0dcee62b.webp",
+          "assets/hyaku/89cc536d9d51.webp",
+          "assets/hyaku/c89b5c6ef6ad.webp",
+          "assets/hyaku/12b21a098cf0.webp",
+          "assets/hyaku/3d14f18b197b.webp",
+          "assets/hyaku/f20363155a6b.webp"
+        ],
+        "page_count": 7,
+        "photos": [],
+        "cover": "assets/hyaku/a35c6f01fad9.webp"
+      },
+      {
+        "seq": 8,
+        "scene_id": "hyaku-003-investigation-01",
+        "story_number": 3,
+        "story_code": "SMH-003",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "冬月身旁窗戶縮到膝蓋高度，春花看到牆中冬月提起袋子後露出請勿佔用座位告示；冬月的影子變成空椅子，身後傳來禮貌借過聲。仍未離開異常平台，事件未解決。",
+        "time_relation": "緊接003發現篇同日17:16",
+        "participants": {
+          "on_site": [
+            "dy",
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "冬月仍在異常平台，牆中身影未消失",
+          "窗戶縮至膝蓋高度",
+          "請勿佔用座位告示與空椅影子",
+          "不明聲音說同學妳坐反了，冬月尚未回話",
+          "004未顯字"
+        ],
+        "pages": [
+          "assets/hyaku/cfa6ad85cf67.webp",
+          "assets/hyaku/2b0665b5764e.webp",
+          "assets/hyaku/cf416237b2e5.webp",
+          "assets/hyaku/aef454d5109a.webp",
+          "assets/hyaku/ee29a2481260.webp",
+          "assets/hyaku/6aadd0d0bf13.webp",
+          "assets/hyaku/537c956fed9f.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "window",
+            "src": "assets/hyaku/07a3d70cb7e8.webp"
+          },
+          {
+            "id": "notice",
+            "src": "assets/hyaku/373f0158f2f6.webp"
+          },
+          {
+            "id": "shadow",
+            "src": "assets/hyaku/212272f05563.webp"
+          }
+        ],
+        "cover": "assets/hyaku/07a3d70cb7e8.webp"
+      },
+      {
+        "seq": 9,
+        "scene_id": "hyaku-003-ending-01",
+        "story_number": 3,
+        "story_code": "SMH-003",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "不明聲音其實在叫坐反的椅子。椅子借用了冬月的影子，連她一起留住；誤會指出後冬月回到春花身邊，樓梯恢復十二階。袋裡留下投出階梯影子的迷你椅，004才顯字。最後群聊歪樓到找髮圈。",
+        "time_relation": "緊接003調查篇同日17:27",
+        "participants": {
+          "on_site": [
+            "dy",
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "聲音身分與椅子借影子的方式未知",
+          "迷你椅由冬月用手帕包著，仍投出階梯影",
+          "004已顯字但尚未開始"
+        ],
+        "pages": [
+          "assets/hyaku/dd4e204f19ce.webp",
+          "assets/hyaku/9bf1647fb9ec.webp",
+          "assets/hyaku/dc986fe8083b.webp",
+          "assets/hyaku/057a60cd497d.webp",
+          "assets/hyaku/7ac1e13f09c7.webp",
+          "assets/hyaku/b16950b23301.webp",
+          "assets/hyaku/7eac82be6e01.webp",
+          "assets/hyaku/7ed300f8f691.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "bow",
+            "src": "assets/hyaku/fb347d4cb441.webp"
+          },
+          {
+            "id": "wallchair",
+            "src": "assets/hyaku/8fe558a064ed.webp"
+          },
+          {
+            "id": "returned",
+            "src": "assets/hyaku/76e8e6d98899.webp"
+          },
+          {
+            "id": "mini",
+            "src": "assets/hyaku/3ddcfe89ac80.webp"
+          }
+        ],
+        "cover": "assets/hyaku/fb347d4cb441.webp"
+      },
+      {
+        "seq": 10,
+        "scene_id": "hyaku-004-discovery-01",
+        "story_number": 4,
+        "story_code": "SMH-004",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "秋雪拍出事件簿004的新內容與浮起的墨點。春花回音樂教室拿水壺，聽見反覆缺一拍的旋律，自拍中琴蓋與鏡中不同；無人按鍵卻有鍵下陷，舊樂譜的一枚音符浮在紙前。旋律空拍裡傳來微弱的到聲。尚未查閱合唱名冊，事件未解決。",
+        "time_relation": "003結局後同日17:41起；補呈004新章內容顯現",
+        "participants": {
+          "on_site": [
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "004新墨點曾懸浮，005未顯字",
+          "鋼琴實體與鏡中琴蓋不同",
+          "無人按鍵的缺音旋律與音符影子",
+          "原先空譜架多出舊樂譜，音符浮起",
+          "空拍中有到聲，來源未知",
+          "合唱名冊尚未找到或查閱",
+          "003迷你椅仍由冬月保管，未作004道具"
+        ],
+        "pages": [
+          "assets/hyaku/5e4f7e0447d4.webp",
+          "assets/hyaku/5f21e10cf6de.webp",
+          "assets/hyaku/37e293c31644.webp",
+          "assets/hyaku/fe9d16925065.webp",
+          "assets/hyaku/ddeb708cccfc.webp",
+          "assets/hyaku/00093e1c7318.webp",
+          "assets/hyaku/8b9effdcf4b7.webp",
+          "assets/hyaku/ac808a23018d.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "page004",
+            "src": "assets/hyaku/1573c0a5e34a.webp"
+          },
+          {
+            "id": "selfie",
+            "src": "assets/hyaku/047d46a273e5.webp"
+          },
+          {
+            "id": "key",
+            "src": "assets/hyaku/186aba6ef847.webp"
+          },
+          {
+            "id": "score",
+            "src": "assets/hyaku/7a4f0ba9a262.webp"
+          }
+        ],
+        "cover": "assets/hyaku/1573c0a5e34a.webp"
+      },
+      {
+        "seq": 11,
+        "scene_id": "hyaku-004-investigation-01",
+        "story_number": 4,
+        "story_code": "SMH-004",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "春花聽見到聲後，浮起的音符停在水壺蓋。譜後舊合唱點名簿有被塗掉的姓名與浮起的出席勾。音符又移到春花髮夾上；五線譜線脫離紙面伸向她，角落有代唱字樣。她哼音時旋律暫停，聽見不是妳的名字。尚未解決。",
+        "time_relation": "緊接004發現篇，同日17:57至18:13，放學後入夜",
+        "participants": {
+          "on_site": [
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "塗黑姓名仍無法辨識",
+          "第三行出席勾離紙懸浮",
+          "音符留在春花髮夾上方跟著移動",
+          "譜線朝春花彎，角落代唱字樣",
+          "春花哼音後旋律暫停，聲音說不是妳的名字",
+          "005未顯字"
+        ],
+        "pages": [
+          "assets/hyaku/224e36089e4a.webp",
+          "assets/hyaku/86a3f1b98419.webp",
+          "assets/hyaku/3b7218722aa1.webp",
+          "assets/hyaku/a7d832c4d333.webp",
+          "assets/hyaku/8ee57285ff32.webp",
+          "assets/hyaku/7e9c08fe8a87.webp",
+          "assets/hyaku/a2856dac0dbf.webp",
+          "assets/hyaku/8e833cb731c5.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "bottle",
+            "src": "assets/hyaku/8ae328c5a403.webp"
+          },
+          {
+            "id": "roster",
+            "src": "assets/hyaku/2691d8189e6e.webp"
+          },
+          {
+            "id": "selfie",
+            "src": "assets/hyaku/5a00e593cd4b.webp"
+          },
+          {
+            "id": "threads",
+            "src": "assets/hyaku/e34ea0246459.webp"
+          }
+        ],
+        "cover": "assets/hyaku/8ae328c5a403.webp"
+      },
+      {
+        "seq": 12,
+        "scene_id": "hyaku-004-investigation-02",
+        "story_number": 4,
+        "story_code": "SMH-004",
+        "stage": "investigation",
+        "part": 2,
+        "stage_label": "調查篇②",
+        "summary": "春花拿下髮夾，音符仍勾著髮夾懸浮。點名簿塗黑墨線翹起露出林姓，其餘名字未明；背面寫今日不唱，耳朵鉛筆畫離紙。譜線指向貼聽字的空椅，聲音說今天輪到她聽。春花尚未坐下，異常未解決。",
+        "time_relation": "同日18:14至18:30，緊接調查篇，校園入夜",
+        "participants": {
+          "on_site": [
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "姓名只露出林姓，其餘遮住",
+          "名冊背面今日不唱，無日期，耳朵線畫離紙",
+          "譜線指向貼聽字的椅子，春花未坐",
+          "今天輪到她聽中的她身分不明",
+          "音符懸在桌旁，髮夾與水壺放桌上",
+          "旋律仍缺同一個音，005未顯字"
+        ],
+        "pages": [
+          "assets/hyaku/d84754fc6a8f.webp",
+          "assets/hyaku/7590351ae7ce.webp",
+          "assets/hyaku/bd28da6958ae.webp",
+          "assets/hyaku/33435d2c8452.webp",
+          "assets/hyaku/6025fdb12997.webp",
+          "assets/hyaku/abd386dd33cd.webp",
+          "assets/hyaku/d0d7006d9c14.webp",
+          "assets/hyaku/c92f58e9f915.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "clip",
+            "src": "assets/hyaku/aa0f897d3923.webp"
+          },
+          {
+            "id": "name",
+            "src": "assets/hyaku/49ecfb97f1de.webp"
+          },
+          {
+            "id": "back",
+            "src": "assets/hyaku/d0963dc6a95d.webp"
+          },
+          {
+            "id": "seat",
+            "src": "assets/hyaku/8a84965a8437.webp"
+          }
+        ],
+        "cover": "assets/hyaku/aa0f897d3923.webp"
+      },
+      {
+        "seq": 13,
+        "scene_id": "hyaku-004-ending-01",
+        "story_number": 4,
+        "story_code": "SMH-004",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "春花準備坐時音符先坐到聽字椅。她說林同學有來只是今天不唱，琴聲回應原來不用等她唱。代唱誤會解除後音符歸譜、旋律完整、出席勾落紙；春花取回髮夾離開教室。秋雪在事件平息後看見並拍下005新頁。林同學全名、聲音身分與耳形影子未解釋。",
+        "time_relation": "同日18:31至18:47，緊接調查續篇",
+        "participants": {
+          "on_site": [
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy",
+            "xf"
+          ]
+        },
+        "open_threads": [
+          "林同學全名與聲音身分不明",
+          "音符歸譜後耳形影子仍在",
+          "髮夾留下音符形影子",
+          "005人體模型的點名簿已顯字但尚未開始",
+          "006至100只有編號"
+        ],
+        "pages": [
+          "assets/hyaku/a3f708fbd46e.webp",
+          "assets/hyaku/a51182f88832.webp",
+          "assets/hyaku/569287377689.webp",
+          "assets/hyaku/f6d289bb6f43.webp",
+          "assets/hyaku/76a2c6bfea9e.webp",
+          "assets/hyaku/4f24301f37ea.webp",
+          "assets/hyaku/518bb964b618.webp",
+          "assets/hyaku/0cb15a3b9325.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "seat",
+            "src": "assets/hyaku/db18e476e65d.webp"
+          },
+          {
+            "id": "score",
+            "src": "assets/hyaku/ac899308b6a2.webp"
+          },
+          {
+            "id": "leave",
+            "src": "assets/hyaku/7b9de9d81e7b.webp"
+          },
+          {
+            "id": "page005",
+            "src": "assets/hyaku/53ca3be01499.webp"
+          }
+        ],
+        "cover": "assets/hyaku/db18e476e65d.webp"
+      },
+      {
+        "seq": 14,
+        "scene_id": "hyaku-005-discovery-01",
+        "story_number": 5,
+        "story_code": "SMH-005",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "夏風到校吃早餐卻聞不到蒜味，自拍蒸氣呈鼻形。冬月交作業簿時看見模型鼻子有血色，旁邊夜間點名簿記夏風缺席、鼻子代到。夏風袋邊鼻影落在手帕上。眾人未查明，歪樓聊手帕洗滌與口袋紙屑。",
+        "time_relation": "004結局隔天早上07:10至07:28",
+        "participants": {
+          "on_site": [
+            "dy",
+            "xf"
+          ],
+          "remote_chat": [
+            "qx",
+            "ch"
+          ]
+        },
+        "open_threads": [
+          "夏風聞不到氣味但能嚐鹹，嗅覺未恢復",
+          "模型鼻子有血色且似乎吸氣",
+          "夜間點名簿寫夏風缺席、鼻子代到，紅字立起",
+          "鼻形影子落在夏風粉紅手帕",
+          "006至100仍只有編號",
+          "秋雪口袋的石頭來歷未交代"
+        ],
+        "pages": [
+          "assets/hyaku/c981855ef0a8.webp",
+          "assets/hyaku/e9aa6ce647b5.webp",
+          "assets/hyaku/852b6f624f94.webp",
+          "assets/hyaku/dbe3a608a30d.webp",
+          "assets/hyaku/5c7d625caf30.webp",
+          "assets/hyaku/ae635cfea2c1.webp",
+          "assets/hyaku/858ec46626d1.webp",
+          "assets/hyaku/e607f5ca0570.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "selfie",
+            "src": "assets/hyaku/c4f991fb2344.webp"
+          },
+          {
+            "id": "model",
+            "src": "assets/hyaku/cd534f837cf2.webp"
+          },
+          {
+            "id": "ledger",
+            "src": "assets/hyaku/15d482e2388b.webp"
+          },
+          {
+            "id": "bag",
+            "src": "assets/hyaku/17c3edbe5b29.webp"
+          }
+        ],
+        "cover": "assets/hyaku/c4f991fb2344.webp"
+      },
+      {
+        "seq": 15,
+        "scene_id": "hyaku-005-discovery-02",
+        "story_number": 5,
+        "story_code": "SMH-005",
+        "stage": "discovery",
+        "part": 2,
+        "stage_label": "發現篇②",
+        "summary": "秋雪收起普通石頭；夏風到教室後粉紅手帕鼓起，鉛筆懸浮。冬月走廊接水時，自己的筆記本上飄出夜間點名紙條，寫鼻子代到、本人待補。夏風沒答話，手帕上卻浮出有字。嗅覺未恢復，眾人不清楚誰替誰答到，暫停聊天準備上課。",
+        "time_relation": "同日07:29至07:47，接續發現篇第一段",
+        "participants": {
+          "on_site": [
+            "xf",
+            "dy"
+          ],
+          "remote_chat": [
+            "qx",
+            "ch"
+          ]
+        },
+        "open_threads": [
+          "夏風嗅覺未恢復",
+          "紙條本人指誰未知，紙留在冬月教室外窗台",
+          "手帕上有字與小聲回答來源不明，字已消散但手帕仍溫暖",
+          "生物教室模型及點名簿未再查看",
+          "006至100仍只有編號"
+        ],
+        "pages": [
+          "assets/hyaku/715c35f16a26.webp",
+          "assets/hyaku/6448c6e26dff.webp",
+          "assets/hyaku/d7d3775d5f2b.webp",
+          "assets/hyaku/587c3b4bc0d2.webp",
+          "assets/hyaku/4ebdc1954621.webp",
+          "assets/hyaku/a726128a097f.webp",
+          "assets/hyaku/28c304236630.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "cloth",
+            "src": "assets/hyaku/5a1d7288c697.webp"
+          },
+          {
+            "id": "slip",
+            "src": "assets/hyaku/b60219e77e42.webp"
+          },
+          {
+            "id": "reply",
+            "src": "assets/hyaku/aa2b1ea7426c.webp"
+          }
+        ],
+        "cover": "assets/hyaku/5a1d7288c697.webp"
+      },
+      {
+        "seq": 16,
+        "scene_id": "hyaku-005-investigation-01",
+        "story_number": 5,
+        "story_code": "SMH-005",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "夏風放學買麵包仍聞不到香氣，卻拍到白霧穿過玻璃。公車空位出現本人紙牌與坐姿影子，下車後紙牌變成代到未退，影子依舊跟著。群內比較早晨的紙條和照片，未解決。夏風起身時影子也站了起來。",
+        "time_relation": "同日放學後17:24–17:49",
+        "participants": {
+          "on_site": [
+            "xf"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy",
+            "ch"
+          ]
+        },
+        "open_threads": [
+          "夏風仍聞不到氣味",
+          "紙牌折起寫本人，攤開寫代到未退",
+          "坐影也會起身",
+          "006只有編號"
+        ],
+        "pages": [
+          "assets/hyaku/b21b1ca39709.webp",
+          "assets/hyaku/b6394f21d6aa.webp",
+          "assets/hyaku/d261c6e0cfce.webp",
+          "assets/hyaku/c996230ff68a.webp",
+          "assets/hyaku/049ea1bb34b0.webp",
+          "assets/hyaku/89842f1d26ce.webp",
+          "assets/hyaku/b9098ab219c9.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "bakery",
+            "src": "assets/hyaku/6857b95dcddb.webp"
+          },
+          {
+            "id": "bus",
+            "src": "assets/hyaku/f583a020d09e.webp"
+          },
+          {
+            "id": "ticket",
+            "src": "assets/hyaku/8f2393c621f4.webp"
+          }
+        ],
+        "cover": "assets/hyaku/6857b95dcddb.webp"
+      },
+      {
+        "seq": 17,
+        "scene_id": "hyaku-005-investigation-02",
+        "story_number": 5,
+        "story_code": "SMH-005",
+        "stage": "investigation",
+        "part": 2,
+        "stage_label": "調查篇②",
+        "summary": "夏風回到家，影子跟到玄關，紙條在餐桌浮起顯示本人待補。倒水後影子坐在杯壁，像在等待點名，嗅覺尚未恢復。",
+        "time_relation": "同日18:06至18:29",
+        "participants": {
+          "on_site": [
+            "xf"
+          ],
+          "remote_chat": [
+            "qx",
+            "dy",
+            "ch"
+          ]
+        },
+        "open_threads": [
+          "夏風仍聞不到氣味",
+          "本人待補指誰",
+          "坐影留在舊水杯",
+          "006仍只有編號"
+        ],
+        "pages": [
+          "assets/hyaku/54228c1a93b9.webp",
+          "assets/hyaku/e957d000855a.webp",
+          "assets/hyaku/c8d23b72f927.webp",
+          "assets/hyaku/cce98a746d3e.webp",
+          "assets/hyaku/dfc47da2e64a.webp",
+          "assets/hyaku/a32d0b156cae.webp",
+          "assets/hyaku/295819cdb26c.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "door",
+            "src": "assets/hyaku/985e65886601.webp"
+          },
+          {
+            "id": "slip",
+            "src": "assets/hyaku/b6383a7f9a7e.webp"
+          },
+          {
+            "id": "glass",
+            "src": "assets/hyaku/ce3caa65e768.webp"
+          }
+        ],
+        "cover": "assets/hyaku/985e65886601.webp"
+      },
+      {
+        "seq": 18,
+        "scene_id": "hyaku-005-ending-01",
+        "story_number": 5,
+        "story_code": "SMH-005",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "夏風接班後恢復嗅覺。翌日點名簿確認代班已退，秋雪看到006顯字。",
+        "time_relation": "晚餐後與翌晨",
+        "participants": {},
+        "open_threads": [
+          "橘子皮留下的椅子形狀"
+        ],
+        "pages": [
+          "assets/hyaku/7d3eee483d3d.webp",
+          "assets/hyaku/8ddc1ce6f6ff.webp",
+          "assets/hyaku/f75906e6dba7.webp",
+          "assets/hyaku/9e92a9592dc6.webp",
+          "assets/hyaku/d716797dde5c.webp",
+          "assets/hyaku/f15052abf40e.webp",
+          "assets/hyaku/b99857e4266d.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "book",
+            "src": "assets/hyaku/c5bce3477b7c.webp"
+          },
+          {
+            "id": "citrus",
+            "src": "assets/hyaku/b44342df5137.webp"
+          },
+          {
+            "id": "cup",
+            "src": "assets/hyaku/defae50767b2.webp"
+          },
+          {
+            "id": "receipt",
+            "src": "assets/hyaku/c89bc0b9d56e.webp"
+          }
+        ],
+        "cover": "assets/hyaku/c5bce3477b7c.webp"
+      },
+      {
+        "seq": 19,
+        "scene_id": "hyaku-006-discovery-01",
+        "story_number": 6,
+        "story_code": "SMH-006",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "春花歸還橘椅時拍到兩位校長互換面孔。最早的肖像穿現代制服。關門後老師朝室內喊同學，春花發現鑰匙還在身上。",
+        "time_relation": "005翌晨顯字後，同日上午第一節下課前後",
+        "participants": {},
+        "open_threads": [
+          "老師在叫誰",
+          "春花要還鑰匙"
+        ],
+        "pages": [
+          "assets/hyaku/bbf6b5c62c92.webp",
+          "assets/hyaku/4c535dba6e32.webp",
+          "assets/hyaku/46ffa86e2dab.webp",
+          "assets/hyaku/113b0ac254e4.webp",
+          "assets/hyaku/d002b5042101.webp",
+          "assets/hyaku/f4a8e6e44d48.webp",
+          "assets/hyaku/d20e47256923.webp"
+        ],
+        "page_count": 7,
+        "photos": [
+          {
+            "id": "before",
+            "src": "assets/hyaku/e891802101df.webp"
+          },
+          {
+            "id": "after",
+            "src": "assets/hyaku/88035aa0c93b.webp"
+          },
+          {
+            "id": "first",
+            "src": "assets/hyaku/eaf148565bb7.webp"
+          }
+        ],
+        "cover": "assets/hyaku/e891802101df.webp"
+      },
+      {
+        "seq": 20,
+        "scene_id": "hyaku-006-investigation-01",
+        "story_number": 6,
+        "story_code": "SMH-006",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "還完鑰匙的同日放學後四人搬譜架，在舊國中部校長室發現整排歷任肖像都換成自己的臉，拍了合照後歪樓聊披薩。 中途聊到外套口袋的栗子，最後把音叉當餐叉。",
+        "time_relation": "同日放學後",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [
+          "校長室四張肖像為何變成404",
+          "校史室最早肖像的關聯未知"
+        ],
+        "pages": [
+          "assets/hyaku/3270b6ff0022.webp",
+          "assets/hyaku/1f1c36ca3e14.webp",
+          "assets/hyaku/ddf095eeea92.webp",
+          "assets/hyaku/a2d24ec447b0.webp",
+          "assets/hyaku/9c10ab1108b2.webp",
+          "assets/hyaku/42cd9b813f53.webp",
+          "assets/hyaku/6d1dcb80211b.webp",
+          "assets/hyaku/4a3b8d21e118.webp",
+          "assets/hyaku/be9352ab68a4.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "door",
+            "src": "assets/hyaku/856fbf7a95af.webp"
+          },
+          {
+            "id": "pair",
+            "src": "assets/hyaku/52b2513fa849.webp"
+          },
+          {
+            "id": "cap",
+            "src": "assets/hyaku/3ef2e3d83488.webp"
+          },
+          {
+            "id": "group",
+            "src": "assets/hyaku/bc19500f03e6.webp"
+          }
+        ],
+        "cover": "assets/hyaku/856fbf7a95af.webp"
+      },
+      {
+        "seq": 21,
+        "scene_id": "hyaku-006-investigation-02",
+        "story_number": 6,
+        "story_code": "SMH-006",
+        "stage": "investigation",
+        "part": 2,
+        "stage_label": "調查篇②",
+        "summary": "秋雪亮出音叉時，四幅畫陸續留下空椅；舊相冊出現四個離去的背影。披薩送到後，大家開始替春花的栗子添家具。",
+        "time_relation": "同日16:25起，放學後",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [
+          "舊相片裡四人的背影走去哪裡",
+          "校史室最早肖像的關聯未知"
+        ],
+        "pages": [
+          "assets/hyaku/f2571fedbe4b.webp",
+          "assets/hyaku/b9b8a8f1c380.webp",
+          "assets/hyaku/ccbb45d97a1b.webp",
+          "assets/hyaku/810b48a68d87.webp",
+          "assets/hyaku/398f59c32670.webp",
+          "assets/hyaku/4f520653bbbe.webp",
+          "assets/hyaku/f343cf55be6b.webp",
+          "assets/hyaku/20847ef80822.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "fork",
+            "src": "assets/hyaku/7150ff7d9be4.webp"
+          },
+          {
+            "id": "chairs",
+            "src": "assets/hyaku/00f6747c679c.webp"
+          },
+          {
+            "id": "album",
+            "src": "assets/hyaku/461ef47a75bf.webp"
+          },
+          {
+            "id": "pizza",
+            "src": "assets/hyaku/b777666303e0.webp"
+          }
+        ],
+        "cover": "assets/hyaku/7150ff7d9be4.webp"
+      },
+      {
+        "seq": 22,
+        "scene_id": "hyaku-006-ending-01",
+        "story_number": 6,
+        "story_code": "SMH-006",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "同日16:52起，放學後收拾離開舊校長室至校門口長椅",
+        "time_relation": "同日16:52起，放學後收拾離開舊校長室至校門口長椅",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/9f832cbfb35f.webp",
+          "assets/hyaku/3c7ae588fae3.webp",
+          "assets/hyaku/ee5fc235b17d.webp",
+          "assets/hyaku/19e544bbca16.webp",
+          "assets/hyaku/44722c627af2.webp",
+          "assets/hyaku/67dd382df263.webp",
+          "assets/hyaku/11c55e7bc287.webp",
+          "assets/hyaku/adc05e23a1d4.webp",
+          "assets/hyaku/d63da45d3a0f.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "return_frames",
+            "src": "assets/hyaku/ecf316b1f2ff.webp"
+          },
+          {
+            "id": "first_portrait",
+            "src": "assets/hyaku/f9f4359ff857.webp"
+          },
+          {
+            "id": "hallway_selfie",
+            "src": "assets/hyaku/1112ce16bf94.webp"
+          },
+          {
+            "id": "chestnut_table",
+            "src": "assets/hyaku/028cf4fecce6.webp"
+          }
+        ],
+        "cover": "assets/hyaku/ecf316b1f2ff.webp"
+      },
+      {
+        "seq": 23,
+        "scene_id": "hyaku-007-discovery-01",
+        "story_number": 7,
+        "story_code": "SMH-007",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "承接前篇006結局隔日早晨，秋雪在教室發現神秘事件簿自動顯現007《操場上的夜行銅像》的標題與內容（008至100仍維持空白），夾頁的葉子書籤更投出小銅像與泥腳印的影子。早自習前夏風經過操場邊自拍時，發現晴天操場上的銅像竟踩出底座半步並留下一圈濕泥；第一節下課後冬月與秋雪在操場邊記錄等距轉九十度的濕泥腳印，春花從二樓高二走廊俯拍全景，眾人這才發現泥印路線竟沿著一座早已拆除的舊木造教室輪廓巡走，並留有前後門缺口與不存在的窗格淡影。全篇遵循 stay_on_topic 抽籤結果，穿插橘貓碟子與溫豆漿兩段一閃而過的無關短句，包含4張含可見異常的生活照／自拍照與3張本人貼圖。",
+        "time_relation": "隔日早晨07:42起，早自習前至第一節下課前，四人分別在教室、操場邊與二樓走廊",
+        "participants": {
+          "on_site": [
+            "xf",
+            "dy",
+            "qx"
+          ],
+          "remote_chat": [
+            "ch"
+          ]
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/fb86e7267e91.webp",
+          "assets/hyaku/a59183055eaf.webp",
+          "assets/hyaku/dc048e0b3894.webp",
+          "assets/hyaku/7b8679bc9642.webp",
+          "assets/hyaku/59649b309b37.webp",
+          "assets/hyaku/2e8c0f3a4beb.webp",
+          "assets/hyaku/cf72e64d8569.webp",
+          "assets/hyaku/f28ff5372446.webp"
+        ],
+        "page_count": 8,
+        "photos": [
+          {
+            "id": "casebook_007_page",
+            "src": "assets/hyaku/eb3c6fe1f33b.webp"
+          },
+          {
+            "id": "statue_mud_selfie",
+            "src": "assets/hyaku/e80cc19bc35d.webp"
+          },
+          {
+            "id": "dy_mud_tracks",
+            "src": "assets/hyaku/12848b2bb504.webp"
+          },
+          {
+            "id": "ch_window_overview",
+            "src": "assets/hyaku/98fe2d706ed1.webp"
+          }
+        ],
+        "cover": "assets/hyaku/eb3c6fe1f33b.webp"
+      },
+      {
+        "seq": 24,
+        "scene_id": "hyaku-007-investigation-01",
+        "story_number": 7,
+        "story_code": "SMH-007",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "同日午休，秋雪、冬月與夏風到操場銅像區比對路線，春花則在二樓校史展示櫃查到舊木造教室與已被填平的小荷花池平面圖；期間陸續拍到筆記本憑空出現迷你泥印與浮萍、展示櫃玻璃內側沿舊教室外框凝結水珠、銅像袖口沾著新鮮粉筆灰，以及正午草皮上浮現拿著教鞭與整排課桌椅的奇特影子。途中穿插雞腿便當賣完、鞋帶頭分岔與下午小考等日常副本，最後約定放學練團前再順路看看。",
+        "time_relation": "同日午休12:08至12:48，秋雪、冬月與夏風在操場銅像區吃午餐兼比對路線，春花在二樓走廊校史展示櫃旁遠端聊天",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "xf"
+          ],
+          "remote_chat": [
+            "ch"
+          ]
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/41b391781483.webp",
+          "assets/hyaku/50225ed504ea.webp",
+          "assets/hyaku/c57a3ff673fb.webp",
+          "assets/hyaku/95a9de3a9db6.webp",
+          "assets/hyaku/8b9454b2b830.webp",
+          "assets/hyaku/5c1101589e9b.webp",
+          "assets/hyaku/76f70f867727.webp",
+          "assets/hyaku/c80f38a59e3d.webp",
+          "assets/hyaku/44027f834118.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "qx_route_sketch",
+            "src": "assets/hyaku/72514445a1c8.webp"
+          },
+          {
+            "id": "ch_old_campus_map",
+            "src": "assets/hyaku/bb6e078f6f93.webp"
+          },
+          {
+            "id": "xf_statue_closeup_selfie",
+            "src": "assets/hyaku/b5c798ee7075.webp"
+          },
+          {
+            "id": "dy_noon_classroom_shadow",
+            "src": "assets/hyaku/509a6cb59f0d.webp"
+          }
+        ],
+        "cover": "assets/hyaku/72514445a1c8.webp"
+      },
+      {
+        "seq": 25,
+        "scene_id": "hyaku-007-investigation-02",
+        "story_number": 7,
+        "story_code": "SMH-007",
+        "stage": "investigation",
+        "part": 2,
+        "stage_label": "調查篇②",
+        "summary": "同日放學後16:18至17:02，四人依約在練團前到操場看夕陽下的銅像影子，隨後因討論校門口超商新出的焦糖布丁霜淇淋與鹽酥雞攤而徹底歪樓，買完零食邊走邊聊忘記銅像",
+        "time_relation": "同日放學後16:18至17:02，四人依約在練團前到操場看夕陽下的銅像影子，隨後因討論校門口超商新出的焦糖布丁霜淇淋與鹽酥雞攤而徹底歪樓，買完零食邊走邊聊忘記銅像",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "xf",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/ae91d9b6e414.webp",
+          "assets/hyaku/d654ae406802.webp",
+          "assets/hyaku/e276e6f5a67d.webp",
+          "assets/hyaku/fcf7484e3a4e.webp",
+          "assets/hyaku/cf70d2fd2aa4.webp",
+          "assets/hyaku/5f12a067ee39.webp",
+          "assets/hyaku/84112dc3f194.webp",
+          "assets/hyaku/cccbff2af1f5.webp",
+          "assets/hyaku/b9106c7dee1c.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "ch_sunset_corridor_window",
+            "src": "assets/hyaku/da14851d8849.webp"
+          },
+          {
+            "id": "dy_pedestal_chalk_note",
+            "src": "assets/hyaku/5f7c8934e649.webp"
+          },
+          {
+            "id": "qx_guitar_case_reflection",
+            "src": "assets/hyaku/f68c84b4dcdf.webp"
+          },
+          {
+            "id": "xf_ch_convenience_snack_selfie",
+            "src": "assets/hyaku/1209873055b2.webp"
+          }
+        ],
+        "cover": "assets/hyaku/da14851d8849.webp"
+      },
+      {
+        "seq": 26,
+        "scene_id": "hyaku-007-ending-01",
+        "story_number": 7,
+        "story_code": "SMH-007",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "同日晚上18:38至19:21，四人練完團後春花先去校門口點鹽酥雞，秋雪、冬月與夏風經過操場發現銅像還在等值日生擦黑板；秋雪順手用板擦擦掉底座粉筆字、夏風宣告下班後，銅像回到底座並留下花朵印記。四人會合領完鹽酥雞各自回家後，秋雪在書桌前發現事件簿自動顯現008《保健室的口罩老師》，009至100仍維持空白",
+        "time_relation": "同日晚上18:38至19:21，四人練完團後春花先去校門口點鹽酥雞，秋雪、冬月與夏風經過操場發現銅像還在等值日生擦黑板；秋雪順手用板擦擦掉底座粉筆字、夏風宣告下班後，銅像回到底座並留下花朵印記。四人會合領完鹽酥雞各自回家後，秋雪在書桌前發現事件簿自動顯現008《保健室的口罩老師》，009至100仍維持空白",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "xf",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/b093e5977b82.webp",
+          "assets/hyaku/d4dd8851b1e6.webp",
+          "assets/hyaku/d4bf6ff8c099.webp",
+          "assets/hyaku/824adfa9d88f.webp",
+          "assets/hyaku/33106957f7b9.webp",
+          "assets/hyaku/5f3e2d442882.webp",
+          "assets/hyaku/b34e2f84e217.webp",
+          "assets/hyaku/d5090a614e05.webp",
+          "assets/hyaku/546a4dbeceda.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "dy_evening_statue_eraser",
+            "src": "assets/hyaku/2d2ff27e6989.webp"
+          },
+          {
+            "id": "xf_qx_statue_clock_off",
+            "src": "assets/hyaku/5ac459b3a6e2.webp"
+          },
+          {
+            "id": "ch_gate_snack_selfie",
+            "src": "assets/hyaku/23f2d69002ae.webp"
+          },
+          {
+            "id": "qx_casebook_008_page",
+            "src": "assets/hyaku/bd8d83c0dc06.webp"
+          }
+        ],
+        "cover": "assets/hyaku/2d2ff27e6989.webp"
+      },
+      {
+        "seq": 27,
+        "scene_id": "hyaku-008-discovery-01",
+        "story_number": 8,
+        "story_code": "SMH-008",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "隔日中午12:17至12:46午休時段，夏風因昨晚吃太多鹽酥雞與地瓜薯條嘴唇內側破皮，吃完便當後到一樓保健室借口內膏，意外遇見只在午休看診的陌生口罩老師；秋雪帶著蜂蜜喉糖到保健室門口會合，冬月與春花則分別在高一教室與高二樓層遠端看照片聊天",
+        "time_relation": "隔日中午12:17至12:46午休時段，夏風因昨晚吃太多鹽酥雞與地瓜薯條嘴唇內側破皮，吃完便當後到一樓保健室借口內膏，意外遇見只在午休看診的陌生口罩老師；秋雪帶著蜂蜜喉糖到保健室門口會合，冬月與春花則分別在高一教室與高二樓層遠端看照片聊天",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx"
+          ],
+          "remote_chat": [
+            "dy",
+            "ch"
+          ]
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/b0803c8bbd7c.webp",
+          "assets/hyaku/7d63244dd846.webp",
+          "assets/hyaku/2f21de0d1dad.webp",
+          "assets/hyaku/a2eea873de61.webp",
+          "assets/hyaku/2173eab6dddb.webp",
+          "assets/hyaku/56664e1b27f3.webp",
+          "assets/hyaku/a7492e1af80a.webp",
+          "assets/hyaku/9fb99778f618.webp",
+          "assets/hyaku/465473e49b44.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "xf_infirmary_noon_sign",
+            "src": "assets/hyaku/65b7d3f25ba0.webp"
+          },
+          {
+            "id": "qx_masked_teacher_consultation",
+            "src": "assets/hyaku/e824a129336b.webp"
+          },
+          {
+            "id": "qx_instant_mouth_smile_photo",
+            "src": "assets/hyaku/1f4b1285c714.webp"
+          },
+          {
+            "id": "xf_qx_corridor_mirror_check",
+            "src": "assets/hyaku/eb946ad3a707.webp"
+          }
+        ],
+        "cover": "assets/hyaku/65b7d3f25ba0.webp"
+      },
+      {
+        "seq": 28,
+        "scene_id": "hyaku-008-investigation-01",
+        "story_number": 8,
+        "story_code": "SMH-008",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "同日放學後16:12–16:46，夏風與秋雪在校外手搖飲店發現夏風的玻璃倒影戴著耳掛懸空的微笑口罩、飲料貼紙也印著「甜度：看起來很正常」；春花順路到一樓保健室拿OK繃並向林護理師打聽，得知中午原本沒開門，但自拍仍拍到視力表殘留微笑、登記簿微笑印章與教職員合照玻璃前浮著的小口罩；冬月拿著秋雪借她的4B鉛筆與素描本在一樓走廊會合，發現下午畫的馬克杯素描竟也被蓋上「素描結果：看起來很正常 🙂」。最後秋雪與夏風在社區小公園檢查中午的拍立得，發現嘴裡微笑小臉舉起一片迷你口罩，底部白邊新浮出藍字「下次午休，可以幫我看看耳掛嗎？」，四人邊約去買超商買一送一焙茶霜淇淋邊期待隔日午休再遇見口罩老師。期間自然穿插超商焙茶霜淇淋與冷氣外機橘貓兩個無關副本。",
+        "time_relation": "同日下午放學後16:12至16:46，夏風與秋雪放學走出校門在附近手搖飲店買冰檸檬紅茶並到社區小公園長椅歇腳，發現玻璃窗倒影、飲料貼紙與收著的體檢拍立得持續出現奇妙微笑變化；春花因翻樂譜割到手到一樓保健室借OK繃並順口向林護理師打聽，冬月則在還美術教室鑰匙途中於一樓走廊會合，發現自己下午美術課的靜物素描也被蓋上相同的藍色印章",
+        "participants": {
+          "on_site": [
+            "ch",
+            "dy",
+            "xf",
+            "qx"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/73c46ad18677.webp",
+          "assets/hyaku/fbca002ceaa9.webp",
+          "assets/hyaku/594a0db1c5ea.webp",
+          "assets/hyaku/cbe26651e7ab.webp",
+          "assets/hyaku/9d267587499d.webp",
+          "assets/hyaku/1effb5a44fb5.webp",
+          "assets/hyaku/3deefb971e4f.webp",
+          "assets/hyaku/0346b5ab34c4.webp",
+          "assets/hyaku/7548d4e7efc9.webp",
+          "assets/hyaku/44fbba3b7b39.webp"
+        ],
+        "page_count": 10,
+        "photos": [
+          {
+            "id": "xf_drink_shop_window_smile",
+            "src": "assets/hyaku/f276fe623199.webp"
+          },
+          {
+            "id": "ch_infirmary_after_school_chart",
+            "src": "assets/hyaku/1d3619c07af5.webp"
+          },
+          {
+            "id": "dy_sketchbook_normal_stamp",
+            "src": "assets/hyaku/8646e8b259fd.webp"
+          },
+          {
+            "id": "qx_xf_bench_polaroid_note",
+            "src": "assets/hyaku/9688b9c887f2.webp"
+          }
+        ],
+        "cover": "assets/hyaku/f276fe623199.webp"
+      },
+      {
+        "seq": 29,
+        "scene_id": "hyaku-008-ending-01",
+        "story_number": 8,
+        "story_code": "SMH-008",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "隔日中午12:16至12:54午休時段，夏風與秋雪帶著獨立包裝口罩、春花帶著從置物櫃翻出的貓耳造型後腦勺口罩延長扣帶，一同前往一樓保健室赴「午休特別門診」之約；冬月則留在高一教室吃蒸飯箱便當並遠端聊天。三人將口罩延長帶遞給無法將耳掛勾在耳朵上的口罩老師後，老師順利固定口罩並留下「今天非常正常」的道謝拍立得，各處異常印章與微笑反射隨之落幕。12:50鐘響後秋雪回教室翻開神秘事件簿，發現009《桌子底下的喀答聲》已自動顯現標題與內容，010至100仍維持空白",
+        "time_relation": "隔日中午12:16至12:54午休時段，夏風與秋雪帶著獨立包裝口罩、春花帶著從置物櫃翻出的貓耳造型後腦勺口罩延長扣帶，一同前往一樓保健室赴「午休特別門診」之約；冬月則留在高一教室吃蒸飯箱便當並遠端聊天。三人將口罩延長帶遞給無法將耳掛勾在耳朵上的口罩老師後，老師順利固定口罩並留下「今天非常正常」的道謝拍立得，各處異常印章與微笑反射隨之落幕。12:50鐘響後秋雪回教室翻開神秘事件簿，發現009《桌子底下的喀答聲》已自動顯現標題與內容，010至100仍維持空白",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "ch"
+          ],
+          "remote_chat": [
+            "dy"
+          ]
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/7150d61a8a32.webp",
+          "assets/hyaku/17a19dfbc858.webp",
+          "assets/hyaku/1d99359d4e5a.webp",
+          "assets/hyaku/d3b40eaf2c63.webp",
+          "assets/hyaku/1d9c6b240168.webp",
+          "assets/hyaku/d30a62e23bb5.webp",
+          "assets/hyaku/8b6a9fe162b8.webp",
+          "assets/hyaku/87d8080a35a6.webp",
+          "assets/hyaku/fceff7eb9332.webp",
+          "assets/hyaku/c9b8600e2453.webp"
+        ],
+        "page_count": 10,
+        "photos": [
+          {
+            "id": "xf_ch_infirmary_extender_selfie",
+            "src": "assets/hyaku/4512ec7f1e82.webp"
+          },
+          {
+            "id": "ch_qx_infirmary_normal_check",
+            "src": "assets/hyaku/421ba4c76162.webp"
+          },
+          {
+            "id": "dy_sketchbook_case_closed",
+            "src": "assets/hyaku/97a8b6d55fb5.webp"
+          },
+          {
+            "id": "qx_casebook_009_page",
+            "src": "assets/hyaku/332df20b4835.webp"
+          }
+        ],
+        "cover": "assets/hyaku/4512ec7f1e82.webp"
+      },
+      {
+        "seq": 30,
+        "scene_id": "hyaku-009-discovery-01",
+        "story_number": 9,
+        "story_code": "SMH-009",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "承接008結局篇事件簿顯現009《桌子底下的喀答聲》後的隔天晚自習時段（18:48–19:34）：留校晚自習的冬月與春花先後聽到急促的喀答敲擊聲並在課桌下與高二走廊拍到多出的神秘室內鞋，連在家的秋雪也在自己書桌下發現夾著綠葉、影子反向的室內鞋；隨後人在街邊買宵夜的夏風拋出新開車輪餅攤的「香菜花生麻糬」與「皮蛋肉鬆」怪口味並自拍（攤位折疊桌底下其實也悄悄排著一雙室內鞋但四人皆未察覺），全群依 side_thread_takeover 抽籤結果徹底歪樓熱聊車輪餅口味、脆邊與冰奶油吃法，直到相約隔天放學開團收尾。共 67 則訊息、4 張含可見異常之生活照／自拍與 4 張本人貼圖。",
+        "time_relation": "繼前篇008結局篇午休事件簿自動顯現009《桌子底下的喀答聲》後的隔天晚上18:48至19:34晚自習時段。冬月留在高一教室、春花留在高二自習室各自晚自習，秋雪已回到家在房間書桌前寫作業，夏風則在回家途中的神木鎮街邊買宵夜。先是冬月與春花相繼在晚自習走廊聽到急促的喀答敲擊聲、在桌下與走廊發現多出的神秘室內鞋，接著連遠在家中的秋雪也在書桌底下發現一雙多出來的室內鞋；正聊著這群「跨區外送」的室內鞋時，夏風在路口新開的車輪餅攤丟出「香菜花生麻糬」與「皮蛋肉鬆」怪口味話題並傳來現場自拍（攤位折疊桌下其實也悄悄排著一雙室內鞋，但四人全沒注意），話題隨即被車輪餅口味與脆邊吃法完全接管直到結尾。",
+        "participants": {
+          "on_site": [
+            "dy",
+            "ch"
+          ],
+          "remote_chat": [
+            "qx",
+            "xf"
+          ]
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/51d89cdf576a.webp",
+          "assets/hyaku/3ba6898eb092.webp",
+          "assets/hyaku/101851b191a8.webp",
+          "assets/hyaku/e9723492c8fe.webp",
+          "assets/hyaku/0014ccd53568.webp",
+          "assets/hyaku/14cd9c47d656.webp",
+          "assets/hyaku/72d0ffe7bd8f.webp",
+          "assets/hyaku/b6e88675c0e7.webp",
+          "assets/hyaku/e5e5e2762793.webp",
+          "assets/hyaku/57c6540ec8ad.webp"
+        ],
+        "page_count": 10,
+        "photos": [
+          {
+            "id": "dy_desk_extra_slippers",
+            "src": "assets/hyaku/ec09af57abb8.webp"
+          },
+          {
+            "id": "ch_corridor_tapping_shoes",
+            "src": "assets/hyaku/7aa2f6ff219d.webp"
+          },
+          {
+            "id": "qx_home_desk_slippers",
+            "src": "assets/hyaku/d06f840ba699.webp"
+          },
+          {
+            "id": "xf_wheelcake_stall_selfie",
+            "src": "assets/hyaku/95867ca696e9.webp"
+          }
+        ],
+        "cover": "assets/hyaku/ec09af57abb8.webp"
+      }
+    ],
+    "published_count": 9,
+    "total_chapter_count": 30,
+    "total_story_count": 100
+  },
+  "gallery": {
+    "christmas": [
+      {
+        "label": "聖誕限定・正面主視覺",
+        "src": "assets/christmas/93289f70250e.webp"
+      },
+      {
+        "label": "聖誕企劃・場景 05",
+        "src": "assets/christmas/3c93411018b8.webp"
+      },
+      {
+        "label": "聖誕企劃・場景 10",
+        "src": "assets/christmas/96d0a81501ca.webp"
+      },
+      {
+        "label": "聖誕限定・反打主視覺",
+        "src": "assets/christmas/15221c6bae6c.webp"
+      },
+      {
+        "label": "聖誕企劃・場景 20",
+        "src": "assets/christmas/04c290acd243.webp"
+      },
+      {
+        "label": "聖誕企劃・尾聲 28",
+        "src": "assets/christmas/685ce4749381.webp"
+      }
+    ],
+    "walk_home": [
+      {
+        "label": "放學後的黃昏街道：差點撞柱子的夏風",
+        "src": "assets/daily/96d8a12d3a10.webp"
+      }
+    ],
+    "stickers": [
+      {
+        "id": "S01",
+        "src": "assets/stickers/b010a1eddadb.webp"
+      },
+      {
+        "id": "S02",
+        "src": "assets/stickers/a3a53ac6898d.webp"
+      },
+      {
+        "id": "S03",
+        "src": "assets/stickers/49aee25d97ab.webp"
+      },
+      {
+        "id": "S04",
+        "src": "assets/stickers/3b4f1e4de4d1.webp"
+      },
+      {
+        "id": "S05",
+        "src": "assets/stickers/6784c1b16999.webp"
+      },
+      {
+        "id": "S06",
+        "src": "assets/stickers/12b0bf1088ca.webp"
+      },
+      {
+        "id": "S07",
+        "src": "assets/stickers/50585d203c4d.webp"
+      },
+      {
+        "id": "S08",
+        "src": "assets/stickers/4811412614c3.webp"
+      }
+    ]
+  },
+  "music": {
+    "profile_url": "https://suno.com/@robin640411",
+    "handle": "@robin640411",
+    "sound_core": "主旋律清楚、Bass 有旋律性、鍵盤負責延伸和聲色彩、鼓組負責節奏推進；由冬月、春花、夏風構成的三重和聲，與秋雪主唱形成頻率404最容易辨認的聲音。",
+    "tracks": [
+      {
+        "no": "01",
+        "title": "秋天的雪",
+        "mood": "City Pop · 旋律系",
+        "note": "秋雪代表意象・清亮吉他與夜風旋律"
+      },
+      {
+        "no": "02",
+        "title": "冬天的月",
+        "mood": "抒情 · 低音線條",
+        "note": "冬月代表意象・沉穩貝斯與冬夜月光"
+      },
+      {
+        "no": "03",
+        "title": "光影之間",
+        "mood": "Dreamy · 和聲色彩",
+        "note": "春花延伸和弦與午後光線感"
+      },
+      {
+        "no": "04",
+        "title": "聖誕限定",
+        "mood": "冬日企劃 · 28鏡MV",
+        "note": "對應聖誕28鏡視覺企劃主題曲"
+      },
+      {
+        "no": "05",
+        "title": "高嶺之花",
+        "mood": "華麗 · 樂團編制",
+        "note": "張力滿載的主副歌動態與三重和聲"
+      },
+      {
+        "no": "06",
+        "title": "我喜歡你",
+        "mood": "青春告白 · 直球節奏",
+        "note": "輕快推進的鼓點與清爽副歌"
+      },
+      {
+        "no": "07",
+        "title": "千年的詠嘆調",
+        "mood": "戲劇 · 交響跨界",
+        "note": "宏大氛圍與情緒層次編曲"
+      },
+      {
+        "no": "08",
+        "title": "豪情萬丈",
+        "mood": "東方搖滾 · 高能量",
+        "note": "爽快律動與高能量演奏"
+      },
+      {
+        "no": "09",
+        "title": "白馬王子救救我",
+        "mood": "俏皮 · 流行搖滾",
+        "note": "活潑節奏與趣味反差感"
+      }
+    ]
+  }
+};
