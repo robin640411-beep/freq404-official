@@ -2,7 +2,10 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0c12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>頻率404 · FREQ 404｜官方網站</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -280,6 +283,30 @@
     </div>
   </footer>
 
+  <!-- Mobile Sticky Bottom Tab Bar -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="手機快速導覽">
+    <a href="#hero" class="mnav-item active" data-section="hero">
+      <span class="mnav-icon" aria-hidden="true">◉</span>
+      <span class="mnav-label">首頁</span>
+    </a>
+    <a href="#members" class="mnav-item" data-section="members">
+      <span class="mnav-icon" aria-hidden="true">✦</span>
+      <span class="mnav-label">成員</span>
+    </a>
+    <a href="#daily" class="mnav-item" data-section="daily">
+      <span class="mnav-icon" aria-hidden="true">☰</span>
+      <span class="mnav-label">日常</span>
+    </a>
+    <a href="#hyakumonogatari" class="mnav-item" data-section="hyakumonogatari">
+      <span class="mnav-icon" aria-hidden="true">◈</span>
+      <span class="mnav-label">百物語</span>
+    </a>
+    <a href="#music" class="mnav-item" data-section="music">
+      <span class="mnav-icon" aria-hidden="true">♫</span>
+      <span class="mnav-label">音樂</span>
+    </a>
+  </nav>
+
   <!-- Interactive Comic & Photo Reader Modal -->
   <div class="modal-backdrop" id="readerModal" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
     <div class="reader-shell">
@@ -301,7 +328,13 @@
         </div>
       </div>
 
-      <div class="reader-meta-bar" id="readerMetaBar"></div>
+      <div class="reader-meta-wrap" id="readerMetaWrap">
+        <button type="button" class="reader-meta-toggle" id="readerMetaToggle" aria-expanded="false">
+          <span>章節摘要與現場成員</span>
+          <span class="meta-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div class="reader-meta-bar" id="readerMetaBar"></div>
+      </div>
 
       <div class="reader-body" id="readerBody"></div>
 

@@ -455,22 +455,31 @@
   }
 
   /* ---------- Interactive Reader Modal ---------- */
+  const isMobileViewport = () => window.matchMedia("(max-width: 768px)").matches;
+
   const readerState = {
     type: null, // 'daily' | 'hyaku'
     index: 0,
     page: 0,
     tab: "comic", // 'comic' | 'photos'
-    mode: "page", // 'page' | 'scroll'
+    mode: isMobileViewport() ? "scroll" : "page", // 'page' | 'scroll'
   };
 
   const readerModal = document.getElementById("readerModal");
   const readerBody = document.getElementById("readerBody");
+  const readerMetaWrap = document.getElementById("readerMetaWrap");
+  const readerMetaToggle = document.getElementById("readerMetaToggle");
 
   function openDailyReader(idx) {
     readerState.type = "daily";
     readerState.index = idx;
     readerState.page = 0;
     readerState.tab = "comic";
+    readerState.mode = isMobileViewport() ? "scroll" : "page";
+    if (readerMetaWrap) {
+      readerMetaWrap.classList.remove("open");
+      readerMetaToggle?.setAttribute("aria-expanded", "false");
+    }
     readerModal.hidden = false;
     document.body.style.overflow = "hidden";
     renderReader();
@@ -481,6 +490,11 @@
     readerState.index = seqIdx;
     readerState.page = 0;
     readerState.tab = "comic";
+    readerState.mode = isMobileViewport() ? "scroll" : "page";
+    if (readerMetaWrap) {
+      readerMetaWrap.classList.remove("open");
+      readerMetaToggle?.setAttribute("aria-expanded", "false");
+    }
     readerModal.hidden = false;
     document.body.style.overflow = "hidden";
     renderReader();
@@ -681,6 +695,67 @@
         }
       }
     });
+
+    // Mobile collapsible summary bar inside reader
+    if (readerMetaToggle && readerMetaWrap) {
+      readerMetaToggle.addEventListener("click", () => {
+        const isOpen = readerMetaWrap.classList.toggle("open");
+        readerMetaToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
+
+    // Touch swipe left/right to turn pages in single-page mode
+    let touchStartX = 0;
+    let touchStartY = 0;
+    readerBody.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+    readerBody.addEventListener(
+      "touchend",
+      (e) => {
+        if (readerState.tab !== "comic" || readerState.mode !== "page") return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          const item = getActiveReaderItem();
+          if (dx < 0 && readerState.page < item.pages.length - 1) {
+            readerState.page += 1;
+            renderReader();
+          } else if (dx > 0 && readerState.page > 0) {
+            readerState.page -= 1;
+            renderReader();
+          }
+        }
+      },
+      { passive: true }
+    );
+
+    // Mobile bottom nav active-section scroll spy
+    const mobileNavItems = document.querySelectorAll("#mobileBottomNav .mnav-item");
+    if (mobileNavItems.length && "IntersectionObserver" in window) {
+      const sectionIds = ["hero", "members", "daily", "hyakumonogatari", "music"];
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              mobileNavItems.forEach((a) => a.classList.toggle("active", a.dataset.section === id));
+            }
+          });
+        },
+        { rootMargin: "-35% 0px -55% 0px" }
+      );
+      sectionIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+    }
   }
 
   renderHero();
