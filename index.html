@@ -17,6 +17,7 @@
 
   <!-- Top Navigation -->
   <header class="site-header" id="siteHeader">
+    <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
     <div class="nav-inner">
       <a href="#hero" class="brand">
         <span class="signal-dot" aria-hidden="true"></span>
@@ -124,6 +125,10 @@
           </p>
         </div>
 
+        <div class="daily-mobile-bar">
+          <span class="mobile-swipe-hint">← 左右滑動瀏覽 001–009 話 →</span>
+          <button type="button" class="pill" id="dailyLayoutToggle">展開清單</button>
+        </div>
         <div class="daily-grid" id="dailyGrid"></div>
 
         <!-- Special Visuals & Stickers -->
@@ -283,29 +288,31 @@
     </div>
   </footer>
 
-  <!-- Mobile Sticky Bottom Tab Bar -->
+  <!-- Mobile Floating Pill Bottom Navigation -->
   <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="手機快速導覽">
     <a href="#hero" class="mnav-item active" data-section="hero">
-      <span class="mnav-icon" aria-hidden="true">◉</span>
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
       <span class="mnav-label">首頁</span>
     </a>
     <a href="#members" class="mnav-item" data-section="members">
-      <span class="mnav-icon" aria-hidden="true">✦</span>
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
       <span class="mnav-label">成員</span>
     </a>
     <a href="#daily" class="mnav-item" data-section="daily">
-      <span class="mnav-icon" aria-hidden="true">☰</span>
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg>
       <span class="mnav-label">日常</span>
     </a>
     <a href="#hyakumonogatari" class="mnav-item" data-section="hyakumonogatari">
-      <span class="mnav-icon" aria-hidden="true">◈</span>
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
       <span class="mnav-label">百物語</span>
     </a>
     <a href="#music" class="mnav-item" data-section="music">
-      <span class="mnav-icon" aria-hidden="true">♫</span>
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
       <span class="mnav-label">音樂</span>
     </a>
   </nav>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="回到頂部" hidden>↑</button>
 
   <!-- Interactive Comic & Photo Reader Modal -->
   <div class="modal-backdrop" id="readerModal" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
@@ -326,6 +333,10 @@
           </div>
           <button type="button" class="icon-close" id="readerClose" aria-label="關閉閱讀器">✕</button>
         </div>
+      </div>
+
+      <div class="reader-progress-track" aria-hidden="true">
+        <div class="reader-progress-fill" id="readerProgressFill"></div>
       </div>
 
       <div class="reader-meta-wrap" id="readerMetaWrap">

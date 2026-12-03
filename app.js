@@ -171,6 +171,13 @@
             <h4>舞台聲音與器材</h4>
             <p>${m.stage_voice}<br/><strong>樂器：</strong>${m.instrument}</p>
           </div>
+        </div>
+
+        <button type="button" class="dossier-expand-btn" id="dossierExpandBtn" aria-expanded="false">
+          展開完整人設檔案（創作・代表意象・喜好・聊天口癖）▾
+        </button>
+
+        <div class="dossier-sections dossier-extra-mobile" id="dossierExtraMobile">
           <div class="dossier-card">
             <h4>創作性格與日常習慣</h4>
             <p>${m.music_personality}<br/>${m.daily_habit}</p>
@@ -208,6 +215,18 @@
       const label = VISUAL_LABELS.find(([k]) => k === activeVisualKey)?.[1] || "";
       openLightbox(currentImg, `${m.name}（${m.real_name}）— ${label}`);
     });
+
+    const expandBtn = dossier.querySelector("#dossierExpandBtn");
+    const extraBox = dossier.querySelector("#dossierExtraMobile");
+    if (expandBtn && extraBox) {
+      expandBtn.addEventListener("click", () => {
+        const opened = extraBox.classList.toggle("open");
+        expandBtn.setAttribute("aria-expanded", String(opened));
+        expandBtn.textContent = opened
+          ? "收合詳細人設檔案 ▴"
+          : "展開完整人設檔案（創作・代表意象・喜好・聊天口癖）▾";
+      });
+    }
   }
 
   function renderRelationshipsAndRoutine() {
@@ -558,16 +577,34 @@
           openLightbox(src, `${item.badge} ${item.title} — 第 ${readerState.page + 1} / ${item.pages.length} 頁`);
         });
       } else {
-        readerBody.innerHTML = item.pages
-          .map(
-            (src, i) =>
-              `<img class="reader-scroll-page" src="${src}" alt="${item.title} 第 ${i + 1} 頁" loading="lazy" />`
-          )
-          .join("");
+        const hasNext = readerState.index < item.totalItems - 1;
+        const endBanner = hasNext
+          ? `<div class="reader-end-banner">
+               <p>本章閱讀完畢（共 ${item.pages.length} 頁）</p>
+               <button type="button" class="btn btn-primary btn-sm" id="inlineNextChapterBtn">繼續閱讀下一章 →</button>
+             </div>`
+          : `<div class="reader-end-banner">
+               <p>已閱讀至目前最新章節！敬請期待下一次顯字。</p>
+             </div>`;
+        readerBody.innerHTML =
+          item.pages
+            .map(
+              (src, i) =>
+                `<img class="reader-scroll-page" src="${src}" alt="${item.title} 第 ${i + 1} 頁" loading="lazy" />`
+            )
+            .join("") + endBanner;
+        readerBody.querySelector("#inlineNextChapterBtn")?.addEventListener("click", () => {
+          readerState.index += 1;
+          readerState.page = 0;
+          renderReader();
+        });
       }
       document.getElementById("pageCounter").textContent = `${readerState.page + 1} / ${item.pages.length}`;
       document.getElementById("btnPrevPage").disabled = readerState.page <= 0;
       document.getElementById("btnNextPage").disabled = readerState.page >= item.pages.length - 1;
+      const pct = readerState.mode === "page" ? ((readerState.page + 1) / Math.max(1, item.pages.length)) * 100 : 8;
+      const progFill = document.getElementById("readerProgressFill");
+      if (progFill) progFill.style.width = `${pct}%`;
     } else {
       if (!item.photos.length) {
         readerBody.innerHTML = `<p style="color:var(--text-muted)">本章無獨立現場原圖。</p>`;
@@ -754,6 +791,67 @@
       sectionIds.forEach((id) => {
         const el = document.getElementById(id);
         if (el) observer.observe(el);
+      });
+    }
+
+    // Daily mobile carousel vs list toggle
+    const dailyToggle = document.getElementById("dailyLayoutToggle");
+    const dailyGrid = document.getElementById("dailyGrid");
+    if (dailyToggle && dailyGrid) {
+      dailyToggle.addEventListener("click", () => {
+        const expanded = dailyGrid.classList.toggle("expanded-list");
+        dailyToggle.classList.toggle("active", expanded);
+        dailyToggle.textContent = expanded ? "橫向滑動" : "展開清單";
+      });
+    }
+
+    // Top reading progress bar + Back to top button
+    const scrollBar = document.getElementById("scrollProgressBar");
+    const backBtn = document.getElementById("backToTop");
+    window.addEventListener(
+      "scroll",
+      () => {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = docH > 0 ? Math.min(100, (window.scrollY / docH) * 100) : 0;
+        if (scrollBar) scrollBar.style.width = `${ratio}%`;
+        if (backBtn) backBtn.hidden = window.scrollY < 480;
+      },
+      { passive: true }
+    );
+    backBtn?.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Reader vertical scroll progress bar
+    readerBody.addEventListener(
+      "scroll",
+      () => {
+        if (readerState.tab !== "comic" || readerState.mode !== "scroll") return;
+        const maxScroll = readerBody.scrollHeight - readerBody.clientHeight;
+        const pct = maxScroll > 0 ? Math.min(100, Math.max(5, (readerBody.scrollTop / maxScroll) * 100)) : 100;
+        const progFill = document.getElementById("readerProgressFill");
+        if (progFill) progFill.style.width = `${pct}%`;
+      },
+      { passive: true }
+    );
+
+    // Subtle scroll reveal on cards
+    if ("IntersectionObserver" in window) {
+      const revealEls = document.querySelectorAll(".daily-card, .hyaku-story-card, .rel-card, .routine-card, .track-card");
+      const revObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((en) => {
+            if (en.isIntersecting) {
+              en.target.classList.add("revealed");
+              revObs.unobserve(en.target);
+            }
+          });
+        },
+        { threshold: 0.08 }
+      );
+      revealEls.forEach((el) => {
+        el.classList.add("reveal-ready");
+        revObs.observe(el);
       });
     }
   }
