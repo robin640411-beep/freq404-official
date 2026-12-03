@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#0a0c12" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <title>頻率404 · FREQ 404｜官方網站</title>
+  <title>頻率404 · FREQ 404｜神木高中百物語・官方網站</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-page="home">
   <div class="grain-overlay" aria-hidden="true"></div>
 
   <!-- Top Navigation -->
@@ -25,9 +25,9 @@
         <span class="brand-sub">FREQ 404</span>
       </a>
       <nav class="main-nav" aria-label="主導覽">
-        <a href="#members">成員介紹</a>
-        <a href="#daily">404 日常</a>
         <a href="#hyakumonogatari">神木高中百物語</a>
+        <a href="#daily">404 日常</a>
+        <a href="members.html">成員介紹</a>
         <a href="#music">SUNO 音樂</a>
       </nav>
       <a class="nav-suno-btn" href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">
@@ -48,18 +48,18 @@
 
       <div class="container hero-content">
         <div class="hero-kicker">
-          <span class="mono-badge">404.0 MHz · ON AIR</span>
+          <span class="mono-badge">404.0 MHz · 神木高中百物語</span>
           <span class="hero-seasons">春花 · 夏風 · 秋雪 · 冬月</span>
         </div>
         <h1 class="hero-title">
           <span class="hero-title-cn">頻率404</span>
-          <span class="hero-title-en">A SIGNAL WORTH FINDING</span>
+          <span class="hero-title-en">SHENMU HYAKUMONOGATARI &amp; DAILY</span>
         </h1>
         <p class="hero-tagline" id="heroTagline"></p>
         <p class="hero-subtitle" id="heroSubtitle"></p>
 
         <div class="hero-actions">
-          <a href="#hyakumonogatari" class="btn btn-primary">
+          <a href="#hyakumonogatari" class="btn btn-crimson">
             <span>翻開神木高中百物語（001→009）</span>
           </a>
           <a href="#daily" class="btn btn-secondary">
@@ -74,87 +74,12 @@
       </div>
     </section>
 
-    <!-- Members Section -->
-    <section class="section section-members" id="members">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">BAND PROFILE · 01</p>
-            <h2 class="section-title">成員介紹</h2>
-          </div>
-          <p class="section-desc">
-            將「春、夏、秋、冬」與「風、花、雪、月」重新組合的四人女子樂團。舞台上是共同世界觀，私下與校園裡則保有各自的本名與日常節奏。
-          </p>
-        </div>
-
-        <!-- 4 Member Selector Cards -->
-        <div class="member-selector-grid" id="memberSelector"></div>
-
-        <!-- Active Member Dossier -->
-        <div class="member-dossier" id="memberDossier" aria-live="polite"></div>
-
-        <!-- Relationship Map & Off-stage Life -->
-        <div class="sub-block">
-          <div class="sub-head">
-            <p class="eyebrow">RELATIONSHIP MAP</p>
-            <h3>四人的互補關係圖譜</h3>
-          </div>
-          <div class="relationship-grid" id="relationshipGrid"></div>
-        </div>
-
-        <div class="sub-block">
-          <div class="sub-head">
-            <p class="eyebrow">OFF-STAGE LIFE</p>
-            <h3>404 的排練與日常生態</h3>
-          </div>
-          <div class="routine-grid" id="routineGrid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Daily Section -->
-    <section class="section section-daily" id="daily">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">DAILY ARCHIVE · 02</p>
-            <h2 class="section-title">404 日常</h2>
-          </div>
-          <p class="section-desc">
-            放學後的焦糖布丁、操場上的怪光、走廊自拍裡的可疑影子，以及那本在樹下撿到的「神秘事件簿」——照時間順序收錄全部 9 話群聊漫畫與現場照片。
-          </p>
-        </div>
-
-        <div class="daily-mobile-bar">
-          <span class="mobile-swipe-hint">← 左右滑動瀏覽 001–009 話 →</span>
-          <button type="button" class="pill" id="dailyLayoutToggle">展開清單</button>
-        </div>
-        <div class="daily-grid" id="dailyGrid"></div>
-
-        <!-- Special Visuals & Stickers -->
-        <div class="sub-block">
-          <div class="sub-head-row">
-            <div>
-              <p class="eyebrow">SPECIAL GALLERY &amp; STICKERS</p>
-              <h3>特別企劃分鏡與官方貼圖</h3>
-            </div>
-            <div class="tab-pills" id="galleryTabs">
-              <button type="button" class="pill active" data-gallery="christmas">聖誕限定 28 鏡精選</button>
-              <button type="button" class="pill" data-gallery="stickers">404 角色貼圖 (S01–S08)</button>
-              <button type="button" class="pill" data-gallery="walk_home">放學後的黃昏街道</button>
-            </div>
-          </div>
-          <div class="gallery-grid" id="galleryGrid"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Hyakumonogatari Section -->
+    <!-- 01 · Hyakumonogatari Section (Primary Feature) -->
     <section class="section section-hyaku" id="hyakumonogatari">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow hyaku-eyebrow">SHENMU HIGH SCHOOL HYAKUMONOGATARI · 03</p>
+            <p class="eyebrow hyaku-eyebrow">SHENMU HIGH SCHOOL HYAKUMONOGATARI · 01</p>
             <h2 class="section-title">神木高中百物語</h2>
           </div>
           <p class="section-desc">
@@ -178,11 +103,11 @@
               <strong>顯字規則：</strong>目前事件實際解決後，下一個事件才會顯現標題與內容；未輪到的編號仍保持空白。下方可依嚴格順序閱讀 <strong>001 至 009</strong> 的每一個「發現 → 調查 → 結局」章節，或查閱完整 100 則順序目錄。
             </p>
             <div class="casebook-actions">
-              <button type="button" class="btn btn-crimson" id="btnReadPrologue">
-                先看序章：009 樹下附一本書
-              </button>
-              <button type="button" class="btn btn-secondary" id="btnStartHyaku001">
+              <button type="button" class="btn btn-crimson" id="btnStartHyaku001">
                 從 001 發現篇開始依序閱讀 →
+              </button>
+              <button type="button" class="btn btn-secondary" id="btnReadPrologue">
+                先看序章：009 樹下附一本書
               </button>
             </div>
           </div>
@@ -229,12 +154,49 @@
       </div>
     </section>
 
-    <!-- SUNO Music Section -->
+    <!-- 02 · Daily Section -->
+    <section class="section section-daily" id="daily">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">DAILY ARCHIVE · 02</p>
+            <h2 class="section-title">404 日常</h2>
+          </div>
+          <p class="section-desc">
+            放學後的焦糖布丁、操場上的怪光、走廊自拍裡的可疑影子，以及那本在樹下撿到的「神秘事件簿」——照時間順序收錄全部 9 話群聊漫畫與現場照片。
+          </p>
+        </div>
+
+        <div class="daily-mobile-bar">
+          <span class="mobile-swipe-hint">← 左右滑動瀏覽 001–009 話 →</span>
+          <button type="button" class="pill" id="dailyLayoutToggle">展開清單</button>
+        </div>
+        <div class="daily-grid" id="dailyGrid"></div>
+
+        <!-- Special Visuals & Stickers -->
+        <div class="sub-block">
+          <div class="sub-head-row">
+            <div>
+              <p class="eyebrow">SPECIAL GALLERY &amp; STICKERS</p>
+              <h3>特別企劃分鏡與官方貼圖</h3>
+            </div>
+            <div class="tab-pills" id="galleryTabs">
+              <button type="button" class="pill active" data-gallery="christmas">聖誕限定 28 鏡精選</button>
+              <button type="button" class="pill" data-gallery="stickers">404 角色貼圖 (S01–S08)</button>
+              <button type="button" class="pill" data-gallery="walk_home">放學後的黃昏街道</button>
+            </div>
+          </div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · SUNO Music Section -->
     <section class="section section-music" id="music">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">DISCOGRAPHY &amp; STREAMING · 04</p>
+            <p class="eyebrow">DISCOGRAPHY &amp; STREAMING · 03</p>
             <h2 class="section-title">SUNO 音樂作品</h2>
           </div>
           <p class="section-desc" id="musicSoundCore"></p>
@@ -248,9 +210,14 @@
             <p class="suno-copy">
               收錄頻率404 全部原創曲目與企劃單曲——從《秋天的雪》、《冬天的月》、《光影之間》到《聖誕限定》，立即點開串流收聽屬於四人的頻率。
             </p>
-            <a class="btn btn-suno btn-lg" id="sunoMainLink" href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">
-              <span>♫ 前往 SUNO 立即收聽 (@robin640411) ↗</span>
-            </a>
+            <div class="suno-cta-row">
+              <a class="btn btn-suno btn-lg" id="sunoMainLink" href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">
+                <span>♫ 前往 SUNO 立即收聽 (@robin640411) ↗</span>
+              </a>
+              <a class="btn btn-secondary" href="members.html">
+                <span>認識頻率404 成員 →</span>
+              </a>
+            </div>
           </div>
           <div class="suno-right">
             <div class="eq-visual" aria-hidden="true">
@@ -280,9 +247,9 @@
         <p class="footer-note">四個季節，四種性格，最後落在同一個頻率。</p>
       </div>
       <div class="footer-links">
-        <a href="#members">成員介紹</a>
-        <a href="#daily">404 日常</a>
         <a href="#hyakumonogatari">神木高中百物語</a>
+        <a href="#daily">404 日常</a>
+        <a href="members.html">成員介紹</a>
         <a href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">SUNO 音樂 ↗</a>
       </div>
     </div>
@@ -294,17 +261,17 @@
       <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
       <span class="mnav-label">首頁</span>
     </a>
-    <a href="#members" class="mnav-item" data-section="members">
-      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      <span class="mnav-label">成員</span>
+    <a href="#hyakumonogatari" class="mnav-item" data-section="hyakumonogatari">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span class="mnav-label">百物語</span>
     </a>
     <a href="#daily" class="mnav-item" data-section="daily">
       <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg>
       <span class="mnav-label">日常</span>
     </a>
-    <a href="#hyakumonogatari" class="mnav-item" data-section="hyakumonogatari">
-      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      <span class="mnav-label">百物語</span>
+    <a href="members.html" class="mnav-item" data-section="members">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span class="mnav-label">成員</span>
     </a>
     <a href="#music" class="mnav-item" data-section="music">
       <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>

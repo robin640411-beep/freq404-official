@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0c12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>成員介紹｜頻率404 · FREQ 404</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="members">
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="signal-dot" aria-hidden="true"></span>
+        <span class="brand-main">頻率404</span>
+        <span class="brand-sub">FREQ 404</span>
+      </a>
+      <nav class="main-nav" aria-label="主導覽">
+        <a href="index.html#hyakumonogatari">神木高中百物語</a>
+        <a href="index.html#daily">404 日常</a>
+        <a href="members.html" class="nav-active">成員介紹</a>
+        <a href="index.html#music">SUNO 音樂</a>
+      </nav>
+      <a class="nav-suno-btn" href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">
+        <span>♫ SUNO 頻道</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Members Dedicated Page -->
+    <section class="section section-members section-members-page" id="members">
+      <div class="container">
+        <div class="page-breadcrumb">
+          <a href="index.html">← 返回首頁（百物語・日常・SUNO）</a>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">BAND PROFILE · FREQ 404</p>
+            <h1 class="section-title">頻率404 成員介紹</h1>
+          </div>
+          <p class="section-desc">
+            將「春、夏、秋、冬」與「風、花、雪、月」重新組合的四人女子樂團。舞台上是共同世界觀，私下與校園裡則保有各自的本名與日常節奏。
+          </p>
+        </div>
+
+        <!-- 4 Member Selector Cards -->
+        <div class="member-selector-grid" id="memberSelector"></div>
+
+        <!-- Active Member Dossier -->
+        <div class="member-dossier" id="memberDossier" aria-live="polite"></div>
+
+        <!-- Relationship Map & Off-stage Life -->
+        <div class="sub-block">
+          <div class="sub-head">
+            <p class="eyebrow">RELATIONSHIP MAP</p>
+            <h3>四人的互補關係圖譜</h3>
+          </div>
+          <div class="relationship-grid" id="relationshipGrid"></div>
+        </div>
+
+        <div class="sub-block">
+          <div class="sub-head">
+            <p class="eyebrow">OFF-STAGE LIFE</p>
+            <h3>404 的排練與日常生態</h3>
+          </div>
+          <div class="routine-grid" id="routineGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">◉ 頻率404 · FREQ 404</div>
+        <p class="footer-note">四個季節，四種性格，最後落在同一個頻率。</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#hyakumonogatari">神木高中百物語</a>
+        <a href="index.html#daily">404 日常</a>
+        <a href="members.html">成員介紹</a>
+        <a href="https://suno.com/@robin640411" target="_blank" rel="noopener noreferrer">SUNO 音樂 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Pill Bottom Navigation -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="手機快速導覽">
+    <a href="index.html" class="mnav-item" data-section="hero">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+      <span class="mnav-label">首頁</span>
+    </a>
+    <a href="index.html#hyakumonogatari" class="mnav-item" data-section="hyakumonogatari">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span class="mnav-label">百物語</span>
+    </a>
+    <a href="index.html#daily" class="mnav-item" data-section="daily">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h6"/></svg>
+      <span class="mnav-label">日常</span>
+    </a>
+    <a href="members.html" class="mnav-item active" data-section="members">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span class="mnav-label">成員</span>
+    </a>
+    <a href="index.html#music" class="mnav-item" data-section="music">
+      <svg class="mnav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <span class="mnav-label">音樂</span>
+    </a>
+  </nav>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="回到頂部" hidden>↑</button>
+
+  <!-- Simple Image Lightbox -->
+  <div class="modal-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+    <div class="lightbox-shell">
+      <button type="button" class="icon-close lightbox-close" id="lightboxClose" aria-label="關閉">✕</button>
+      <img id="lightboxImg" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="data/site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

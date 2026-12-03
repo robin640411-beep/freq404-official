@@ -14,16 +14,18 @@
 
   /* ---------- Hero ---------- */
   function renderHero() {
-    document.getElementById("heroBgImg").src = DATA.band.hero_image;
+    const heroImg = document.getElementById("heroBgImg");
+    if (!heroImg) return;
+    heroImg.src = DATA.band.hero_image;
     document.getElementById("heroTagline").textContent = DATA.band.tagline;
     document.getElementById("heroSubtitle").textContent = DATA.band.subtitle;
 
     const totalDailyPages = DATA.daily.reduce((sum, e) => sum + e.page_count, 0);
     const stats = [
-      { num: `${DATA.members.length} 人`, label: "樂團成員（春花・夏風・秋雪・冬月）" },
-      { num: `${DATA.daily.length} 話`, label: `404 日常篇（共 ${totalDailyPages} 頁群聊）` },
       { num: `001–00${DATA.hyakumonogatari.published_count}`, label: `百物語已顯字（共 ${DATA.hyakumonogatari.total_chapter_count} 篇）` },
       { num: `${DATA.hyakumonogatari.total_story_count} 則`, label: "神秘事件簿完整順序檔案" },
+      { num: `${DATA.daily.length} 話`, label: `404 日常篇（共 ${totalDailyPages} 頁群聊）` },
+      { num: `${DATA.music.tracks.length} 首+`, label: "SUNO 原創樂曲串流" },
     ];
     document.getElementById("heroStats").innerHTML = stats
       .map(
@@ -92,6 +94,7 @@
 
   function renderMembers() {
     const selector = document.getElementById("memberSelector");
+    if (!selector) return;
     selector.innerHTML = DATA.members
       .map(
         (m) => `
@@ -230,7 +233,10 @@
   }
 
   function renderRelationshipsAndRoutine() {
-    document.getElementById("relationshipGrid").innerHTML = DATA.relationships
+    const relGrid = document.getElementById("relationshipGrid");
+    const routineGrid = document.getElementById("routineGrid");
+    if (!relGrid || !routineGrid) return;
+    relGrid.innerHTML = DATA.relationships
       .map(
         (r) => `
       <article class="rel-card">
@@ -241,7 +247,7 @@
       )
       .join("");
 
-    document.getElementById("routineGrid").innerHTML = DATA.band.offstage_routine
+    routineGrid.innerHTML = DATA.band.offstage_routine
       .map(
         (r) => `
       <article class="routine-card">
@@ -255,6 +261,7 @@
   /* ---------- Daily ---------- */
   function renderDaily() {
     const grid = document.getElementById("dailyGrid");
+    if (!grid) return;
     grid.innerHTML = DATA.daily
       .map(
         (ep, idx) => `
@@ -287,8 +294,9 @@
 
   let activeGalleryTab = "christmas";
   function renderGallery() {
-    const items = DATA.gallery[activeGalleryTab] || [];
     const grid = document.getElementById("galleryGrid");
+    if (!grid) return;
+    const items = DATA.gallery[activeGalleryTab] || [];
     grid.innerHTML = items
       .map((item) => {
         const label = item.label || `404 官方貼圖 ${item.id}`;
@@ -312,9 +320,11 @@
   let searchQuery = "";
 
   function renderHyakuSection() {
+    const coverImg = document.getElementById("casebookCoverImg");
+    if (!coverImg) return;
     const H = DATA.hyakumonogatari;
-    document.getElementById("casebookCoverImg").src = H.cover_image;
-    document.getElementById("casebookCoverImg").parentElement.addEventListener("click", () => {
+    coverImg.src = H.cover_image;
+    coverImg.parentElement.addEventListener("click", () => {
       openLightbox(H.cover_image, "神木高中《神秘事件簿》封面（怪談研究社）");
     });
 
@@ -453,8 +463,10 @@
 
   /* ---------- SUNO Music ---------- */
   function renderMusic() {
+    const coreEl = document.getElementById("musicSoundCore");
+    if (!coreEl) return;
     const M = DATA.music;
-    document.getElementById("musicSoundCore").textContent = M.sound_core;
+    coreEl.textContent = M.sound_core;
     document.getElementById("sunoMainLink").href = M.profile_url;
 
     document.getElementById("trackGrid").innerHTML = M.tracks
@@ -650,59 +662,106 @@
       });
     });
 
-    document.getElementById("readerClose").addEventListener("click", closeReader);
-    readerModal.addEventListener("click", (e) => {
-      if (e.target === readerModal) closeReader();
-    });
-
-    document.querySelectorAll("#readerViewTabs .pill").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        readerState.tab = btn.dataset.tab;
-        renderReader();
+    if (readerModal && readerBody) {
+      document.getElementById("readerClose")?.addEventListener("click", closeReader);
+      readerModal.addEventListener("click", (e) => {
+        if (e.target === readerModal) closeReader();
       });
-    });
 
-    document.querySelectorAll("#readerModeToggle .pill").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        readerState.mode = btn.dataset.mode;
-        renderReader();
+      document.querySelectorAll("#readerViewTabs .pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          readerState.tab = btn.dataset.tab;
+          renderReader();
+        });
       });
-    });
 
-    document.getElementById("btnPrevPage").addEventListener("click", () => {
-      if (readerState.page > 0) {
-        readerState.page -= 1;
-        renderReader();
-      }
-    });
+      document.querySelectorAll("#readerModeToggle .pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          readerState.mode = btn.dataset.mode;
+          renderReader();
+        });
+      });
 
-    document.getElementById("btnNextPage").addEventListener("click", () => {
-      const item = getActiveReaderItem();
-      if (readerState.page < item.pages.length - 1) {
-        readerState.page += 1;
-        renderReader();
-      }
-    });
+      document.getElementById("btnPrevPage")?.addEventListener("click", () => {
+        if (readerState.page > 0) {
+          readerState.page -= 1;
+          renderReader();
+        }
+      });
 
-    document.getElementById("btnPrevChapter").addEventListener("click", () => {
-      if (readerState.index > 0) {
-        readerState.index -= 1;
-        readerState.page = 0;
-        renderReader();
-      }
-    });
+      document.getElementById("btnNextPage")?.addEventListener("click", () => {
+        const item = getActiveReaderItem();
+        if (readerState.page < item.pages.length - 1) {
+          readerState.page += 1;
+          renderReader();
+        }
+      });
 
-    document.getElementById("btnNextChapter").addEventListener("click", () => {
-      const item = getActiveReaderItem();
-      if (readerState.index < item.totalItems - 1) {
-        readerState.index += 1;
-        readerState.page = 0;
-        renderReader();
-      }
-    });
+      document.getElementById("btnPrevChapter")?.addEventListener("click", () => {
+        if (readerState.index > 0) {
+          readerState.index -= 1;
+          readerState.page = 0;
+          renderReader();
+        }
+      });
 
-    document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
-    lightboxModal.addEventListener("click", (e) => {
+      document.getElementById("btnNextChapter")?.addEventListener("click", () => {
+        const item = getActiveReaderItem();
+        if (readerState.index < item.totalItems - 1) {
+          readerState.index += 1;
+          readerState.page = 0;
+          renderReader();
+        }
+      });
+
+      // Touch swipe left/right to turn pages in single-page mode
+      let touchStartX = 0;
+      let touchStartY = 0;
+      readerBody.addEventListener(
+        "touchstart",
+        (e) => {
+          if (e.touches.length !== 1) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        },
+        { passive: true }
+      );
+      readerBody.addEventListener(
+        "touchend",
+        (e) => {
+          if (readerState.tab !== "comic" || readerState.mode !== "page") return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            const item = getActiveReaderItem();
+            if (dx < 0 && readerState.page < item.pages.length - 1) {
+              readerState.page += 1;
+              renderReader();
+            } else if (dx > 0 && readerState.page > 0) {
+              readerState.page -= 1;
+              renderReader();
+            }
+          }
+        },
+        { passive: true }
+      );
+
+      // Reader vertical scroll progress bar
+      readerBody.addEventListener(
+        "scroll",
+        () => {
+          if (readerState.tab !== "comic" || readerState.mode !== "scroll") return;
+          const maxScroll = readerBody.scrollHeight - readerBody.clientHeight;
+          const pct = maxScroll > 0 ? Math.min(100, Math.max(5, (readerBody.scrollTop / maxScroll) * 100)) : 100;
+          const progFill = document.getElementById("readerProgressFill");
+          if (progFill) progFill.style.width = `${pct}%`;
+        },
+        { passive: true }
+      );
+    }
+
+    document.getElementById("lightboxClose")?.addEventListener("click", closeLightbox);
+    lightboxModal?.addEventListener("click", (e) => {
       if (e.target === lightboxModal) closeLightbox();
     });
 
@@ -714,11 +773,11 @@
     });
 
     document.addEventListener("keydown", (e) => {
-      if (!lightboxModal.hidden && e.key === "Escape") {
+      if (lightboxModal && !lightboxModal.hidden && e.key === "Escape") {
         closeLightbox();
         return;
       }
-      if (!readerModal.hidden) {
+      if (readerModal && !readerModal.hidden) {
         if (e.key === "Escape") closeReader();
         if (readerState.tab === "comic" && readerState.mode === "page") {
           const item = getActiveReaderItem();
@@ -741,42 +800,10 @@
       });
     }
 
-    // Touch swipe left/right to turn pages in single-page mode
-    let touchStartX = 0;
-    let touchStartY = 0;
-    readerBody.addEventListener(
-      "touchstart",
-      (e) => {
-        if (e.touches.length !== 1) return;
-        touchStartX = e.touches[0].clientX;
-        touchStartY = e.touches[0].clientY;
-      },
-      { passive: true }
-    );
-    readerBody.addEventListener(
-      "touchend",
-      (e) => {
-        if (readerState.tab !== "comic" || readerState.mode !== "page") return;
-        const dx = e.changedTouches[0].clientX - touchStartX;
-        const dy = e.changedTouches[0].clientY - touchStartY;
-        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-          const item = getActiveReaderItem();
-          if (dx < 0 && readerState.page < item.pages.length - 1) {
-            readerState.page += 1;
-            renderReader();
-          } else if (dx > 0 && readerState.page > 0) {
-            readerState.page -= 1;
-            renderReader();
-          }
-        }
-      },
-      { passive: true }
-    );
-
-    // Mobile bottom nav active-section scroll spy
+    // Mobile bottom nav active-section scroll spy (home page only)
     const mobileNavItems = document.querySelectorAll("#mobileBottomNav .mnav-item");
-    if (mobileNavItems.length && "IntersectionObserver" in window) {
-      const sectionIds = ["hero", "members", "daily", "hyakumonogatari", "music"];
+    if (document.body.dataset.page === "home" && mobileNavItems.length && "IntersectionObserver" in window) {
+      const sectionIds = ["hero", "hyakumonogatari", "daily", "music"];
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
@@ -821,19 +848,6 @@
     backBtn?.addEventListener("click", () => {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
-
-    // Reader vertical scroll progress bar
-    readerBody.addEventListener(
-      "scroll",
-      () => {
-        if (readerState.tab !== "comic" || readerState.mode !== "scroll") return;
-        const maxScroll = readerBody.scrollHeight - readerBody.clientHeight;
-        const pct = maxScroll > 0 ? Math.min(100, Math.max(5, (readerBody.scrollTop / maxScroll) * 100)) : 100;
-        const progFill = document.getElementById("readerProgressFill");
-        if (progFill) progFill.style.width = `${pct}%`;
-      },
-      { passive: true }
-    );
 
     // Subtle scroll reveal on cards
     if ("IntersectionObserver" in window) {

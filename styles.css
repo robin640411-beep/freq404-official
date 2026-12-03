@@ -2266,3 +2266,56 @@ img { max-width: 100%; display: block; }
   .chapter-flow::-webkit-scrollbar { display: none; }
   .chapter-btn { flex-shrink: 0; }
 }
+
+
+/* Multi-Page Navigation & Members Dedicated Page */
+.main-nav a.nav-active {
+  color: var(--amber);
+  font-weight: 700;
+}
+
+.page-breadcrumb {
+  margin-bottom: 1.4rem;
+}
+
+.page-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.86rem;
+  color: var(--text-dim);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+  transition: all 0.18s;
+}
+
+.page-breadcrumb a:hover {
+  color: var(--amber);
+  border-color: rgba(233, 180, 76, 0.45);
+}
+
+.section-members-page {
+  padding-top: 2.5rem;
+}
+
+.suno-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .section-members-page {
+    padding-top: 1.5rem;
+  }
+  .suno-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .suno-cta-row .btn {
+    width: 100%;
+  }
+}
