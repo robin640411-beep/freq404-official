@@ -120,8 +120,8 @@ def build_members():
         "qx": {
             "zodiac": "射手座",
             "color_name": "深森林綠 × 琥珀黃",
-            "accent": "#e9b44c",
-            "accent_secondary": "#2d6a4f",
+            "accent": "#365c4b",
+            "accent_secondary": "#2b473a",
             "core_keyword": "創意與旋律",
             "quote": "「有些話直接說出來太浪費了，我想先看看能不能寫成歌。」",
             "stage_voice": "清亮但不尖，帶自然氣音；中音區有少年感，高音不追求硬吼，副歌常由三重和聲把空間撐開。",
@@ -141,8 +141,8 @@ def build_members():
         "dy": {
             "zodiac": "摩羯座",
             "color_name": "深海軍藍 × 象牙白",
-            "accent": "#7da2ff",
-            "accent_secondary": "#1e3a5f",
+            "accent": "#354f6b",
+            "accent_secondary": "#263a50",
             "core_keyword": "結構與決策",
             "quote": "「我的工作不是讓所有人聽我的，是讓四個人的聲音最後還能聽起來像同一首歌。」",
             "stage_voice": "中低音偏厚、穩定，是三重和聲的低聲部支柱；不搶主旋律，但一拿掉就會明顯變薄。",
@@ -162,8 +162,8 @@ def build_members():
         "ch": {
             "zodiac": "牡羊座",
             "color_name": "奶茶棕 × 淡櫻粉",
-            "accent": "#f2b8c6",
-            "accent_secondary": "#a67c5b",
+            "accent": "#8f6e5c",
+            "accent_secondary": "#745849",
             "core_keyword": "和聲與色彩",
             "quote": "「旋律已經很好了，我只是幫它換一種光。」",
             "stage_voice": "柔亮、有氣息感，中高音漂亮；常負責三度／六度上方和聲，讓副歌突然變得開闊。",
@@ -183,8 +183,8 @@ def build_members():
         "xf": {
             "zodiac": "獅子座",
             "color_name": "紫羅蘭 × 亮橘色",
-            "accent": "#fb923c",
-            "accent_secondary": "#8b5cf6",
+            "accent": "#a66346",
+            "accent_secondary": "#864e36",
             "core_keyword": "節奏與動能",
             "quote": "「想那麼久幹嘛？先打一遍，不對再改。」",
             "stage_voice": "明亮、有彈性，最適合節奏型短句、喊聲與高能量回應；是三重和聲裡的生命力。",
@@ -499,21 +499,17 @@ def build_special_gallery():
 
 
 def build_suno_music():
+    suno_json = os.path.join(DATA_DIR, "suno-tracks.json")
+    if os.path.exists(suno_json):
+        with open(suno_json, "r", encoding="utf-8") as f:
+            return json.load(f)
     return {
         "profile_url": "https://suno.com/@robin640411",
+        "playlist_url": "https://suno.com/s/nq1TKvqF7MozShHT",
+        "playlist_name": "頻率404",
         "handle": "@robin640411",
         "sound_core": "主旋律清楚、Bass 有旋律性、鍵盤負責延伸和聲色彩、鼓組負責節奏推進；由冬月、春花、夏風構成的三重和聲，與秋雪主唱形成頻率404最容易辨認的聲音。",
-        "tracks": [
-            {"no": "01", "title": "秋天的雪", "mood": "City Pop · 旋律系", "note": "秋雪代表意象・清亮吉他與夜風旋律"},
-            {"no": "02", "title": "冬天的月", "mood": "抒情 · 低音線條", "note": "冬月代表意象・沉穩貝斯與冬夜月光"},
-            {"no": "03", "title": "光影之間", "mood": "Dreamy · 和聲色彩", "note": "春花延伸和弦與午後光線感"},
-            {"no": "04", "title": "聖誕限定", "mood": "冬日企劃 · 28鏡MV", "note": "對應聖誕28鏡視覺企劃主題曲"},
-            {"no": "05", "title": "高嶺之花", "mood": "華麗 · 樂團編制", "note": "張力滿載的主副歌動態與三重和聲"},
-            {"no": "06", "title": "我喜歡你", "mood": "青春告白 · 直球節奏", "note": "輕快推進的鼓點與清爽副歌"},
-            {"no": "07", "title": "千年的詠嘆調", "mood": "戲劇 · 交響跨界", "note": "宏大氛圍與情緒層次編曲"},
-            {"no": "08", "title": "豪情萬丈", "mood": "東方搖滾 · 高能量", "note": "爽快律動與高能量演奏"},
-            {"no": "09", "title": "白馬王子救救我", "mood": "俏皮 · 流行搖滾", "note": "活潑節奏與趣味反差感"},
-        ],
+        "tracks": [],
     }
 
 

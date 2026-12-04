@@ -2167,7 +2167,7 @@ img { max-width: 100%; display: block; }
 
   .back-to-top {
     right: 14px;
-    bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(92px + env(safe-area-inset-bottom, 0px));
     width: 40px;
     height: 40px;
   }
