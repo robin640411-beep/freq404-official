@@ -2520,12 +2520,65 @@ window.FREQ404_DATA = {
         "summary": "二樓教室外偶爾站著一名戴白帽的高個子訪客。被她叫過名字的學生，身高會一天增加一點，舊制服卻始終合身。",
         "source_motif": "八尺大人",
         "timeline": "現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/8ed6beb22558.webp",
+        "chapters": [
+          {
+            "seq": 34,
+            "scene_id": "hyaku-010-discovery-01",
+            "story_number": 10,
+            "story_code": "SMH-010",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "承接前篇009結局隔天中午午休時段，秋雪在二樓教室靠窗座位意外拍到高過二樓窗戶的白帽訪客與帶捲尺刻度的帽影；夏風衝去二樓走廊探頭被訪客親切叫出名字並比劃頭頂，玻璃倒影浮現白色虛線裁縫線，十幾分鐘後在冬月協助拍照比對下發現身高真的增加了約兩公分、舊制服卻依然完美合身，地上影子還浮現「+1.8cm」；春花從高二走廊俯拍中庭，拍到訪客離開後草地上的白鞋印、「今日進度：＋2」小白旗與無主帽影。隨後秋雪因湯匙柄刻著來路不明的「阿明大腸麵線」，引發四人熱烈盤點家裡與書包的神秘來源餐具與小物，完整依抽籤結果（side_thread_takeover）由無關支線接管至結尾，相約放學去逛鎮上老五金百貨。",
+            "time_relation": "繼前篇009結局篇①放學後在公園看到神秘事件簿顯現010《高過二樓窗戶的訪客》後的隔天中午12:08至12:41午休時段。上午剛考完數學小考，秋雪在自己二樓高一教室靠窗座位吃紅豆麵包時隨手拍窗外藍天，意外拍到一名戴著白色寬邊帽、身形高過二樓窗台的高個子訪客正禮貌往教室內張望，窗台帽影甚至帶著尺規刻度。夏風看到照片後立刻跑到自己二樓教室走廊窗邊探頭，竟被窗外那位戴白帽的訪客親切地叫出本名「洪佳琳同學」，訪客還隔窗朝她頭頂輕輕比劃了一下。夏風興奮自拍時，窗玻璃倒影裡的制服邊緣浮現淡淡虛線縫線光影。沒過多久，夏風在走廊飲水機旁找冬月比對海報高度，發現自己雙腳平貼地面竟然真的比平常高了約兩公分，舊制服外套與襯衫卻依然完美合身，腳邊影子旁還浮著淡白粉筆字「+1.8cm」。高二的春花從樓上走廊往下拍中庭花圃時，訪客已不見蹤影，草地上卻留著一雙細長白色平底鞋印、一根寫著「今日進度：＋2」的小白旗，以及一頂向二樓微微點頭的寬邊帽影。正當眾人嘖嘖稱奇時，秋雪喝完濃湯發現手裡湯匙柄刻著來路不明的「大腸麵線」字樣，隨口聊起家裡莫名其妙流落進來的餐具，引發四人熱烈盤點各自家裡與書包的神秘來源小物與湯匙，後半話題完全被無關副本接管，最後甚至約起放學去鎮上五金百貨看新餐具，完全忘了白帽訪客與夏風長高的事。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "xf",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/53d97597f111.webp",
+              "assets/hyaku/dfc438fcd341.webp",
+              "assets/hyaku/0501277a6c6b.webp",
+              "assets/hyaku/ec615650cc02.webp",
+              "assets/hyaku/66eb0355f212.webp",
+              "assets/hyaku/38d3681bde9b.webp",
+              "assets/hyaku/8682ff6f85fd.webp",
+              "assets/hyaku/e4d30999e8fb.webp",
+              "assets/hyaku/ddf52141c8e4.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "qx_window_white_hat",
+                "src": "assets/hyaku/8ed6beb22558.webp"
+              },
+              {
+                "id": "xf_corridor_hat_selfie",
+                "src": "assets/hyaku/f2af8b2f7bab.webp"
+              },
+              {
+                "id": "dy_xf_poster_height",
+                "src": "assets/hyaku/84f12691d0d6.webp"
+              },
+              {
+                "id": "ch_courtyard_hat_shadow",
+                "src": "assets/hyaku/0e4b3a190a61.webp"
+              }
+            ],
+            "cover": "assets/hyaku/8ed6beb22558.webp"
+          }
+        ],
+        "total_pages": 9
       },
       {
         "number": 11,
@@ -5687,10 +5740,62 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/e38e339796ae.webp"
+      },
+      {
+        "seq": 34,
+        "scene_id": "hyaku-010-discovery-01",
+        "story_number": 10,
+        "story_code": "SMH-010",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "承接前篇009結局隔天中午午休時段，秋雪在二樓教室靠窗座位意外拍到高過二樓窗戶的白帽訪客與帶捲尺刻度的帽影；夏風衝去二樓走廊探頭被訪客親切叫出名字並比劃頭頂，玻璃倒影浮現白色虛線裁縫線，十幾分鐘後在冬月協助拍照比對下發現身高真的增加了約兩公分、舊制服卻依然完美合身，地上影子還浮現「+1.8cm」；春花從高二走廊俯拍中庭，拍到訪客離開後草地上的白鞋印、「今日進度：＋2」小白旗與無主帽影。隨後秋雪因湯匙柄刻著來路不明的「阿明大腸麵線」，引發四人熱烈盤點家裡與書包的神秘來源餐具與小物，完整依抽籤結果（side_thread_takeover）由無關支線接管至結尾，相約放學去逛鎮上老五金百貨。",
+        "time_relation": "繼前篇009結局篇①放學後在公園看到神秘事件簿顯現010《高過二樓窗戶的訪客》後的隔天中午12:08至12:41午休時段。上午剛考完數學小考，秋雪在自己二樓高一教室靠窗座位吃紅豆麵包時隨手拍窗外藍天，意外拍到一名戴著白色寬邊帽、身形高過二樓窗台的高個子訪客正禮貌往教室內張望，窗台帽影甚至帶著尺規刻度。夏風看到照片後立刻跑到自己二樓教室走廊窗邊探頭，竟被窗外那位戴白帽的訪客親切地叫出本名「洪佳琳同學」，訪客還隔窗朝她頭頂輕輕比劃了一下。夏風興奮自拍時，窗玻璃倒影裡的制服邊緣浮現淡淡虛線縫線光影。沒過多久，夏風在走廊飲水機旁找冬月比對海報高度，發現自己雙腳平貼地面竟然真的比平常高了約兩公分，舊制服外套與襯衫卻依然完美合身，腳邊影子旁還浮著淡白粉筆字「+1.8cm」。高二的春花從樓上走廊往下拍中庭花圃時，訪客已不見蹤影，草地上卻留著一雙細長白色平底鞋印、一根寫著「今日進度：＋2」的小白旗，以及一頂向二樓微微點頭的寬邊帽影。正當眾人嘖嘖稱奇時，秋雪喝完濃湯發現手裡湯匙柄刻著來路不明的「大腸麵線」字樣，隨口聊起家裡莫名其妙流落進來的餐具，引發四人熱烈盤點各自家裡與書包的神秘來源小物與湯匙，後半話題完全被無關副本接管，最後甚至約起放學去鎮上五金百貨看新餐具，完全忘了白帽訪客與夏風長高的事。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "xf",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/53d97597f111.webp",
+          "assets/hyaku/dfc438fcd341.webp",
+          "assets/hyaku/0501277a6c6b.webp",
+          "assets/hyaku/ec615650cc02.webp",
+          "assets/hyaku/66eb0355f212.webp",
+          "assets/hyaku/38d3681bde9b.webp",
+          "assets/hyaku/8682ff6f85fd.webp",
+          "assets/hyaku/e4d30999e8fb.webp",
+          "assets/hyaku/ddf52141c8e4.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "qx_window_white_hat",
+            "src": "assets/hyaku/8ed6beb22558.webp"
+          },
+          {
+            "id": "xf_corridor_hat_selfie",
+            "src": "assets/hyaku/f2af8b2f7bab.webp"
+          },
+          {
+            "id": "dy_xf_poster_height",
+            "src": "assets/hyaku/84f12691d0d6.webp"
+          },
+          {
+            "id": "ch_courtyard_hat_shadow",
+            "src": "assets/hyaku/0e4b3a190a61.webp"
+          }
+        ],
+        "cover": "assets/hyaku/8ed6beb22558.webp"
       }
     ],
-    "published_count": 9,
-    "total_chapter_count": 33,
+    "published_count": 10,
+    "total_chapter_count": 34,
     "total_story_count": 100
   },
   "gallery": {
