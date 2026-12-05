@@ -30,7 +30,7 @@ window.FREQ404_DATA = {
       "id": "qx",
       "name": "秋雪",
       "real_name": "蘇欣庭",
-      "nickname": "小辛",
+      "nickname": "小欣",
       "grade": "高一",
       "birthday": "11月23日",
       "zodiac": "射手座",
