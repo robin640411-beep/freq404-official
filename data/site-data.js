@@ -2628,9 +2628,61 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/880550a0bc8e.webp"
+          },
+          {
+            "seq": 36,
+            "scene_id": "hyaku-010-investigation-02",
+            "story_number": 10,
+            "story_code": "SMH-010",
+            "stage": "investigation",
+            "part": 2,
+            "stage_label": "調查篇②",
+            "summary": "週日黃昏四人在神木鎮二樓練團室練團並散步到神木車站前舊月台廣場，確認夏風在第三天又長高至約167.2cm（累積＋6.2cm），已逼近169cm的冬月，舊制服外套依然自動合身；戴白帽的高個子訪客在練團室譜架留下寫著「別忘了換大一號的夢想」的量身立牌，並在車站廣場公告欄玻璃留下「明天放學見，最後一次量喔」的訊息，期間穿插陶土貓「阿待」命名與巷口紅豆餅新口味的無關閒聊。事件尚未解決，011至100仍維持空白。",
+            "time_relation": "繼前篇010調查篇①週六下午在台中審計新村遇見「出差中」的白帽訪客、手機搜尋框下浮現「今日量測完畢，明天見」並去吃宮原眼科冰淇淋後的隔天，週日黃昏17:08至17:52。四人回到神木鎮，趁週末傍晚到鎮上二樓練團室練團，打算練完去神木車站前舊月台廣場吹風吃巷口紅豆餅、順便看看下週六不插電街演的位子。夏風一進練團室坐上爵士鼓椅就發現把椅子轉到最高還是膝蓋頂到小鼓，春花幫忙拍下照片，驚見鼓椅氣壓柱旁浮出白色刻度「Day 3：＋6.2cm」，披在音箱上的舊制服外套自行微微拉長並透出白色虛線，百葉窗外還有白帽剪影。中場休息時，夏風拉著169公分的冬月到二樓走廊海報牆前比身高，秋雪幫忙拍下兩人幾乎平視的合照，牆面卻憑空多出粉筆線「167.2cm」與「快追上團長了！」，窗玻璃反光裡甚至有戴白手套的手舉木尺比讚。不久後秋雪回練團室收拾琴袋，發現靠窗鐵譜架上多了一張像裁縫量身單的米白三角立牌「量測對象：洪佳琳／進度：第3日／備註：別忘了換大一號的夢想」，二樓窗外帽簷與尺影正斜照在樂譜上。練完團四人散步到神木車站前舊月台廣場吃紅豆餅，春花拉秋雪在晚霞中自拍時，地磚上延伸出第三道帶捲尺刻度的超長寬邊帽影子，站前復古木造公告欄玻璃更映出「明天放學見，最後一次量喔」的淡字。期間自然穿插昨天在台中買的黑框眼鏡陶土貓命名、以及神木鎮巷口紅豆餅新口味等無關日常閒聊，最後眾人帶著好奇與期待相約明天週一放學見證最後一次量測。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "xf",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/d7be26350b7b.webp",
+              "assets/hyaku/196de30ac71f.webp",
+              "assets/hyaku/6e947aff74b2.webp",
+              "assets/hyaku/b01f031581d3.webp",
+              "assets/hyaku/0c95d9e53c8a.webp",
+              "assets/hyaku/89910b00d659.webp",
+              "assets/hyaku/cd0a64366789.webp",
+              "assets/hyaku/9799c226ef32.webp",
+              "assets/hyaku/7e57257710d5.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "xf_drum_throne_height",
+                "src": "assets/hyaku/b06125a4e83f.webp"
+              },
+              {
+                "id": "dy_xf_back_compare",
+                "src": "assets/hyaku/bb239121699e.webp"
+              },
+              {
+                "id": "qx_sunset_window_note",
+                "src": "assets/hyaku/efbb531cad7c.webp"
+              },
+              {
+                "id": "ch_plaza_shadow_selfie",
+                "src": "assets/hyaku/299a13bb0698.webp"
+              }
+            ],
+            "cover": "assets/hyaku/b06125a4e83f.webp"
           }
         ],
-        "total_pages": 18
+        "total_pages": 27
       },
       {
         "number": 11,
@@ -5896,10 +5948,62 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/880550a0bc8e.webp"
+      },
+      {
+        "seq": 36,
+        "scene_id": "hyaku-010-investigation-02",
+        "story_number": 10,
+        "story_code": "SMH-010",
+        "stage": "investigation",
+        "part": 2,
+        "stage_label": "調查篇②",
+        "summary": "週日黃昏四人在神木鎮二樓練團室練團並散步到神木車站前舊月台廣場，確認夏風在第三天又長高至約167.2cm（累積＋6.2cm），已逼近169cm的冬月，舊制服外套依然自動合身；戴白帽的高個子訪客在練團室譜架留下寫著「別忘了換大一號的夢想」的量身立牌，並在車站廣場公告欄玻璃留下「明天放學見，最後一次量喔」的訊息，期間穿插陶土貓「阿待」命名與巷口紅豆餅新口味的無關閒聊。事件尚未解決，011至100仍維持空白。",
+        "time_relation": "繼前篇010調查篇①週六下午在台中審計新村遇見「出差中」的白帽訪客、手機搜尋框下浮現「今日量測完畢，明天見」並去吃宮原眼科冰淇淋後的隔天，週日黃昏17:08至17:52。四人回到神木鎮，趁週末傍晚到鎮上二樓練團室練團，打算練完去神木車站前舊月台廣場吹風吃巷口紅豆餅、順便看看下週六不插電街演的位子。夏風一進練團室坐上爵士鼓椅就發現把椅子轉到最高還是膝蓋頂到小鼓，春花幫忙拍下照片，驚見鼓椅氣壓柱旁浮出白色刻度「Day 3：＋6.2cm」，披在音箱上的舊制服外套自行微微拉長並透出白色虛線，百葉窗外還有白帽剪影。中場休息時，夏風拉著169公分的冬月到二樓走廊海報牆前比身高，秋雪幫忙拍下兩人幾乎平視的合照，牆面卻憑空多出粉筆線「167.2cm」與「快追上團長了！」，窗玻璃反光裡甚至有戴白手套的手舉木尺比讚。不久後秋雪回練團室收拾琴袋，發現靠窗鐵譜架上多了一張像裁縫量身單的米白三角立牌「量測對象：洪佳琳／進度：第3日／備註：別忘了換大一號的夢想」，二樓窗外帽簷與尺影正斜照在樂譜上。練完團四人散步到神木車站前舊月台廣場吃紅豆餅，春花拉秋雪在晚霞中自拍時，地磚上延伸出第三道帶捲尺刻度的超長寬邊帽影子，站前復古木造公告欄玻璃更映出「明天放學見，最後一次量喔」的淡字。期間自然穿插昨天在台中買的黑框眼鏡陶土貓命名、以及神木鎮巷口紅豆餅新口味等無關日常閒聊，最後眾人帶著好奇與期待相約明天週一放學見證最後一次量測。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "xf",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/d7be26350b7b.webp",
+          "assets/hyaku/196de30ac71f.webp",
+          "assets/hyaku/6e947aff74b2.webp",
+          "assets/hyaku/b01f031581d3.webp",
+          "assets/hyaku/0c95d9e53c8a.webp",
+          "assets/hyaku/89910b00d659.webp",
+          "assets/hyaku/cd0a64366789.webp",
+          "assets/hyaku/9799c226ef32.webp",
+          "assets/hyaku/7e57257710d5.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "xf_drum_throne_height",
+            "src": "assets/hyaku/b06125a4e83f.webp"
+          },
+          {
+            "id": "dy_xf_back_compare",
+            "src": "assets/hyaku/bb239121699e.webp"
+          },
+          {
+            "id": "qx_sunset_window_note",
+            "src": "assets/hyaku/efbb531cad7c.webp"
+          },
+          {
+            "id": "ch_plaza_shadow_selfie",
+            "src": "assets/hyaku/299a13bb0698.webp"
+          }
+        ],
+        "cover": "assets/hyaku/b06125a4e83f.webp"
       }
     ],
     "published_count": 10,
-    "total_chapter_count": 35,
+    "total_chapter_count": 36,
     "total_story_count": 100
   },
   "gallery": {
