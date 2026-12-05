@@ -2576,9 +2576,61 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/8ed6beb22558.webp"
+          },
+          {
+            "seq": 35,
+            "scene_id": "hyaku-010-investigation-01",
+            "story_number": 10,
+            "story_code": "SMH-010",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "週六下午四人換穿便服下山到台中審計新村逛週末文創市集，確認夏風第二天持續長高（累積＋3.6cm），便服略短但帶出來實測的舊制服外套袖口仍完美合身；戴白帽的高個子訪客宛如「出差中」現身於審計新村二樓木造空橋外側，並在二樓立鏡倒影、桌面地圖與手機搜尋畫面留下刻度與「今日量測完畢，明天見」的奇妙痕跡。期間自然穿插市集陶土貓與宮原眼科配料的無關副本，並於寄明信片時輕輕觸及外地人與手機地圖皆查無神木鎮的暗線餘韻。",
+            "time_relation": "繼前篇010發現篇①週五午休目擊戴白帽的高個子訪客、放學後四人去五金百貨買新餐具盒與長尾夾的隔天，週六下午14:12至14:58。四人趁週末假日換穿便服搭車下山到台中審計新村逛週末文創市集，打算逛完順便去吃宮原眼科冰淇淋。抵達審計新村時四人暫時分頭：秋雪與春花先去排人氣泡芙並逛手作攤位，冬月陪夏風去洗手間順便實測身高。夏風早上起床發現自己又長高了，便服短袖略微變短，特地從帆布包拿出帶來的舊學校深藍制服外套套在外面測試，請冬月幫忙拍照，驚覺舊制服袖口竟然依然完美合身並透出細微白色虛線，一旁水泥柱還出現粉筆字「Day 2：＋3.6cm」。不久後秋雪在一樓排隊時隨手拍二樓木造空橋與藍天，竟拍到那頂純白寬邊帽從二樓空橋外側探頭拿木尺比劃，外牆帽影旁寫著「出差中」。四人上二樓會合後，春花拉夏風在文創小店外的復古立鏡前背靠背比身高自拍，現實裡夏風幾乎已追平164公分的春花，鏡中倒影卻更高出半個額頭且鏡框浮出白色公分刻度。隨後眾人在木桌歇腳喝飲料、秋雪寫明信片要寄回神木鎮時，市集攤位老闆聽見「神木鎮」完全沒印象、誤以為在阿里山附近；冬月順手查郵遞區號卻在手機地圖顯示「找不到相符地點」，拍照時更發現桌上摺頁地圖浮出白鞋印水漬、樹蔭投下尺規刻度影，手機搜尋框下方還多出一行淡字「今日量測完畢，明天見」。期間穿插秋雪在市集發現長得像冬月的陶土貓、討論宮原眼科冰淇淋配料及夏風衝去買起司雞蛋糕等無關日常插曲，最後眾人帶著好奇與懸念先去吃冰。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "xf",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/2c6cb8f86084.webp",
+              "assets/hyaku/87292dc08576.webp",
+              "assets/hyaku/5ac91c86b202.webp",
+              "assets/hyaku/2ec15a4ac4c7.webp",
+              "assets/hyaku/f979e7b7a7d8.webp",
+              "assets/hyaku/7c31e1fabae9.webp",
+              "assets/hyaku/473fbdbc4c85.webp",
+              "assets/hyaku/c48b0da8349b.webp",
+              "assets/hyaku/2a2f448c3272.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "xf_uniform_sleeve_test",
+                "src": "assets/hyaku/880550a0bc8e.webp"
+              },
+              {
+                "id": "qx_balcony_white_hat",
+                "src": "assets/hyaku/184037e95137.webp"
+              },
+              {
+                "id": "ch_mirror_height_compare",
+                "src": "assets/hyaku/fe01ce3f777c.webp"
+              },
+              {
+                "id": "dy_souvenir_map_shadow",
+                "src": "assets/hyaku/d4a94e9f334e.webp"
+              }
+            ],
+            "cover": "assets/hyaku/880550a0bc8e.webp"
           }
         ],
-        "total_pages": 9
+        "total_pages": 18
       },
       {
         "number": 11,
@@ -5792,10 +5844,62 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/8ed6beb22558.webp"
+      },
+      {
+        "seq": 35,
+        "scene_id": "hyaku-010-investigation-01",
+        "story_number": 10,
+        "story_code": "SMH-010",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "週六下午四人換穿便服下山到台中審計新村逛週末文創市集，確認夏風第二天持續長高（累積＋3.6cm），便服略短但帶出來實測的舊制服外套袖口仍完美合身；戴白帽的高個子訪客宛如「出差中」現身於審計新村二樓木造空橋外側，並在二樓立鏡倒影、桌面地圖與手機搜尋畫面留下刻度與「今日量測完畢，明天見」的奇妙痕跡。期間自然穿插市集陶土貓與宮原眼科配料的無關副本，並於寄明信片時輕輕觸及外地人與手機地圖皆查無神木鎮的暗線餘韻。",
+        "time_relation": "繼前篇010發現篇①週五午休目擊戴白帽的高個子訪客、放學後四人去五金百貨買新餐具盒與長尾夾的隔天，週六下午14:12至14:58。四人趁週末假日換穿便服搭車下山到台中審計新村逛週末文創市集，打算逛完順便去吃宮原眼科冰淇淋。抵達審計新村時四人暫時分頭：秋雪與春花先去排人氣泡芙並逛手作攤位，冬月陪夏風去洗手間順便實測身高。夏風早上起床發現自己又長高了，便服短袖略微變短，特地從帆布包拿出帶來的舊學校深藍制服外套套在外面測試，請冬月幫忙拍照，驚覺舊制服袖口竟然依然完美合身並透出細微白色虛線，一旁水泥柱還出現粉筆字「Day 2：＋3.6cm」。不久後秋雪在一樓排隊時隨手拍二樓木造空橋與藍天，竟拍到那頂純白寬邊帽從二樓空橋外側探頭拿木尺比劃，外牆帽影旁寫著「出差中」。四人上二樓會合後，春花拉夏風在文創小店外的復古立鏡前背靠背比身高自拍，現實裡夏風幾乎已追平164公分的春花，鏡中倒影卻更高出半個額頭且鏡框浮出白色公分刻度。隨後眾人在木桌歇腳喝飲料、秋雪寫明信片要寄回神木鎮時，市集攤位老闆聽見「神木鎮」完全沒印象、誤以為在阿里山附近；冬月順手查郵遞區號卻在手機地圖顯示「找不到相符地點」，拍照時更發現桌上摺頁地圖浮出白鞋印水漬、樹蔭投下尺規刻度影，手機搜尋框下方還多出一行淡字「今日量測完畢，明天見」。期間穿插秋雪在市集發現長得像冬月的陶土貓、討論宮原眼科冰淇淋配料及夏風衝去買起司雞蛋糕等無關日常插曲，最後眾人帶著好奇與懸念先去吃冰。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "xf",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/2c6cb8f86084.webp",
+          "assets/hyaku/87292dc08576.webp",
+          "assets/hyaku/5ac91c86b202.webp",
+          "assets/hyaku/2ec15a4ac4c7.webp",
+          "assets/hyaku/f979e7b7a7d8.webp",
+          "assets/hyaku/7c31e1fabae9.webp",
+          "assets/hyaku/473fbdbc4c85.webp",
+          "assets/hyaku/c48b0da8349b.webp",
+          "assets/hyaku/2a2f448c3272.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "xf_uniform_sleeve_test",
+            "src": "assets/hyaku/880550a0bc8e.webp"
+          },
+          {
+            "id": "qx_balcony_white_hat",
+            "src": "assets/hyaku/184037e95137.webp"
+          },
+          {
+            "id": "ch_mirror_height_compare",
+            "src": "assets/hyaku/fe01ce3f777c.webp"
+          },
+          {
+            "id": "dy_souvenir_map_shadow",
+            "src": "assets/hyaku/d4a94e9f334e.webp"
+          }
+        ],
+        "cover": "assets/hyaku/880550a0bc8e.webp"
       }
     ],
     "published_count": 10,
-    "total_chapter_count": 34,
+    "total_chapter_count": 35,
     "total_story_count": 100
   },
   "gallery": {
