@@ -2291,7 +2291,7 @@ window.FREQ404_DATA = {
         "summary": "晚自習時，走廊傳來快速敲擊地板的聲音。聲音停在哪張桌旁，那張桌下便會多出一雙不屬於任何人的室內鞋。",
         "source_motif": "Teke Teke",
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/ec09af57abb8.webp",
@@ -2454,9 +2454,62 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/e93d6d917a35.webp"
+          },
+          {
+            "seq": 33,
+            "scene_id": "hyaku-009-ending-01",
+            "story_number": 9,
+            "story_code": "SMH-009",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "隔日放學後16:22至17:08黃昏時段，夏風與秋雪到巷口老文具店轉扭蛋時（夏風又抽到第四張紅色塑膠椅），發現四雙室內鞋全員排在扭蛋機架底下並夾著「還差一首安可 ♪」字條；同時留在學校的冬月與春花在一樓舊校舍走廊發現標著「節奏見學・聽眾席｜聽見四四拍即出動」的空木鞋格與四雙鞋影，解開它們誤把晚自習敲拍子當成專場開演並追討安可的奇妙誤會。春花趕到文具店旁小公園會合，拍下秋雪與夏風在長椅上為室內鞋加演不插電安可曲的畫面；室內鞋留下粉筆「100分 ♪」與一顆裝著迷你復古鐵葉電風扇的扭蛋殼後悄然消失，學校木牌也翻面顯示「本日見學結束」。事件解決後，秋雪翻開神秘事件簿，發現010《高過二樓窗戶的訪客》已顯現標題與內容（葉子書籤投出高過二樓窗框的寬邊帽訪客影子），011至100仍維持空白。期間自然穿插巷口橘貓霸佔機車坐墊與數學小考頁數等無關副本閒聊。",
+            "time_relation": "繼前篇009調查篇②約好隔天放學去老文具店轉復古電器扭蛋後的隔日下午16:22至17:08黃昏時段。放學後夏風與秋雪先衝到巷口老文具店轉扭蛋，夏風果然又轉到第四張紅色塑膠椅，秋雪抽中不鏽鋼圓便當盒，兩人合照時發現身後扭蛋機架底下竟然四雙不同色邊的室內鞋全員到齊，還夾著「還差一首安可 ♪」的紙條。同一時間留在學校一樓舊校舍走廊整理鞋櫃與譜架的冬月與春花，在走廊底部的舊木鞋格上找到「節奏見學・聽眾席｜聽見四四拍即出動」的褪色小牌，才發現原來它們是把晚自習走廊上無意識敲桌打拍子的聲音當成試音開演訊號，一路跟著404討安可。春花走到文具店旁小公園與秋雪、夏風會合，兩人索性坐在公園木長椅上用未插電電吉他配鼓棒敲長椅獻上一首短短的黃昏安可曲；四雙室內鞋在長椅下開心打拍子並留下粉筆「100分 ♪」與一顆裝著迷你復古電風扇的透明扭蛋殼後便悄然消失，冬月離開校門前也發現走廊木牌悄悄翻面寫著「本日見學結束」。事件落幕後，秋雪在公園木桌上翻開神秘事件簿，發現010《高過二樓窗戶的訪客》已自動顯現標題與內容，011至100仍維持空白。",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "ch",
+                "dy"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/6a1ccabd16c5.webp",
+              "assets/hyaku/5b4b3675050e.webp",
+              "assets/hyaku/d6804347cfd6.webp",
+              "assets/hyaku/d10703eeb7b1.webp",
+              "assets/hyaku/c91178f36b3a.webp",
+              "assets/hyaku/dda4ca487925.webp",
+              "assets/hyaku/55db6c38d364.webp",
+              "assets/hyaku/3fff9ca0db79.webp",
+              "assets/hyaku/0ca70978ff82.webp",
+              "assets/hyaku/cf232d141524.webp"
+            ],
+            "page_count": 10,
+            "photos": [
+              {
+                "id": "xf_qx_stationery_gachapon",
+                "src": "assets/hyaku/e38e339796ae.webp"
+              },
+              {
+                "id": "dy_ch_corridor_shoe_cubby",
+                "src": "assets/hyaku/605bcd414297.webp"
+              },
+              {
+                "id": "qx_xf_park_bench_encore",
+                "src": "assets/hyaku/a8084f0aa847.webp"
+              },
+              {
+                "id": "qx_casebook_010_page",
+                "src": "assets/hyaku/23e65ddec421.webp"
+              }
+            ],
+            "cover": "assets/hyaku/e38e339796ae.webp"
           }
         ],
-        "total_pages": 29
+        "total_pages": 39
       },
       {
         "number": 10,
@@ -2467,8 +2520,8 @@ window.FREQ404_DATA = {
         "summary": "二樓教室外偶爾站著一名戴白帽的高個子訪客。被她叫過名字的學生，身高會一天增加一點，舊制服卻始終合身。",
         "source_motif": "八尺大人",
         "timeline": "現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -5581,10 +5634,63 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/e93d6d917a35.webp"
+      },
+      {
+        "seq": 33,
+        "scene_id": "hyaku-009-ending-01",
+        "story_number": 9,
+        "story_code": "SMH-009",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "隔日放學後16:22至17:08黃昏時段，夏風與秋雪到巷口老文具店轉扭蛋時（夏風又抽到第四張紅色塑膠椅），發現四雙室內鞋全員排在扭蛋機架底下並夾著「還差一首安可 ♪」字條；同時留在學校的冬月與春花在一樓舊校舍走廊發現標著「節奏見學・聽眾席｜聽見四四拍即出動」的空木鞋格與四雙鞋影，解開它們誤把晚自習敲拍子當成專場開演並追討安可的奇妙誤會。春花趕到文具店旁小公園會合，拍下秋雪與夏風在長椅上為室內鞋加演不插電安可曲的畫面；室內鞋留下粉筆「100分 ♪」與一顆裝著迷你復古鐵葉電風扇的扭蛋殼後悄然消失，學校木牌也翻面顯示「本日見學結束」。事件解決後，秋雪翻開神秘事件簿，發現010《高過二樓窗戶的訪客》已顯現標題與內容（葉子書籤投出高過二樓窗框的寬邊帽訪客影子），011至100仍維持空白。期間自然穿插巷口橘貓霸佔機車坐墊與數學小考頁數等無關副本閒聊。",
+        "time_relation": "繼前篇009調查篇②約好隔天放學去老文具店轉復古電器扭蛋後的隔日下午16:22至17:08黃昏時段。放學後夏風與秋雪先衝到巷口老文具店轉扭蛋，夏風果然又轉到第四張紅色塑膠椅，秋雪抽中不鏽鋼圓便當盒，兩人合照時發現身後扭蛋機架底下竟然四雙不同色邊的室內鞋全員到齊，還夾著「還差一首安可 ♪」的紙條。同一時間留在學校一樓舊校舍走廊整理鞋櫃與譜架的冬月與春花，在走廊底部的舊木鞋格上找到「節奏見學・聽眾席｜聽見四四拍即出動」的褪色小牌，才發現原來它們是把晚自習走廊上無意識敲桌打拍子的聲音當成試音開演訊號，一路跟著404討安可。春花走到文具店旁小公園與秋雪、夏風會合，兩人索性坐在公園木長椅上用未插電電吉他配鼓棒敲長椅獻上一首短短的黃昏安可曲；四雙室內鞋在長椅下開心打拍子並留下粉筆「100分 ♪」與一顆裝著迷你復古電風扇的透明扭蛋殼後便悄然消失，冬月離開校門前也發現走廊木牌悄悄翻面寫著「本日見學結束」。事件落幕後，秋雪在公園木桌上翻開神秘事件簿，發現010《高過二樓窗戶的訪客》已自動顯現標題與內容，011至100仍維持空白。",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "ch",
+            "dy"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/6a1ccabd16c5.webp",
+          "assets/hyaku/5b4b3675050e.webp",
+          "assets/hyaku/d6804347cfd6.webp",
+          "assets/hyaku/d10703eeb7b1.webp",
+          "assets/hyaku/c91178f36b3a.webp",
+          "assets/hyaku/dda4ca487925.webp",
+          "assets/hyaku/55db6c38d364.webp",
+          "assets/hyaku/3fff9ca0db79.webp",
+          "assets/hyaku/0ca70978ff82.webp",
+          "assets/hyaku/cf232d141524.webp"
+        ],
+        "page_count": 10,
+        "photos": [
+          {
+            "id": "xf_qx_stationery_gachapon",
+            "src": "assets/hyaku/e38e339796ae.webp"
+          },
+          {
+            "id": "dy_ch_corridor_shoe_cubby",
+            "src": "assets/hyaku/605bcd414297.webp"
+          },
+          {
+            "id": "qx_xf_park_bench_encore",
+            "src": "assets/hyaku/a8084f0aa847.webp"
+          },
+          {
+            "id": "qx_casebook_010_page",
+            "src": "assets/hyaku/23e65ddec421.webp"
+          }
+        ],
+        "cover": "assets/hyaku/e38e339796ae.webp"
       }
     ],
     "published_count": 9,
-    "total_chapter_count": 32,
+    "total_chapter_count": 33,
     "total_story_count": 100
   },
   "gallery": {
