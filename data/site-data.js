@@ -2896,9 +2896,83 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/8a065f7af4fa.webp"
+          },
+          {
+            "seq": 40,
+            "scene_id": "hyaku-011-investigation-01",
+            "story_number": 11,
+            "story_code": "SMH-011",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "緊接前篇011發現篇週二下午16:45四人在神木鎮練團室樓下會合吃車輪餅後，時間推進至同天傍晚17:18至18:17（練團中場休息、散會返家途中、鎮上超商與各自家中）。四人在練團室吃完古早味脆皮車輪餅（含剝皮辣椒起司限定口味）並練完第一輪後，冬月意外發現練團室牆面長鏡裡的春花並未穿著現實中的便服，反而穿著神木高中制服在鏡中的舞蹈教室拿板擦值勤，電鋼琴上方鏡面更浮現「今日值日進度」便利貼倒影。散會後異常更一路跨出校園跟著她們來到鎮上生活圈：秋雪在老街文具店櫥窗拍到鏡中春花拿著點名簿達成全勤；夏風在超商飲料櫃玻璃門拍到鏡中春花探頭舉牌提醒她「聯絡簿未交」；春花走到超商騎樓外時，還再次巧遇下午在學校中庭看過的那隻無領巾熊貓眼短腿柯基（阿魯未收編伏筆）正一臉嫌棄地盯著玻璃門。傍晚回到家後，春花在玄關鏡看見鏡中春花背書包揮手放學，鏡面卻跳出「明日自動續約：第四次點名（待核銷）」；秋雪也在房內書桌小立鏡拍到「鏡面代點名處」銷假通知單倒影，寫明若明日放學前未回舞蹈教室原鏡辦理銷假，將自動升級為【全勤值日生方案】。四人哭笑不得，決定明天找時間回學校舞蹈教室幫學姐辦理銷假退訂。",
+            "time_relation": "緊接前篇011發現篇週二下午16:45四人在神木鎮練團室樓下會合吃車輪餅後，時間推進至同天傍晚17:18至18:17（練團中場休息、散會返家途中、鎮上超商與各自家中）。四人在練團室吃完古早味脆皮車輪餅（含剝皮辣椒起司限定口味）並練完第一輪後，冬月意外發現練團室牆面長鏡裡的春花並未穿著現實中的便服，反而穿著神木高中制服在鏡中的舞蹈教室拿板擦值勤，電鋼琴上方鏡面更浮現「今日值日進度」便利貼倒影。散會後異常更一路跨出校園跟著她們來到鎮上生活圈：秋雪在老街文具店櫥窗拍到鏡中春花拿著點名簿達成全勤；夏風在超商飲料櫃玻璃門拍到鏡中春花探頭舉牌提醒她「聯絡簿未交」；春花走到超商騎樓外時，還再次巧遇下午在學校中庭看過的那隻無領巾熊貓眼短腿柯基（阿魯未收編伏筆）正一臉嫌棄地盯著玻璃門。傍晚回到家後，春花在玄關鏡看見鏡中春花背書包揮手放學，鏡面卻跳出「明日自動續約：第四次點名（待核銷）」；秋雪也在房內書桌小立鏡拍到「鏡面代點名處」銷假通知單倒影，寫明若明日放學前未回舞蹈教室原鏡辦理銷假，將自動升級為【全勤值日生方案】。四人哭笑不得，決定明天找時間回學校舞蹈教室幫學姐辦理銷假退訂。",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/62ce852f0198.webp",
+              "assets/hyaku/900bfbc11554.webp",
+              "assets/hyaku/2db6a642a1f1.webp",
+              "assets/hyaku/d1533ad74c19.webp",
+              "assets/hyaku/933c44ba8a0e.webp",
+              "assets/hyaku/cc141a94a01d.webp",
+              "assets/hyaku/5579207f7381.webp",
+              "assets/hyaku/cf82f65b6a70.webp",
+              "assets/hyaku/d3bff30ce400.webp",
+              "assets/hyaku/7806caf36949.webp",
+              "assets/hyaku/9795e683a8cf.webp",
+              "assets/hyaku/ae2f7f652679.webp",
+              "assets/hyaku/d92e56e72054.webp",
+              "assets/hyaku/a9213820f679.webp",
+              "assets/hyaku/f864e08fd87a.webp"
+            ],
+            "page_count": 15,
+            "photos": [
+              {
+                "id": "xf_chili_pie_reaction",
+                "src": "assets/hyaku/a6372b6fd909.webp"
+              },
+              {
+                "id": "dy_studio_mirror_sub",
+                "src": "assets/hyaku/d793be5a2bcb.webp"
+              },
+              {
+                "id": "qx_mirror_note_zoom",
+                "src": "assets/hyaku/d8429bb973c3.webp"
+              },
+              {
+                "id": "qx_station_glass_rollcall",
+                "src": "assets/hyaku/2101bb8415b8.webp"
+              },
+              {
+                "id": "xf_convenience_fridge_mirror",
+                "src": "assets/hyaku/fa9d0f6f05ce.webp"
+              },
+              {
+                "id": "ch_convenience_corgi_watch",
+                "src": "assets/hyaku/833a226c9c36.webp"
+              },
+              {
+                "id": "ch_home_mirror_receipt",
+                "src": "assets/hyaku/86dd2e7b4f5f.webp"
+              },
+              {
+                "id": "qx_desk_mirror_voucher",
+                "src": "assets/hyaku/458ed4362017.webp"
+              }
+            ],
+            "cover": "assets/hyaku/a6372b6fd909.webp"
           }
         ],
-        "total_pages": 15
+        "total_pages": 30
       },
       {
         "number": 12,
@@ -4296,11 +4370,11 @@ window.FREQ404_DATA = {
         "number": 99,
         "code": "SMH-099",
         "num_str": "099",
-        "title": "第九十九則之後的空白",
+        "title": "不存在的神木鎮",
         "category_id": "C10",
-        "summary": "校內所有怪談清單都只能留下九十九則。無論補寫哪個故事，第二天都會少掉另一則，與它相關的地點也變得難以找到。",
+        "summary": "神木鎮其實並不存在。或許在921大地震之後，位於南投山區的這座神木鎮就已經完全消失在這個世界上；經過這麼長一段時間後，台灣人也徹底遺忘了這座小鎮曾經存在過。地圖、新聞、歷史與人們的記憶中皆查無此地，唯有她們依然在這座被世界遺忘的山城裡生活。",
         "source_motif": null,
-        "timeline": "現在→未來",
+        "timeline": "過去↔現在",
         "status": "unrevealed",
         "is_visible": false,
         "is_published": false,
@@ -4312,9 +4386,9 @@ window.FREQ404_DATA = {
         "number": 100,
         "code": "SMH-100",
         "num_str": "100",
-        "title": "第一百則：正在調查我們的404",
+        "title": "頻率404",
         "category_id": "C10",
-        "summary": "另一組404出現在舊校舍，聲稱他們正在調查「神木高中裡徘徊的四個幽靈」。雙方的照片、錄音與證詞都能證明對方才是怪談，而兩邊的調查筆記，第一百則都還沒有寫完。",
+        "summary": "「頻率404」的四位成員與整個神木鎮其實只存在於網路的無限平行世界之中，是被虛構出來的角色與小鎮——正因如此，無論曾經歷過多少高危或無法挽回的事件，只要新的篇章展開，她們依然會在下一個平行分枝裡完好如初地笑著相遇。當第一百則事件揭開「404 Not Found」的終極本質，四人仍以音樂、日常回憶與彼此的陪伴，在被遺忘的頻率中留下最真實的青春迴響。",
         "source_motif": null,
         "timeline": "過去↔現在↔未來",
         "status": "unrevealed",
@@ -6399,10 +6473,84 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/8a065f7af4fa.webp"
+      },
+      {
+        "seq": 40,
+        "scene_id": "hyaku-011-investigation-01",
+        "story_number": 11,
+        "story_code": "SMH-011",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "緊接前篇011發現篇週二下午16:45四人在神木鎮練團室樓下會合吃車輪餅後，時間推進至同天傍晚17:18至18:17（練團中場休息、散會返家途中、鎮上超商與各自家中）。四人在練團室吃完古早味脆皮車輪餅（含剝皮辣椒起司限定口味）並練完第一輪後，冬月意外發現練團室牆面長鏡裡的春花並未穿著現實中的便服，反而穿著神木高中制服在鏡中的舞蹈教室拿板擦值勤，電鋼琴上方鏡面更浮現「今日值日進度」便利貼倒影。散會後異常更一路跨出校園跟著她們來到鎮上生活圈：秋雪在老街文具店櫥窗拍到鏡中春花拿著點名簿達成全勤；夏風在超商飲料櫃玻璃門拍到鏡中春花探頭舉牌提醒她「聯絡簿未交」；春花走到超商騎樓外時，還再次巧遇下午在學校中庭看過的那隻無領巾熊貓眼短腿柯基（阿魯未收編伏筆）正一臉嫌棄地盯著玻璃門。傍晚回到家後，春花在玄關鏡看見鏡中春花背書包揮手放學，鏡面卻跳出「明日自動續約：第四次點名（待核銷）」；秋雪也在房內書桌小立鏡拍到「鏡面代點名處」銷假通知單倒影，寫明若明日放學前未回舞蹈教室原鏡辦理銷假，將自動升級為【全勤值日生方案】。四人哭笑不得，決定明天找時間回學校舞蹈教室幫學姐辦理銷假退訂。",
+        "time_relation": "緊接前篇011發現篇週二下午16:45四人在神木鎮練團室樓下會合吃車輪餅後，時間推進至同天傍晚17:18至18:17（練團中場休息、散會返家途中、鎮上超商與各自家中）。四人在練團室吃完古早味脆皮車輪餅（含剝皮辣椒起司限定口味）並練完第一輪後，冬月意外發現練團室牆面長鏡裡的春花並未穿著現實中的便服，反而穿著神木高中制服在鏡中的舞蹈教室拿板擦值勤，電鋼琴上方鏡面更浮現「今日值日進度」便利貼倒影。散會後異常更一路跨出校園跟著她們來到鎮上生活圈：秋雪在老街文具店櫥窗拍到鏡中春花拿著點名簿達成全勤；夏風在超商飲料櫃玻璃門拍到鏡中春花探頭舉牌提醒她「聯絡簿未交」；春花走到超商騎樓外時，還再次巧遇下午在學校中庭看過的那隻無領巾熊貓眼短腿柯基（阿魯未收編伏筆）正一臉嫌棄地盯著玻璃門。傍晚回到家後，春花在玄關鏡看見鏡中春花背書包揮手放學，鏡面卻跳出「明日自動續約：第四次點名（待核銷）」；秋雪也在房內書桌小立鏡拍到「鏡面代點名處」銷假通知單倒影，寫明若明日放學前未回舞蹈教室原鏡辦理銷假，將自動升級為【全勤值日生方案】。四人哭笑不得，決定明天找時間回學校舞蹈教室幫學姐辦理銷假退訂。",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/62ce852f0198.webp",
+          "assets/hyaku/900bfbc11554.webp",
+          "assets/hyaku/2db6a642a1f1.webp",
+          "assets/hyaku/d1533ad74c19.webp",
+          "assets/hyaku/933c44ba8a0e.webp",
+          "assets/hyaku/cc141a94a01d.webp",
+          "assets/hyaku/5579207f7381.webp",
+          "assets/hyaku/cf82f65b6a70.webp",
+          "assets/hyaku/d3bff30ce400.webp",
+          "assets/hyaku/7806caf36949.webp",
+          "assets/hyaku/9795e683a8cf.webp",
+          "assets/hyaku/ae2f7f652679.webp",
+          "assets/hyaku/d92e56e72054.webp",
+          "assets/hyaku/a9213820f679.webp",
+          "assets/hyaku/f864e08fd87a.webp"
+        ],
+        "page_count": 15,
+        "photos": [
+          {
+            "id": "xf_chili_pie_reaction",
+            "src": "assets/hyaku/a6372b6fd909.webp"
+          },
+          {
+            "id": "dy_studio_mirror_sub",
+            "src": "assets/hyaku/d793be5a2bcb.webp"
+          },
+          {
+            "id": "qx_mirror_note_zoom",
+            "src": "assets/hyaku/d8429bb973c3.webp"
+          },
+          {
+            "id": "qx_station_glass_rollcall",
+            "src": "assets/hyaku/2101bb8415b8.webp"
+          },
+          {
+            "id": "xf_convenience_fridge_mirror",
+            "src": "assets/hyaku/fa9d0f6f05ce.webp"
+          },
+          {
+            "id": "ch_convenience_corgi_watch",
+            "src": "assets/hyaku/833a226c9c36.webp"
+          },
+          {
+            "id": "ch_home_mirror_receipt",
+            "src": "assets/hyaku/86dd2e7b4f5f.webp"
+          },
+          {
+            "id": "qx_desk_mirror_voucher",
+            "src": "assets/hyaku/458ed4362017.webp"
+          }
+        ],
+        "cover": "assets/hyaku/a6372b6fd909.webp"
       }
     ],
     "published_count": 11,
-    "total_chapter_count": 39,
+    "total_chapter_count": 40,
     "total_story_count": 100
   },
   "gallery": {
