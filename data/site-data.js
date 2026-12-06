@@ -2817,12 +2817,88 @@ window.FREQ404_DATA = {
         "summary": "舞蹈教室流傳著對鏡呼名的遊戲。第三次結束後，鏡中人會自行喊出第四個名字，而那個人當天根本沒有來學校。",
         "source_motif": "血腥瑪麗",
         "timeline": "現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/8a065f7af4fa.webp",
+        "chapters": [
+          {
+            "seq": 39,
+            "scene_id": "hyaku-011-discovery-01",
+            "story_number": 11,
+            "story_code": "SMH-011",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "承接前篇010結局篇週一黃昏之約，時間為隔天週二下午15:56至16:45（放學前後）。春花因家裡有事加上有點小感冒，今天整天請假沒來學校，穿便服在家裡休息並準備等一下去鎮上買點心再到練團室跟大家會合。夏風、秋雪、冬月三人在神木高中放學後，順路幫社團把借來的黑色小監聽音箱與延長線還到活動中心二樓空蕩蕩的舞蹈教室；夏風看到整面落地大鏡子，突然想起昨天傍晚事件簿剛顯現的011《鏡中的第四次點名》，好奇心大發拉著秋雪與冬月對鏡輪流呼名三次。沒想到第三次結束後，鏡中三人的倒影動作慢了半拍並轉頭望向鏡面最右側，憑空浮現出穿著制服的春花微霧輪廓舉手答到，鏡面更浮出白霧字樣『第四次點名：葉郁萱（出席 ✓）』與點名表、以及鏡內地板多出的一雙學生鞋影。遠在家中玄關換裝準備出門的春花好奇對自家穿衣鏡自拍，竟然也拍到鏡中地板短暫映出學校舞蹈教室木地板與『已幫妳點完名囉 ✓』的神奇畫面！三人離開活動中心下樓時，在中庭樹蔭旁偶遇一隻眼神超鄙視、大黑眼圈的短腿柯基（阿魯未收編伏筆）；隨後春花傳來鎮上每週只開兩天的古早味脆皮車輪餅攤車與『剝皮辣椒起司』限定口味照片，加上秋雪從書包摸出長得像冬月眼鏡的變形迴紋針，無關的點心與日常雜物支線徹底接管群聊，四人一路熱烈討論脆皮邊邊吃法與抽籤誰吃怪口味，完全忘記鏡子點名這回事，自然收尾在準備衝去鎮上練團室搶熱車輪餅。",
+            "time_relation": "承接前篇010結局篇週一黃昏之約，時間為隔天週二下午15:56至16:45（放學前後）。春花因家裡有事加上有點小感冒，今天整天請假沒來學校，穿便服在家裡休息並準備等一下去鎮上買點心再到練團室跟大家會合。夏風、秋雪、冬月三人在神木高中放學後，順路幫社團把借來的黑色小監聽音箱與延長線還到活動中心二樓空蕩蕩的舞蹈教室；夏風看到整面落地大鏡子，突然想起昨天傍晚事件簿剛顯現的011《鏡中的第四次點名》，好奇心大發拉著秋雪與冬月對鏡輪流呼名三次。沒想到第三次結束後，鏡中三人的倒影動作慢了半拍並轉頭望向鏡面最右側，憑空浮現出穿著制服的春花微霧輪廓舉手答到，鏡面更浮出白霧字樣『第四次點名：葉郁萱（出席 ✓）』與點名表、以及鏡內地板多出的一雙學生鞋影。遠在家中玄關換裝準備出門的春花好奇對自家穿衣鏡自拍，竟然也拍到鏡中地板短暫映出學校舞蹈教室木地板與『已幫妳點完名囉 ✓』的神奇畫面！三人離開活動中心下樓時，在中庭樹蔭旁偶遇一隻眼神超鄙視、大黑眼圈的短腿柯基（阿魯未收編伏筆）；隨後春花傳來鎮上每週只開兩天的古早味脆皮車輪餅攤車與『剝皮辣椒起司』限定口味照片，加上秋雪從書包摸出長得像冬月眼鏡的變形迴紋針，無關的點心與日常雜物支線徹底接管群聊，四人一路熱烈討論脆皮邊邊吃法與抽籤誰吃怪口味，完全忘記鏡子點名這回事，自然收尾在準備衝去鎮上練團室搶熱車輪餅。",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "dy"
+              ],
+              "remote_chat": [
+                "ch"
+              ]
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/c8d6be4242cc.webp",
+              "assets/hyaku/2c41770e190d.webp",
+              "assets/hyaku/7b5f2df22668.webp",
+              "assets/hyaku/a61e2923b399.webp",
+              "assets/hyaku/24e4dd461acd.webp",
+              "assets/hyaku/197255e46af2.webp",
+              "assets/hyaku/43695eff0616.webp",
+              "assets/hyaku/01126d71c8f9.webp",
+              "assets/hyaku/5cb00c0527fb.webp",
+              "assets/hyaku/edd4225eff1e.webp",
+              "assets/hyaku/cc6eb5e2040b.webp",
+              "assets/hyaku/8f8fd6479be3.webp",
+              "assets/hyaku/d006f5cd9ad6.webp",
+              "assets/hyaku/6c1654fe025b.webp",
+              "assets/hyaku/de9d46a38ea6.webp"
+            ],
+            "page_count": 15,
+            "photos": [
+              {
+                "id": "xf_dance_room_mirror",
+                "src": "assets/hyaku/8a065f7af4fa.webp"
+              },
+              {
+                "id": "ch_home_tea_selfie",
+                "src": "assets/hyaku/b01d76adce48.webp"
+              },
+              {
+                "id": "qx_mirror_fourth_rollcall",
+                "src": "assets/hyaku/b2c242de22c6.webp"
+              },
+              {
+                "id": "dy_mirror_close_handprint",
+                "src": "assets/hyaku/c7df17f4239c.webp"
+              },
+              {
+                "id": "ch_mirror_chalk_tick",
+                "src": "assets/hyaku/cac49262b74b.webp"
+              },
+              {
+                "id": "xf_corgi_cameo",
+                "src": "assets/hyaku/3e86be83db0a.webp"
+              },
+              {
+                "id": "ch_wheel_pie_stall",
+                "src": "assets/hyaku/9a2903b9a7dd.webp"
+              },
+              {
+                "id": "qx_bent_paperclip_desk",
+                "src": "assets/hyaku/31d4b3bbcef6.webp"
+              }
+            ],
+            "cover": "assets/hyaku/8a065f7af4fa.webp"
+          }
+        ],
+        "total_pages": 15
       },
       {
         "number": 12,
@@ -2846,7 +2922,7 @@ window.FREQ404_DATA = {
         "num_str": "013",
         "title": "會說老師壞話的校犬",
         "category_id": "C02",
-        "summary": "校內流浪犬夜裡長出一張人臉，專門抱怨教師會議。牠說出的內容隔天都會成真，直到某次提到「下星期要處理404」。",
+        "summary": "校園裡出現一隻黃白毛色、有著大黑眼圈與黑耳朵（像熊貓）的短腿柯基校犬「阿魯」，體內封印著強大靈力的古老神秘存在。牠其實並非造謠說老師壞話，而是極度誠實、口無遮攔地直說老師真實存在的缺點，還熱愛長篇說教與譏諷。最後春花為了讓牠閉嘴，順手把自己包便當的格紋毛巾綁在牠脖子上，卻意外形成封印——只要綁著便當包巾就只有春花聽得懂牠說話，領巾一脫落所有人就會立刻聽到牠的毒舌實話說教。阿魯就此正式成為春花的專屬寵物與404的一員。",
         "source_motif": "人面犬",
         "timeline": "現在",
         "status": "unrevealed",
@@ -6248,10 +6324,85 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/a8cbca671178.webp"
+      },
+      {
+        "seq": 39,
+        "scene_id": "hyaku-011-discovery-01",
+        "story_number": 11,
+        "story_code": "SMH-011",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "承接前篇010結局篇週一黃昏之約，時間為隔天週二下午15:56至16:45（放學前後）。春花因家裡有事加上有點小感冒，今天整天請假沒來學校，穿便服在家裡休息並準備等一下去鎮上買點心再到練團室跟大家會合。夏風、秋雪、冬月三人在神木高中放學後，順路幫社團把借來的黑色小監聽音箱與延長線還到活動中心二樓空蕩蕩的舞蹈教室；夏風看到整面落地大鏡子，突然想起昨天傍晚事件簿剛顯現的011《鏡中的第四次點名》，好奇心大發拉著秋雪與冬月對鏡輪流呼名三次。沒想到第三次結束後，鏡中三人的倒影動作慢了半拍並轉頭望向鏡面最右側，憑空浮現出穿著制服的春花微霧輪廓舉手答到，鏡面更浮出白霧字樣『第四次點名：葉郁萱（出席 ✓）』與點名表、以及鏡內地板多出的一雙學生鞋影。遠在家中玄關換裝準備出門的春花好奇對自家穿衣鏡自拍，竟然也拍到鏡中地板短暫映出學校舞蹈教室木地板與『已幫妳點完名囉 ✓』的神奇畫面！三人離開活動中心下樓時，在中庭樹蔭旁偶遇一隻眼神超鄙視、大黑眼圈的短腿柯基（阿魯未收編伏筆）；隨後春花傳來鎮上每週只開兩天的古早味脆皮車輪餅攤車與『剝皮辣椒起司』限定口味照片，加上秋雪從書包摸出長得像冬月眼鏡的變形迴紋針，無關的點心與日常雜物支線徹底接管群聊，四人一路熱烈討論脆皮邊邊吃法與抽籤誰吃怪口味，完全忘記鏡子點名這回事，自然收尾在準備衝去鎮上練團室搶熱車輪餅。",
+        "time_relation": "承接前篇010結局篇週一黃昏之約，時間為隔天週二下午15:56至16:45（放學前後）。春花因家裡有事加上有點小感冒，今天整天請假沒來學校，穿便服在家裡休息並準備等一下去鎮上買點心再到練團室跟大家會合。夏風、秋雪、冬月三人在神木高中放學後，順路幫社團把借來的黑色小監聽音箱與延長線還到活動中心二樓空蕩蕩的舞蹈教室；夏風看到整面落地大鏡子，突然想起昨天傍晚事件簿剛顯現的011《鏡中的第四次點名》，好奇心大發拉著秋雪與冬月對鏡輪流呼名三次。沒想到第三次結束後，鏡中三人的倒影動作慢了半拍並轉頭望向鏡面最右側，憑空浮現出穿著制服的春花微霧輪廓舉手答到，鏡面更浮出白霧字樣『第四次點名：葉郁萱（出席 ✓）』與點名表、以及鏡內地板多出的一雙學生鞋影。遠在家中玄關換裝準備出門的春花好奇對自家穿衣鏡自拍，竟然也拍到鏡中地板短暫映出學校舞蹈教室木地板與『已幫妳點完名囉 ✓』的神奇畫面！三人離開活動中心下樓時，在中庭樹蔭旁偶遇一隻眼神超鄙視、大黑眼圈的短腿柯基（阿魯未收編伏筆）；隨後春花傳來鎮上每週只開兩天的古早味脆皮車輪餅攤車與『剝皮辣椒起司』限定口味照片，加上秋雪從書包摸出長得像冬月眼鏡的變形迴紋針，無關的點心與日常雜物支線徹底接管群聊，四人一路熱烈討論脆皮邊邊吃法與抽籤誰吃怪口味，完全忘記鏡子點名這回事，自然收尾在準備衝去鎮上練團室搶熱車輪餅。",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "dy"
+          ],
+          "remote_chat": [
+            "ch"
+          ]
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/c8d6be4242cc.webp",
+          "assets/hyaku/2c41770e190d.webp",
+          "assets/hyaku/7b5f2df22668.webp",
+          "assets/hyaku/a61e2923b399.webp",
+          "assets/hyaku/24e4dd461acd.webp",
+          "assets/hyaku/197255e46af2.webp",
+          "assets/hyaku/43695eff0616.webp",
+          "assets/hyaku/01126d71c8f9.webp",
+          "assets/hyaku/5cb00c0527fb.webp",
+          "assets/hyaku/edd4225eff1e.webp",
+          "assets/hyaku/cc6eb5e2040b.webp",
+          "assets/hyaku/8f8fd6479be3.webp",
+          "assets/hyaku/d006f5cd9ad6.webp",
+          "assets/hyaku/6c1654fe025b.webp",
+          "assets/hyaku/de9d46a38ea6.webp"
+        ],
+        "page_count": 15,
+        "photos": [
+          {
+            "id": "xf_dance_room_mirror",
+            "src": "assets/hyaku/8a065f7af4fa.webp"
+          },
+          {
+            "id": "ch_home_tea_selfie",
+            "src": "assets/hyaku/b01d76adce48.webp"
+          },
+          {
+            "id": "qx_mirror_fourth_rollcall",
+            "src": "assets/hyaku/b2c242de22c6.webp"
+          },
+          {
+            "id": "dy_mirror_close_handprint",
+            "src": "assets/hyaku/c7df17f4239c.webp"
+          },
+          {
+            "id": "ch_mirror_chalk_tick",
+            "src": "assets/hyaku/cac49262b74b.webp"
+          },
+          {
+            "id": "xf_corgi_cameo",
+            "src": "assets/hyaku/3e86be83db0a.webp"
+          },
+          {
+            "id": "ch_wheel_pie_stall",
+            "src": "assets/hyaku/9a2903b9a7dd.webp"
+          },
+          {
+            "id": "qx_bent_paperclip_desk",
+            "src": "assets/hyaku/31d4b3bbcef6.webp"
+          }
+        ],
+        "cover": "assets/hyaku/8a065f7af4fa.webp"
       }
     ],
-    "published_count": 10,
-    "total_chapter_count": 38,
+    "published_count": 11,
+    "total_chapter_count": 39,
     "total_story_count": 100
   },
   "gallery": {
