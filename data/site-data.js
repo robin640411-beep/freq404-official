@@ -3058,12 +3058,87 @@ window.FREQ404_DATA = {
         "summary": "每天第一節課前，總有一名同學已坐在座位上，真正的本人卻還在走廊。兩人都能回答昨天的事情，只有對今天放學後的安排完全不同。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/db18158f1dd5.webp",
+        "chapters": [
+          {
+            "seq": 42,
+            "scene_id": "hyaku-012-discovery-01",
+            "story_number": 12,
+            "story_code": "SMH-012",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "SMH-012《比本人早到的同學》發現篇①（Lv.3 感官與日常侵蝕）。接續前篇週三豆花店與事件簿顯現012，週四早課前夏風還在神木車站前廣場買蛋餅，秋雪與冬月卻在高一教室驚見一位一模一樣且姿態端正的「早到夏風」坐在座位上看書。實測確認對方完全記得昨日豆花盲測粉圓的細節，但今日放學安排卻是與真夏風（練團＋鹽酥雞）完全相反的「16:10圖書館自習與早睡」。真夏風狂奔到教室後門與早到夏風同框對望後，對方在鐘響前消散，卻在桌角留下實體便利貼並自動鎖定了真夏風手機行事曆的放學行程；同時春花在一樓花圃矮牆撞見無領巾的阿魯（012背景伏筆）並聽到高二走廊有別班同學也遇見類似早到現象，留待後續調查。共規劃8張生活照（4張關鍵異常照＋4張日常／伏筆照）、17張本人貼圖與84則訊息。",
+            "time_relation": "緊接前篇011結局篇週三放學後老街豆花店與炸地瓜球聚會（事件簿正式顯現012《比本人早到的同學》），時間來到隔天週四早上07:42至08:13（第一節課前）。一早夏風還在神木車站前廣場早餐攤悠哉買蛋餅與大冰奶並自拍打招呼，提早到校的秋雪順路經過高一夏風班級後門想還昨天吃梅粉地瓜球借的濕紙巾，卻隔著走廊玻璃窗驚見一位與夏風一模一樣、姿態端正得不可思議的「早到夏風」早已坐在座位上認真預習國文課本。夏風急忙在車站斑馬線前自拍證明不在場，冬月隨即趕來教室旁與秋雪一同實測搭話：早到夏風對昨天老街豆花盲測被秋雪偷塞黑粉圓、買梅粉地瓜球的細節全數對答如流，唯獨對今天放學後的安排與真夏風（練團室練新歌＋鹽酥雞）完全相反——她工整寫下「16:10圖書館安靜自習數學預習、18:00回家喝無糖燕麥奶早睡」。08:03真夏風氣喘吁吁衝到高一教室後門，冬月拍下走廊上的真夏風與教室座位上微笑揮手的早到夏風四目相交的離譜畫面；同時在高二棟下樓經過一樓花圃的春花，又瞥見那隻無領巾的短腿熊貓眼柯基（阿魯未收編前的背景路過伏筆）蹲在矮牆上仰頭盯著高一教室方向一臉無語。第一節課鐘聲響前，真夏風踏進教室時早到夏風悄無聲息消失，只在課桌右上角留下一張實體手寫便利貼，且真夏風手機行事曆竟自動多出一筆無法取消的「16:10 圖書館安靜自習（已鎖定）」行程；春花亦聽到高二走廊有別班同學疑惑提到類似的早到怪事，Lv.3日常侵蝕悄然展開，留待下課後再探。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "xf"
+              ],
+              "remote_chat": [
+                "ch"
+              ]
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/a9209571ea5e.webp",
+              "assets/hyaku/9ec6268fc10a.webp",
+              "assets/hyaku/167929d8e21c.webp",
+              "assets/hyaku/84dcc7b6bdb1.webp",
+              "assets/hyaku/6fe0fdd57925.webp",
+              "assets/hyaku/40b368d03fcd.webp",
+              "assets/hyaku/cbfa34296b91.webp",
+              "assets/hyaku/6cf22a68a618.webp",
+              "assets/hyaku/6b50b5a1f8bf.webp",
+              "assets/hyaku/df779686fde7.webp",
+              "assets/hyaku/daf14c999be6.webp",
+              "assets/hyaku/9450b1a15b6e.webp",
+              "assets/hyaku/fe6ed8b1df7d.webp",
+              "assets/hyaku/48399f2c4219.webp"
+            ],
+            "page_count": 14,
+            "photos": [
+              {
+                "id": "xf_station_breakfast_selfie",
+                "src": "assets/hyaku/db18158f1dd5.webp"
+              },
+              {
+                "id": "qx_early_xf_classroom_anomaly",
+                "src": "assets/hyaku/ab824b91efea.webp"
+              },
+              {
+                "id": "xf_station_alibi_selfie",
+                "src": "assets/hyaku/3074fe2f50dc.webp"
+              },
+              {
+                "id": "dy_afterschool_plan_note",
+                "src": "assets/hyaku/b73833e166c4.webp"
+              },
+              {
+                "id": "qx_corridor_waiting_candid",
+                "src": "assets/hyaku/d39fc543f8b4.webp"
+              },
+              {
+                "id": "dy_two_xiafengs_encounter",
+                "src": "assets/hyaku/4c407833c5b4.webp"
+              },
+              {
+                "id": "ch_alu_campus_cameo",
+                "src": "assets/hyaku/3e0279de3d90.webp"
+              },
+              {
+                "id": "xf_desk_sticky_note_anomaly",
+                "src": "assets/hyaku/b27ccde993bd.webp"
+              }
+            ],
+            "cover": "assets/hyaku/db18158f1dd5.webp"
+          }
+        ],
+        "total_pages": 14
       },
       {
         "number": 13,
@@ -6697,10 +6772,84 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/2188264993da.webp"
+      },
+      {
+        "seq": 42,
+        "scene_id": "hyaku-012-discovery-01",
+        "story_number": 12,
+        "story_code": "SMH-012",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "SMH-012《比本人早到的同學》發現篇①（Lv.3 感官與日常侵蝕）。接續前篇週三豆花店與事件簿顯現012，週四早課前夏風還在神木車站前廣場買蛋餅，秋雪與冬月卻在高一教室驚見一位一模一樣且姿態端正的「早到夏風」坐在座位上看書。實測確認對方完全記得昨日豆花盲測粉圓的細節，但今日放學安排卻是與真夏風（練團＋鹽酥雞）完全相反的「16:10圖書館自習與早睡」。真夏風狂奔到教室後門與早到夏風同框對望後，對方在鐘響前消散，卻在桌角留下實體便利貼並自動鎖定了真夏風手機行事曆的放學行程；同時春花在一樓花圃矮牆撞見無領巾的阿魯（012背景伏筆）並聽到高二走廊有別班同學也遇見類似早到現象，留待後續調查。共規劃8張生活照（4張關鍵異常照＋4張日常／伏筆照）、17張本人貼圖與84則訊息。",
+        "time_relation": "緊接前篇011結局篇週三放學後老街豆花店與炸地瓜球聚會（事件簿正式顯現012《比本人早到的同學》），時間來到隔天週四早上07:42至08:13（第一節課前）。一早夏風還在神木車站前廣場早餐攤悠哉買蛋餅與大冰奶並自拍打招呼，提早到校的秋雪順路經過高一夏風班級後門想還昨天吃梅粉地瓜球借的濕紙巾，卻隔著走廊玻璃窗驚見一位與夏風一模一樣、姿態端正得不可思議的「早到夏風」早已坐在座位上認真預習國文課本。夏風急忙在車站斑馬線前自拍證明不在場，冬月隨即趕來教室旁與秋雪一同實測搭話：早到夏風對昨天老街豆花盲測被秋雪偷塞黑粉圓、買梅粉地瓜球的細節全數對答如流，唯獨對今天放學後的安排與真夏風（練團室練新歌＋鹽酥雞）完全相反——她工整寫下「16:10圖書館安靜自習數學預習、18:00回家喝無糖燕麥奶早睡」。08:03真夏風氣喘吁吁衝到高一教室後門，冬月拍下走廊上的真夏風與教室座位上微笑揮手的早到夏風四目相交的離譜畫面；同時在高二棟下樓經過一樓花圃的春花，又瞥見那隻無領巾的短腿熊貓眼柯基（阿魯未收編前的背景路過伏筆）蹲在矮牆上仰頭盯著高一教室方向一臉無語。第一節課鐘聲響前，真夏風踏進教室時早到夏風悄無聲息消失，只在課桌右上角留下一張實體手寫便利貼，且真夏風手機行事曆竟自動多出一筆無法取消的「16:10 圖書館安靜自習（已鎖定）」行程；春花亦聽到高二走廊有別班同學疑惑提到類似的早到怪事，Lv.3日常侵蝕悄然展開，留待下課後再探。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "xf"
+          ],
+          "remote_chat": [
+            "ch"
+          ]
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/a9209571ea5e.webp",
+          "assets/hyaku/9ec6268fc10a.webp",
+          "assets/hyaku/167929d8e21c.webp",
+          "assets/hyaku/84dcc7b6bdb1.webp",
+          "assets/hyaku/6fe0fdd57925.webp",
+          "assets/hyaku/40b368d03fcd.webp",
+          "assets/hyaku/cbfa34296b91.webp",
+          "assets/hyaku/6cf22a68a618.webp",
+          "assets/hyaku/6b50b5a1f8bf.webp",
+          "assets/hyaku/df779686fde7.webp",
+          "assets/hyaku/daf14c999be6.webp",
+          "assets/hyaku/9450b1a15b6e.webp",
+          "assets/hyaku/fe6ed8b1df7d.webp",
+          "assets/hyaku/48399f2c4219.webp"
+        ],
+        "page_count": 14,
+        "photos": [
+          {
+            "id": "xf_station_breakfast_selfie",
+            "src": "assets/hyaku/db18158f1dd5.webp"
+          },
+          {
+            "id": "qx_early_xf_classroom_anomaly",
+            "src": "assets/hyaku/ab824b91efea.webp"
+          },
+          {
+            "id": "xf_station_alibi_selfie",
+            "src": "assets/hyaku/3074fe2f50dc.webp"
+          },
+          {
+            "id": "dy_afterschool_plan_note",
+            "src": "assets/hyaku/b73833e166c4.webp"
+          },
+          {
+            "id": "qx_corridor_waiting_candid",
+            "src": "assets/hyaku/d39fc543f8b4.webp"
+          },
+          {
+            "id": "dy_two_xiafengs_encounter",
+            "src": "assets/hyaku/4c407833c5b4.webp"
+          },
+          {
+            "id": "ch_alu_campus_cameo",
+            "src": "assets/hyaku/3e0279de3d90.webp"
+          },
+          {
+            "id": "xf_desk_sticky_note_anomaly",
+            "src": "assets/hyaku/b27ccde993bd.webp"
+          }
+        ],
+        "cover": "assets/hyaku/db18158f1dd5.webp"
       }
     ],
-    "published_count": 11,
-    "total_chapter_count": 41,
+    "published_count": 12,
+    "total_chapter_count": 42,
     "total_story_count": 100
   },
   "gallery": {
