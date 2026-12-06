@@ -2680,9 +2680,61 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/b06125a4e83f.webp"
+          },
+          {
+            "seq": 37,
+            "scene_id": "hyaku-010-investigation-03",
+            "story_number": 10,
+            "story_code": "SMH-010",
+            "stage": "investigation",
+            "part": 3,
+            "stage_label": "調查篇③",
+            "summary": "週一下午放學前後，夏風在第四天長高至170.4公分正式超越冬月，舊制服卻依然合身；四人在神木高中二樓走廊帶著捲尺依約會合，陸續發現走廊柱上的團長基準線、分岔長出音符刻度的捲尺影與窗台上的刻度白緞帶，最後在二樓窗外再度遇見舉起發光木尺的白帽訪客，對方在玻璃映出「洪佳琳同學，準備好聽結果了嗎？」並輕聲叫出夏風名字，留下即將揭曉的奇妙懸念。期間穿插合作社限量抹茶紅豆麵包與班導誤把阿待當成減壓捏捏的日常閒聊。",
+            "time_relation": "繼前篇010調查篇②週日黃昏在神木鎮練團室與神木車站廣場收到公告欄玻璃字跡「明天放學見，最後一次量喔」後的隔天，週一下午15:52至16:36（最後一節下課前夕一路到放學後）。四人平日穿著神木高中制服在校園活動。放學鐘響前，夏風在自己班上的二樓教室後門旁自拍，驚喜發現自己真的突破170公分，伸手就能碰到教室門框上緣，舊制服卻依然合身不緊繃，門框旁浮出白色刻度「Day 4：170.4cm（達標預備）」，窗外更露出一截純白寬邊帽簷。放學鐘一響，冬月照約定帶著黃色伸縮捲尺、春花帶著借給秋雪的去漬筆，三人先在二樓走廊會合；春花順手拍下冬月在走廊柱子前拉出捲尺、秋雪幫帆布包去漬（阿待探頭）的畫面，柱面竟憑空浮出「169.0cm（團長線）」與「170.4cm（今日最新）」的白色粉筆標記，捲尺在地上的影子也彎向窗台並長出音符小刻度。四人會合走向最初遇見訪客的二樓窗邊時，秋雪發現窗台上多了一條印著公分刻度的純白緞帶與小紙卡「最後一次量測即將開始，請站在二樓窗邊抬頭喔」，玻璃反光裡映出白帽與微笑的側影。最後四人並肩站在黃昏前的二樓窗邊，春花高舉手機拍下四人合照——夏風已肉眼可見地比冬月高出半截額頭，窗外高過二樓屋簷的晴空下，純白寬邊帽與戴白手套的木尺正泛著柔和金光停在窗外，玻璃上浮現「洪佳琳同學，準備好聽結果了嗎？」。期間自然穿插合作社限量抹茶紅豆麵包與班導誤把阿待當成減壓捏捏等無關日常閒聊，故事在訪客於窗外輕聲叫出夏風名字的奇妙懸念中暫告段落。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "xf",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/7aa2d278c65e.webp",
+              "assets/hyaku/84f9495fd432.webp",
+              "assets/hyaku/5eec8bd406fa.webp",
+              "assets/hyaku/c4d986cd7018.webp",
+              "assets/hyaku/f682b17266f4.webp",
+              "assets/hyaku/bec07ffe6b6b.webp",
+              "assets/hyaku/b456dc1642be.webp",
+              "assets/hyaku/45dc015f19cb.webp",
+              "assets/hyaku/f0637aab6387.webp"
+            ],
+            "page_count": 9,
+            "photos": [
+              {
+                "id": "xf_doorframe_height_day4",
+                "src": "assets/hyaku/054952f9d5f1.webp"
+              },
+              {
+                "id": "dy_qx_corridor_tape",
+                "src": "assets/hyaku/ff2f57193358.webp"
+              },
+              {
+                "id": "qx_sill_ruler_ribbon",
+                "src": "assets/hyaku/516499ba4ca6.webp"
+              },
+              {
+                "id": "ch_four_girls_window_wait",
+                "src": "assets/hyaku/4d1df2639848.webp"
+              }
+            ],
+            "cover": "assets/hyaku/054952f9d5f1.webp"
           }
         ],
-        "total_pages": 27
+        "total_pages": 36
       },
       {
         "number": 11,
@@ -6000,10 +6052,62 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/b06125a4e83f.webp"
+      },
+      {
+        "seq": 37,
+        "scene_id": "hyaku-010-investigation-03",
+        "story_number": 10,
+        "story_code": "SMH-010",
+        "stage": "investigation",
+        "part": 3,
+        "stage_label": "調查篇③",
+        "summary": "週一下午放學前後，夏風在第四天長高至170.4公分正式超越冬月，舊制服卻依然合身；四人在神木高中二樓走廊帶著捲尺依約會合，陸續發現走廊柱上的團長基準線、分岔長出音符刻度的捲尺影與窗台上的刻度白緞帶，最後在二樓窗外再度遇見舉起發光木尺的白帽訪客，對方在玻璃映出「洪佳琳同學，準備好聽結果了嗎？」並輕聲叫出夏風名字，留下即將揭曉的奇妙懸念。期間穿插合作社限量抹茶紅豆麵包與班導誤把阿待當成減壓捏捏的日常閒聊。",
+        "time_relation": "繼前篇010調查篇②週日黃昏在神木鎮練團室與神木車站廣場收到公告欄玻璃字跡「明天放學見，最後一次量喔」後的隔天，週一下午15:52至16:36（最後一節下課前夕一路到放學後）。四人平日穿著神木高中制服在校園活動。放學鐘響前，夏風在自己班上的二樓教室後門旁自拍，驚喜發現自己真的突破170公分，伸手就能碰到教室門框上緣，舊制服卻依然合身不緊繃，門框旁浮出白色刻度「Day 4：170.4cm（達標預備）」，窗外更露出一截純白寬邊帽簷。放學鐘一響，冬月照約定帶著黃色伸縮捲尺、春花帶著借給秋雪的去漬筆，三人先在二樓走廊會合；春花順手拍下冬月在走廊柱子前拉出捲尺、秋雪幫帆布包去漬（阿待探頭）的畫面，柱面竟憑空浮出「169.0cm（團長線）」與「170.4cm（今日最新）」的白色粉筆標記，捲尺在地上的影子也彎向窗台並長出音符小刻度。四人會合走向最初遇見訪客的二樓窗邊時，秋雪發現窗台上多了一條印著公分刻度的純白緞帶與小紙卡「最後一次量測即將開始，請站在二樓窗邊抬頭喔」，玻璃反光裡映出白帽與微笑的側影。最後四人並肩站在黃昏前的二樓窗邊，春花高舉手機拍下四人合照——夏風已肉眼可見地比冬月高出半截額頭，窗外高過二樓屋簷的晴空下，純白寬邊帽與戴白手套的木尺正泛著柔和金光停在窗外，玻璃上浮現「洪佳琳同學，準備好聽結果了嗎？」。期間自然穿插合作社限量抹茶紅豆麵包與班導誤把阿待當成減壓捏捏等無關日常閒聊，故事在訪客於窗外輕聲叫出夏風名字的奇妙懸念中暫告段落。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "xf",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/7aa2d278c65e.webp",
+          "assets/hyaku/84f9495fd432.webp",
+          "assets/hyaku/5eec8bd406fa.webp",
+          "assets/hyaku/c4d986cd7018.webp",
+          "assets/hyaku/f682b17266f4.webp",
+          "assets/hyaku/bec07ffe6b6b.webp",
+          "assets/hyaku/b456dc1642be.webp",
+          "assets/hyaku/45dc015f19cb.webp",
+          "assets/hyaku/f0637aab6387.webp"
+        ],
+        "page_count": 9,
+        "photos": [
+          {
+            "id": "xf_doorframe_height_day4",
+            "src": "assets/hyaku/054952f9d5f1.webp"
+          },
+          {
+            "id": "dy_qx_corridor_tape",
+            "src": "assets/hyaku/ff2f57193358.webp"
+          },
+          {
+            "id": "qx_sill_ruler_ribbon",
+            "src": "assets/hyaku/516499ba4ca6.webp"
+          },
+          {
+            "id": "ch_four_girls_window_wait",
+            "src": "assets/hyaku/4d1df2639848.webp"
+          }
+        ],
+        "cover": "assets/hyaku/054952f9d5f1.webp"
       }
     ],
     "published_count": 10,
-    "total_chapter_count": 36,
+    "total_chapter_count": 37,
     "total_story_count": 100
   },
   "gallery": {
