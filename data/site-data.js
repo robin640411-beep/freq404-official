@@ -2520,7 +2520,7 @@ window.FREQ404_DATA = {
         "summary": "二樓教室外偶爾站著一名戴白帽的高個子訪客。被她叫過名字的學生，身高會一天增加一點，舊制服卻始終合身。",
         "source_motif": "八尺大人",
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/8ed6beb22558.webp",
@@ -2732,9 +2732,81 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/054952f9d5f1.webp"
+          },
+          {
+            "seq": 38,
+            "scene_id": "hyaku-010-ending-01",
+            "story_number": 10,
+            "story_code": "SMH-010",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "承接010調查篇③週一下午16:36，四人在神木高中二樓窗邊見證白帽訪客揭曉「神木裁縫所｜四日身高體驗驗收單」，原來對方把夏風隨口許願想長到170且不用重買制服當成免費試穿委託；夏風因打鼓考量選擇結束試穿，在暖風中恢復161.0公分與合身舊制服，訪客留下五星驗收卡與「170.4cm 紀念」白帽小徽章後於晚霞中扶帽道別。事件圓滿落幕後，四人散步至巷口手搖飲店買飲料乾杯（穿插厭世橘貓新集點卡、甜度哲學與睡翻店貓無視夏風等日常副本），最後秋雪於騎樓木桌翻開神秘事件簿，見證011《鏡中的第四次點名》自動顯現與舞蹈鏡四人影書籤異常，012至100維持空白。",
+            "time_relation": "緊接前篇010調查篇③週一下午16:36，從16:37延續至黃昏17:28。四人仍穿著神木高中平日制服站在二樓靠窗走廊，聽見窗外戴白帽的高個子訪客輕聲喚出夏風本名後，窗玻璃浮出復古的「神木裁縫所｜四日身高體驗驗收單」，原來訪客是把夏風上週隨口說的『好想長到170而且不用重買制服』當成正式的免費試穿委託，才連量四天並貼心幫舊制服自動調整版型；驗收單還備註『續訂需自備超大鼓椅』。夏風想起練團膝蓋頂到小鼓的慘劇，笑著大喊選擇『結束試穿』，一陣帶著陽光棉布香的微風吹過，夏風制服邊緣白虛線輕閃後立刻恢復161.0公分，冬月拿黃色捲尺實測確認，後方柱子粉筆字也自動改成『161.0cm（已恢復原廠）』。白帽訪客在窗台留下蓋著『體驗完成 ★5.0』紅章的裁縫小卡與『170.4cm 紀念』純白刺繡布徽章，於夕陽樹梢間微微扶帽道別後消失無蹤。事件解決後，四人照約定散步出校門去巷口手搖飲店買飲料，坐在騎樓木桌旁慶祝乾杯；期間自然穿插飲料店厭世橘貓新集點卡、飲料甜度哲學、以及夏風蹲在騎樓逗睡翻的店貓卻被徹底無視等無關副本。最後秋雪從帆布包拿出神秘事件簿確認，發現011《鏡中的第四次點名》已自動顯現標題與內容，012至100仍維持空白，夾在書縫的葉子書籤更在黃昏燈影下投出舞蹈教室長鏡裡多出第四個舉手人影的奇異影子。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "xf",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/8b4aa089f3a8.webp",
+              "assets/hyaku/07197c068053.webp",
+              "assets/hyaku/56755a245025.webp",
+              "assets/hyaku/27293f956ca6.webp",
+              "assets/hyaku/603b66e46a53.webp",
+              "assets/hyaku/cb63c50cfe6a.webp",
+              "assets/hyaku/6c6356397ba4.webp",
+              "assets/hyaku/68d15770ddc7.webp",
+              "assets/hyaku/3c331111bfcc.webp",
+              "assets/hyaku/1820df90205f.webp",
+              "assets/hyaku/2a7c2281e59c.webp",
+              "assets/hyaku/6ffff4b8a60c.webp",
+              "assets/hyaku/f5d4980585ed.webp"
+            ],
+            "page_count": 13,
+            "photos": [
+              {
+                "id": "qx_window_receipt_glass",
+                "src": "assets/hyaku/a8cbca671178.webp"
+              },
+              {
+                "id": "xf_height_shrink_back",
+                "src": "assets/hyaku/af01a2e8e9e1.webp"
+              },
+              {
+                "id": "qx_sill_badge_farewell",
+                "src": "assets/hyaku/169d4650139e.webp"
+              },
+              {
+                "id": "xf_badge_selfie",
+                "src": "assets/hyaku/3deff544a1c7.webp"
+              },
+              {
+                "id": "ch_drink_shop_drinks",
+                "src": "assets/hyaku/f745e83d29ae.webp"
+              },
+              {
+                "id": "dy_xf_ignored_by_cat",
+                "src": "assets/hyaku/55c71045efc5.webp"
+              },
+              {
+                "id": "ch_four_girls_sunset_drinks",
+                "src": "assets/hyaku/84ee9ed271ff.webp"
+              },
+              {
+                "id": "qx_casebook_011_page",
+                "src": "assets/hyaku/5a6740d1c8a7.webp"
+              }
+            ],
+            "cover": "assets/hyaku/a8cbca671178.webp"
           }
         ],
-        "total_pages": 36
+        "total_pages": 49
       },
       {
         "number": 11,
@@ -2745,8 +2817,8 @@ window.FREQ404_DATA = {
         "summary": "舞蹈教室流傳著對鏡呼名的遊戲。第三次結束後，鏡中人會自行喊出第四個名字，而那個人當天根本沒有來學校。",
         "source_motif": "血腥瑪麗",
         "timeline": "現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -6104,10 +6176,82 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/054952f9d5f1.webp"
+      },
+      {
+        "seq": 38,
+        "scene_id": "hyaku-010-ending-01",
+        "story_number": 10,
+        "story_code": "SMH-010",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "承接010調查篇③週一下午16:36，四人在神木高中二樓窗邊見證白帽訪客揭曉「神木裁縫所｜四日身高體驗驗收單」，原來對方把夏風隨口許願想長到170且不用重買制服當成免費試穿委託；夏風因打鼓考量選擇結束試穿，在暖風中恢復161.0公分與合身舊制服，訪客留下五星驗收卡與「170.4cm 紀念」白帽小徽章後於晚霞中扶帽道別。事件圓滿落幕後，四人散步至巷口手搖飲店買飲料乾杯（穿插厭世橘貓新集點卡、甜度哲學與睡翻店貓無視夏風等日常副本），最後秋雪於騎樓木桌翻開神秘事件簿，見證011《鏡中的第四次點名》自動顯現與舞蹈鏡四人影書籤異常，012至100維持空白。",
+        "time_relation": "緊接前篇010調查篇③週一下午16:36，從16:37延續至黃昏17:28。四人仍穿著神木高中平日制服站在二樓靠窗走廊，聽見窗外戴白帽的高個子訪客輕聲喚出夏風本名後，窗玻璃浮出復古的「神木裁縫所｜四日身高體驗驗收單」，原來訪客是把夏風上週隨口說的『好想長到170而且不用重買制服』當成正式的免費試穿委託，才連量四天並貼心幫舊制服自動調整版型；驗收單還備註『續訂需自備超大鼓椅』。夏風想起練團膝蓋頂到小鼓的慘劇，笑著大喊選擇『結束試穿』，一陣帶著陽光棉布香的微風吹過，夏風制服邊緣白虛線輕閃後立刻恢復161.0公分，冬月拿黃色捲尺實測確認，後方柱子粉筆字也自動改成『161.0cm（已恢復原廠）』。白帽訪客在窗台留下蓋著『體驗完成 ★5.0』紅章的裁縫小卡與『170.4cm 紀念』純白刺繡布徽章，於夕陽樹梢間微微扶帽道別後消失無蹤。事件解決後，四人照約定散步出校門去巷口手搖飲店買飲料，坐在騎樓木桌旁慶祝乾杯；期間自然穿插飲料店厭世橘貓新集點卡、飲料甜度哲學、以及夏風蹲在騎樓逗睡翻的店貓卻被徹底無視等無關副本。最後秋雪從帆布包拿出神秘事件簿確認，發現011《鏡中的第四次點名》已自動顯現標題與內容，012至100仍維持空白，夾在書縫的葉子書籤更在黃昏燈影下投出舞蹈教室長鏡裡多出第四個舉手人影的奇異影子。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "xf",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/8b4aa089f3a8.webp",
+          "assets/hyaku/07197c068053.webp",
+          "assets/hyaku/56755a245025.webp",
+          "assets/hyaku/27293f956ca6.webp",
+          "assets/hyaku/603b66e46a53.webp",
+          "assets/hyaku/cb63c50cfe6a.webp",
+          "assets/hyaku/6c6356397ba4.webp",
+          "assets/hyaku/68d15770ddc7.webp",
+          "assets/hyaku/3c331111bfcc.webp",
+          "assets/hyaku/1820df90205f.webp",
+          "assets/hyaku/2a7c2281e59c.webp",
+          "assets/hyaku/6ffff4b8a60c.webp",
+          "assets/hyaku/f5d4980585ed.webp"
+        ],
+        "page_count": 13,
+        "photos": [
+          {
+            "id": "qx_window_receipt_glass",
+            "src": "assets/hyaku/a8cbca671178.webp"
+          },
+          {
+            "id": "xf_height_shrink_back",
+            "src": "assets/hyaku/af01a2e8e9e1.webp"
+          },
+          {
+            "id": "qx_sill_badge_farewell",
+            "src": "assets/hyaku/169d4650139e.webp"
+          },
+          {
+            "id": "xf_badge_selfie",
+            "src": "assets/hyaku/3deff544a1c7.webp"
+          },
+          {
+            "id": "ch_drink_shop_drinks",
+            "src": "assets/hyaku/f745e83d29ae.webp"
+          },
+          {
+            "id": "dy_xf_ignored_by_cat",
+            "src": "assets/hyaku/55c71045efc5.webp"
+          },
+          {
+            "id": "ch_four_girls_sunset_drinks",
+            "src": "assets/hyaku/84ee9ed271ff.webp"
+          },
+          {
+            "id": "qx_casebook_011_page",
+            "src": "assets/hyaku/5a6740d1c8a7.webp"
+          }
+        ],
+        "cover": "assets/hyaku/a8cbca671178.webp"
       }
     ],
     "published_count": 10,
-    "total_chapter_count": 37,
+    "total_chapter_count": 38,
     "total_story_count": 100
   },
   "gallery": {
