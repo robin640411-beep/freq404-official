@@ -3136,9 +3136,90 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/db18158f1dd5.webp"
+          },
+          {
+            "seq": 43,
+            "scene_id": "hyaku-012-investigation-01",
+            "story_number": 12,
+            "story_code": "SMH-012",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "SMH-012《比本人早到的同學》調查篇①（週四15:12–16:00，Lv.3感官與日常侵蝕）。夏風靠早到版自己畫的紅線重點考出數學94分，卻接連遭遇無意識買無糖燕麥奶、字跡自動變工整等日常侵蝕；春花查出圖書館放學自習預約表早在07:45開館前即預簽夏風（A3靠窗）與多位高二同學；冬月在走廊以黑筆塗改淡黃色便利貼時，墨水竟如水珠滑開並浮出新藍字提醒別遲到。放學後三人試圖逃離校園至神木車站前廣場，卻見夏風鏡頭裡的車站路牌變成「往神木高中圖書館A3靠窗座」且雙腳自動想回頭；春花同時拍下二樓圖書館A3座上的早到夏風已備好兩瓶燕麥奶微笑揮手，並在車站郵筒旁再次偶遇無領巾熊貓眼柯基（阿魯未收編伏筆）。四人最終決定在16:10前一同回圖書館會面，全篇共86則訊息、9張生活照（含4張關鍵異常照、1張迷你橘子副本照、1張阿魯背景伏筆照）與21張本人貼圖。",
+            "time_relation": "緊接前篇012發現篇（週四07:42–08:13早課前真假夏風在教室後門會師、早到夏風消散並留下實體便利貼與手機鎖定行程），時間來到同一天週四下午15:12至16:00（第七節下課至放學前夕，距離被鎖定的16:10圖書館自習只剩十分鐘）。第七節數學老師發回早上的小考卷，夏風靠著早到版自己畫的紅線重點竟然考出破天荒的94分，開心自拍炫耀之餘，卻發現Lv.3感官與日常侵蝕悄悄發作——她明明衝去合作社想買大冰奶配點心，回神時手裡卻莫名拿著無糖燕麥奶跟原味堅果。期間秋雪順手在群組插播自己包包裡一顆比陶土貓阿待還迷你的小橘子引發短暫支線閒聊。接著春花從校內圖書館回報新發現：圖書館入口的放學自習預約名單上，早在07:45開館前就已用工整藍字預簽了夏風（A3靠窗座）與高二阿傑等人的名字。冬月與秋雪在走廊測試那張淡黃色便利貼，冬月用黑筆想把「16:10圖書館」劃掉改成練團室，墨水竟像水珠般滑開，紙底還自動浮出一行新藍字提醒別遲到。15:42下課鐘響後，夏風決定搶先逃離校園直奔神木車站前廣場的練團與鹽酥雞路線，卻在車站廣場驚見路口公車站牌與方向路標在自己鏡頭裡竟變成「往神木高中圖書館A3靠窗座」，雙腳還忍不住想往回走；同時剛經過校園中庭的春花拍下二樓圖書館A3靠窗位上「早到夏風」早已擺好兩瓶無糖燕麥奶對窗外微笑揮手的奇景，並在抵達車站廣場時再次遇見無領巾熊貓眼柯基（阿魯未收編伏筆）蹲在長椅旁對這群高中生投以無語死魚眼。眼看距離16:10只剩十分鐘，四人決定乾脆一起回圖書館見證這場放學對決，為結局篇埋下懸念。",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/7c247ce2c3b7.webp",
+              "assets/hyaku/4405aeb542c2.webp",
+              "assets/hyaku/7c03e4bb5065.webp",
+              "assets/hyaku/a54836c76621.webp",
+              "assets/hyaku/f957744adf95.webp",
+              "assets/hyaku/e61eabcd55cb.webp",
+              "assets/hyaku/86c25c131f67.webp",
+              "assets/hyaku/863419a68b0d.webp",
+              "assets/hyaku/4bc2862a8ee4.webp",
+              "assets/hyaku/39afa8fa3979.webp",
+              "assets/hyaku/fa05167cf4c3.webp",
+              "assets/hyaku/b1beaff42b3c.webp",
+              "assets/hyaku/9dc229a1950f.webp",
+              "assets/hyaku/7f8f1e3818c4.webp",
+              "assets/hyaku/b0247c1bc94b.webp",
+              "assets/hyaku/83d0981edbeb.webp",
+              "assets/hyaku/aa5739861a51.webp",
+              "assets/hyaku/6d8c707e8b85.webp"
+            ],
+            "page_count": 18,
+            "photos": [
+              {
+                "id": "xf_math_quiz_94_selfie",
+                "src": "assets/hyaku/c1f644aee424.webp"
+              },
+              {
+                "id": "xf_oat_milk_betrayal_selfie",
+                "src": "assets/hyaku/26c44f99e769.webp"
+              },
+              {
+                "id": "qx_mini_tangerine_adai",
+                "src": "assets/hyaku/0b92f0627ec2.webp"
+              },
+              {
+                "id": "ch_library_roster_anomaly",
+                "src": "assets/hyaku/d70448f690b3.webp"
+              },
+              {
+                "id": "qx_sticky_note_ink_anomaly",
+                "src": "assets/hyaku/ff2448d86aa7.webp"
+              },
+              {
+                "id": "qx_station_plaza_escape_candid",
+                "src": "assets/hyaku/636fc2d183c2.webp"
+              },
+              {
+                "id": "xf_station_sign_anomaly",
+                "src": "assets/hyaku/d3b9e869c6ee.webp"
+              },
+              {
+                "id": "ch_library_window_early_xf_anomaly",
+                "src": "assets/hyaku/434015963e30.webp"
+              },
+              {
+                "id": "ch_alu_station_plaza_cameo",
+                "src": "assets/hyaku/2b8c25e870df.webp"
+              }
+            ],
+            "cover": "assets/hyaku/c1f644aee424.webp"
           }
         ],
-        "total_pages": 14
+        "total_pages": 32
       },
       {
         "number": 13,
@@ -6846,10 +6927,91 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/db18158f1dd5.webp"
+      },
+      {
+        "seq": 43,
+        "scene_id": "hyaku-012-investigation-01",
+        "story_number": 12,
+        "story_code": "SMH-012",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "SMH-012《比本人早到的同學》調查篇①（週四15:12–16:00，Lv.3感官與日常侵蝕）。夏風靠早到版自己畫的紅線重點考出數學94分，卻接連遭遇無意識買無糖燕麥奶、字跡自動變工整等日常侵蝕；春花查出圖書館放學自習預約表早在07:45開館前即預簽夏風（A3靠窗）與多位高二同學；冬月在走廊以黑筆塗改淡黃色便利貼時，墨水竟如水珠滑開並浮出新藍字提醒別遲到。放學後三人試圖逃離校園至神木車站前廣場，卻見夏風鏡頭裡的車站路牌變成「往神木高中圖書館A3靠窗座」且雙腳自動想回頭；春花同時拍下二樓圖書館A3座上的早到夏風已備好兩瓶燕麥奶微笑揮手，並在車站郵筒旁再次偶遇無領巾熊貓眼柯基（阿魯未收編伏筆）。四人最終決定在16:10前一同回圖書館會面，全篇共86則訊息、9張生活照（含4張關鍵異常照、1張迷你橘子副本照、1張阿魯背景伏筆照）與21張本人貼圖。",
+        "time_relation": "緊接前篇012發現篇（週四07:42–08:13早課前真假夏風在教室後門會師、早到夏風消散並留下實體便利貼與手機鎖定行程），時間來到同一天週四下午15:12至16:00（第七節下課至放學前夕，距離被鎖定的16:10圖書館自習只剩十分鐘）。第七節數學老師發回早上的小考卷，夏風靠著早到版自己畫的紅線重點竟然考出破天荒的94分，開心自拍炫耀之餘，卻發現Lv.3感官與日常侵蝕悄悄發作——她明明衝去合作社想買大冰奶配點心，回神時手裡卻莫名拿著無糖燕麥奶跟原味堅果。期間秋雪順手在群組插播自己包包裡一顆比陶土貓阿待還迷你的小橘子引發短暫支線閒聊。接著春花從校內圖書館回報新發現：圖書館入口的放學自習預約名單上，早在07:45開館前就已用工整藍字預簽了夏風（A3靠窗座）與高二阿傑等人的名字。冬月與秋雪在走廊測試那張淡黃色便利貼，冬月用黑筆想把「16:10圖書館」劃掉改成練團室，墨水竟像水珠般滑開，紙底還自動浮出一行新藍字提醒別遲到。15:42下課鐘響後，夏風決定搶先逃離校園直奔神木車站前廣場的練團與鹽酥雞路線，卻在車站廣場驚見路口公車站牌與方向路標在自己鏡頭裡竟變成「往神木高中圖書館A3靠窗座」，雙腳還忍不住想往回走；同時剛經過校園中庭的春花拍下二樓圖書館A3靠窗位上「早到夏風」早已擺好兩瓶無糖燕麥奶對窗外微笑揮手的奇景，並在抵達車站廣場時再次遇見無領巾熊貓眼柯基（阿魯未收編伏筆）蹲在長椅旁對這群高中生投以無語死魚眼。眼看距離16:10只剩十分鐘，四人決定乾脆一起回圖書館見證這場放學對決，為結局篇埋下懸念。",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/7c247ce2c3b7.webp",
+          "assets/hyaku/4405aeb542c2.webp",
+          "assets/hyaku/7c03e4bb5065.webp",
+          "assets/hyaku/a54836c76621.webp",
+          "assets/hyaku/f957744adf95.webp",
+          "assets/hyaku/e61eabcd55cb.webp",
+          "assets/hyaku/86c25c131f67.webp",
+          "assets/hyaku/863419a68b0d.webp",
+          "assets/hyaku/4bc2862a8ee4.webp",
+          "assets/hyaku/39afa8fa3979.webp",
+          "assets/hyaku/fa05167cf4c3.webp",
+          "assets/hyaku/b1beaff42b3c.webp",
+          "assets/hyaku/9dc229a1950f.webp",
+          "assets/hyaku/7f8f1e3818c4.webp",
+          "assets/hyaku/b0247c1bc94b.webp",
+          "assets/hyaku/83d0981edbeb.webp",
+          "assets/hyaku/aa5739861a51.webp",
+          "assets/hyaku/6d8c707e8b85.webp"
+        ],
+        "page_count": 18,
+        "photos": [
+          {
+            "id": "xf_math_quiz_94_selfie",
+            "src": "assets/hyaku/c1f644aee424.webp"
+          },
+          {
+            "id": "xf_oat_milk_betrayal_selfie",
+            "src": "assets/hyaku/26c44f99e769.webp"
+          },
+          {
+            "id": "qx_mini_tangerine_adai",
+            "src": "assets/hyaku/0b92f0627ec2.webp"
+          },
+          {
+            "id": "ch_library_roster_anomaly",
+            "src": "assets/hyaku/d70448f690b3.webp"
+          },
+          {
+            "id": "qx_sticky_note_ink_anomaly",
+            "src": "assets/hyaku/ff2448d86aa7.webp"
+          },
+          {
+            "id": "qx_station_plaza_escape_candid",
+            "src": "assets/hyaku/636fc2d183c2.webp"
+          },
+          {
+            "id": "xf_station_sign_anomaly",
+            "src": "assets/hyaku/d3b9e869c6ee.webp"
+          },
+          {
+            "id": "ch_library_window_early_xf_anomaly",
+            "src": "assets/hyaku/434015963e30.webp"
+          },
+          {
+            "id": "ch_alu_station_plaza_cameo",
+            "src": "assets/hyaku/2b8c25e870df.webp"
+          }
+        ],
+        "cover": "assets/hyaku/c1f644aee424.webp"
       }
     ],
     "published_count": 12,
-    "total_chapter_count": 42,
+    "total_chapter_count": 43,
     "total_story_count": 100
   },
   "gallery": {
