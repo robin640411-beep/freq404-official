@@ -2817,7 +2817,7 @@ window.FREQ404_DATA = {
         "summary": "舞蹈教室流傳著對鏡呼名的遊戲。第三次結束後，鏡中人會自行喊出第四個名字，而那個人當天根本沒有來學校。",
         "source_motif": "血腥瑪麗",
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/8a065f7af4fa.webp",
@@ -2970,9 +2970,84 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/a6372b6fd909.webp"
+          },
+          {
+            "seq": 41,
+            "scene_id": "hyaku-011-ending-01",
+            "story_number": 11,
+            "story_code": "SMH-011",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "SMH-011《鏡中的第四次點名》結局篇初稿已完成。週三放學後，春花本人穿平日制服到校，四人前往活動中心二樓舞蹈教室「臨櫃銷假」，在鏡中遇見代班春花架起臨時櫃檯要求雙重驗證。四人依序重跑點名並由春花本人高舉右手喊「到」完成交接，鏡中代班春花化為白霧微笑退場，取消【全勤值日生方案】，僅在鏡框角落留下一張「全勤代理結案 ✓（4號）」小貼紙。離開活動中心時再次拍到無領巾熊貓眼柯基（阿魯）回眸嫌棄離去。四人至老街傳統豆花店慶祝時，秋雪確認事件簿顯現 012《比本人早到的同學》與雙重剪影葉影（013–100 仍空白）；隨即因四碗極端配料豆花引爆「豆花派系大戰與芋圓盲測」無關支線徹底接管群聊（共 87 則訊息、8 張生活照含 4 張關鍵異常照、21 張本人貼圖），以秋雪拿粉圓偷襲盲測夏風、四人笑著去買炸地瓜球自然收尾。",
+            "time_relation": "緊接前篇011調查篇週二傍晚之約，時間來到隔天週三放學後16:05至16:52。今天春花本人終於回來上學並穿著神木高中平日制服，夏風也乖乖把聯絡簿交出去。四人放學後照約定前往活動中心二樓舞蹈教室辦理「臨櫃銷假」。推開門面對落地大鏡子時，鏡中竟然多出一個半透明課桌組成的「鏡面代點名處」臨時櫃檯，鏡中制服春花笑咪咪舉牌要求抽號碼牌，並表示須由昨日發起點名的三人確認交接、且由本人完成第四次點名才能取消【全勤值日生方案】。四人在鏡前站成一排，由夏風、秋雪、冬月依序喊完三次名，最後由春花本人大聲舉手喊出「葉郁萱，到！」。鏡中代班春花這才如釋重負地化作柔和白霧消散，鏡面浮現「交接完成 ✓ 已取消全勤值日生方案」與「感謝好評，下次請假再找我們☆」，鏡子隨即恢復正常，只在鏡框角落留下一張實體迷你白色「全勤代理結案 ✓」小貼紙作為奇妙餘韻。四人離開活動中心一樓時，再次在花圃矮牆邊瞥見那隻無領巾的短腿熊貓眼柯基（阿魯未收編前的背景路過伏筆）回頭嫌棄地瞥了二樓一眼後溜走。隨後四人走到神木鎮老街傳統手工豆花店吃點心慶祝退訂成功，秋雪翻開神秘事件簿確認011已解決，發現012《比本人早到的同學》正式顯現標題與內容，葉子書籤更投出「教室座位與門口走廊同時出現兩個相同學生剪影」的奇妙影子。然而豆花一端上桌，夏風一眼震驚於冬月「只加紅豆的極簡豆花」與秋雪「把豆花切方塊」的吃法，四人瞬間引爆豆花配料派系大戰與「芋圓地瓜圓盲測」無關支線，徹底接管群聊，完全把鏡子點名與012事件簿拋諸腦後，一路笑鬧著決定等等順路去買炸地瓜球，自然收尾。",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/8fcf67053902.webp",
+              "assets/hyaku/9e3a4405777a.webp",
+              "assets/hyaku/bccdcb3f1035.webp",
+              "assets/hyaku/49096f2b575e.webp",
+              "assets/hyaku/95867e9c316a.webp",
+              "assets/hyaku/16982698ca79.webp",
+              "assets/hyaku/d65e45ca3280.webp",
+              "assets/hyaku/60be7b0bfc52.webp",
+              "assets/hyaku/5e23856b23f1.webp",
+              "assets/hyaku/41b232e6935e.webp",
+              "assets/hyaku/aaf9cb7bb8c1.webp",
+              "assets/hyaku/01065d1d31e9.webp",
+              "assets/hyaku/54fd69bc3446.webp",
+              "assets/hyaku/35621b6a815f.webp",
+              "assets/hyaku/d3c0abcac4a8.webp",
+              "assets/hyaku/df383bc33e2c.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "xf_contact_book_selfie",
+                "src": "assets/hyaku/2188264993da.webp"
+              },
+              {
+                "id": "qx_mirror_counter_anomaly",
+                "src": "assets/hyaku/42039465097c.webp"
+              },
+              {
+                "id": "dy_fourth_rollcall_handover",
+                "src": "assets/hyaku/714e4153fb9d.webp"
+              },
+              {
+                "id": "ch_mirror_cleared_sticker",
+                "src": "assets/hyaku/4fd8d247e874.webp"
+              },
+              {
+                "id": "ch_alu_walkaway_corgi",
+                "src": "assets/hyaku/9091736f96c9.webp"
+              },
+              {
+                "id": "qx_casebook_012_page",
+                "src": "assets/hyaku/da4f812afd16.webp"
+              },
+              {
+                "id": "xf_douhua_toppings_bowl",
+                "src": "assets/hyaku/3e64c19dca98.webp"
+              },
+              {
+                "id": "ch_xf_blind_test_reaction",
+                "src": "assets/hyaku/715c3b0ac32c.webp"
+              }
+            ],
+            "cover": "assets/hyaku/2188264993da.webp"
           }
         ],
-        "total_pages": 30
+        "total_pages": 46
       },
       {
         "number": 12,
@@ -2983,8 +3058,8 @@ window.FREQ404_DATA = {
         "summary": "每天第一節課前，總有一名同學已坐在座位上，真正的本人卻還在走廊。兩人都能回答昨天的事情，只有對今天放學後的安排完全不同。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -6547,10 +6622,85 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/a6372b6fd909.webp"
+      },
+      {
+        "seq": 41,
+        "scene_id": "hyaku-011-ending-01",
+        "story_number": 11,
+        "story_code": "SMH-011",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "SMH-011《鏡中的第四次點名》結局篇初稿已完成。週三放學後，春花本人穿平日制服到校，四人前往活動中心二樓舞蹈教室「臨櫃銷假」，在鏡中遇見代班春花架起臨時櫃檯要求雙重驗證。四人依序重跑點名並由春花本人高舉右手喊「到」完成交接，鏡中代班春花化為白霧微笑退場，取消【全勤值日生方案】，僅在鏡框角落留下一張「全勤代理結案 ✓（4號）」小貼紙。離開活動中心時再次拍到無領巾熊貓眼柯基（阿魯）回眸嫌棄離去。四人至老街傳統豆花店慶祝時，秋雪確認事件簿顯現 012《比本人早到的同學》與雙重剪影葉影（013–100 仍空白）；隨即因四碗極端配料豆花引爆「豆花派系大戰與芋圓盲測」無關支線徹底接管群聊（共 87 則訊息、8 張生活照含 4 張關鍵異常照、21 張本人貼圖），以秋雪拿粉圓偷襲盲測夏風、四人笑著去買炸地瓜球自然收尾。",
+        "time_relation": "緊接前篇011調查篇週二傍晚之約，時間來到隔天週三放學後16:05至16:52。今天春花本人終於回來上學並穿著神木高中平日制服，夏風也乖乖把聯絡簿交出去。四人放學後照約定前往活動中心二樓舞蹈教室辦理「臨櫃銷假」。推開門面對落地大鏡子時，鏡中竟然多出一個半透明課桌組成的「鏡面代點名處」臨時櫃檯，鏡中制服春花笑咪咪舉牌要求抽號碼牌，並表示須由昨日發起點名的三人確認交接、且由本人完成第四次點名才能取消【全勤值日生方案】。四人在鏡前站成一排，由夏風、秋雪、冬月依序喊完三次名，最後由春花本人大聲舉手喊出「葉郁萱，到！」。鏡中代班春花這才如釋重負地化作柔和白霧消散，鏡面浮現「交接完成 ✓ 已取消全勤值日生方案」與「感謝好評，下次請假再找我們☆」，鏡子隨即恢復正常，只在鏡框角落留下一張實體迷你白色「全勤代理結案 ✓」小貼紙作為奇妙餘韻。四人離開活動中心一樓時，再次在花圃矮牆邊瞥見那隻無領巾的短腿熊貓眼柯基（阿魯未收編前的背景路過伏筆）回頭嫌棄地瞥了二樓一眼後溜走。隨後四人走到神木鎮老街傳統手工豆花店吃點心慶祝退訂成功，秋雪翻開神秘事件簿確認011已解決，發現012《比本人早到的同學》正式顯現標題與內容，葉子書籤更投出「教室座位與門口走廊同時出現兩個相同學生剪影」的奇妙影子。然而豆花一端上桌，夏風一眼震驚於冬月「只加紅豆的極簡豆花」與秋雪「把豆花切方塊」的吃法，四人瞬間引爆豆花配料派系大戰與「芋圓地瓜圓盲測」無關支線，徹底接管群聊，完全把鏡子點名與012事件簿拋諸腦後，一路笑鬧著決定等等順路去買炸地瓜球，自然收尾。",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/8fcf67053902.webp",
+          "assets/hyaku/9e3a4405777a.webp",
+          "assets/hyaku/bccdcb3f1035.webp",
+          "assets/hyaku/49096f2b575e.webp",
+          "assets/hyaku/95867e9c316a.webp",
+          "assets/hyaku/16982698ca79.webp",
+          "assets/hyaku/d65e45ca3280.webp",
+          "assets/hyaku/60be7b0bfc52.webp",
+          "assets/hyaku/5e23856b23f1.webp",
+          "assets/hyaku/41b232e6935e.webp",
+          "assets/hyaku/aaf9cb7bb8c1.webp",
+          "assets/hyaku/01065d1d31e9.webp",
+          "assets/hyaku/54fd69bc3446.webp",
+          "assets/hyaku/35621b6a815f.webp",
+          "assets/hyaku/d3c0abcac4a8.webp",
+          "assets/hyaku/df383bc33e2c.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "xf_contact_book_selfie",
+            "src": "assets/hyaku/2188264993da.webp"
+          },
+          {
+            "id": "qx_mirror_counter_anomaly",
+            "src": "assets/hyaku/42039465097c.webp"
+          },
+          {
+            "id": "dy_fourth_rollcall_handover",
+            "src": "assets/hyaku/714e4153fb9d.webp"
+          },
+          {
+            "id": "ch_mirror_cleared_sticker",
+            "src": "assets/hyaku/4fd8d247e874.webp"
+          },
+          {
+            "id": "ch_alu_walkaway_corgi",
+            "src": "assets/hyaku/9091736f96c9.webp"
+          },
+          {
+            "id": "qx_casebook_012_page",
+            "src": "assets/hyaku/da4f812afd16.webp"
+          },
+          {
+            "id": "xf_douhua_toppings_bowl",
+            "src": "assets/hyaku/3e64c19dca98.webp"
+          },
+          {
+            "id": "ch_xf_blind_test_reaction",
+            "src": "assets/hyaku/715c3b0ac32c.webp"
+          }
+        ],
+        "cover": "assets/hyaku/2188264993da.webp"
       }
     ],
     "published_count": 11,
-    "total_chapter_count": 40,
+    "total_chapter_count": 41,
     "total_story_count": 100
   },
   "gallery": {
