@@ -3217,9 +3217,84 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/c1f644aee424.webp"
+          },
+          {
+            "seq": 44,
+            "scene_id": "hyaku-012-investigation-02",
+            "story_number": 12,
+            "story_code": "SMH-012",
+            "stage": "investigation",
+            "part": 2,
+            "stage_label": "調查篇②",
+            "summary": "緊接前篇012調查篇①（週四16:01四人從神木車站前廣場趕回校門口準備上二樓圖書館會面），時間接續為同一天週四16:03至16:35。四人躡手躡腳走進神木高中二樓圖書館並改以群組靜音連線，走到A3靠窗座卻發現早到夏風剛暫時離開，但空椅子前竟投射出雙馬尾低頭寫筆記的陽光剪影，桌上還整齊擺著兩瓶無糖燕麥奶與寫著「去幫妳借下週段考歷屆題，16:15回來」的工整藍字便利貼。同時春花在B區拍到高二阿傑的早到分身正端坐抄英文、窗玻璃卻沒有倒影，而窗外操場上真正的阿傑本人正熱血打籃球；冬月也拍到A3桌上筆記旁壓著一張印有未來時間「16:14」的借書收據（當下才16:11），確認這群早到同學不只是早到，連時間軸都略微超前且毫無惡意。16:14四人先退到二樓走廊陽台避鋒頭，春花向下拍到無領巾熊貓眼柯基（阿魯未收編伏筆）竟一路跟回學校、趴在圖書館一樓石階攤成吐司般投以嫌棄死魚眼。隨後秋雪在走廊盡頭的老舊飲料販賣機發現一個手寫粉紅紙條的「神秘飲品 $20」盲盒按鈕，瞬間引爆四人熱烈討論並徹底接管整串群聊（side_thread_takeover）：四人接力投幣開箱盲盒飲料（夏風抽中古早味蘆筍汁、秋雪抽中黑松沙士、春花抽中微溫紅豆湯、冬月抽中仙草蜜），靠在金色夕陽走廊欄杆邊乾杯評比CP值與明天午休再戰計畫，徹底把圖書館A3座位上即將回來的早到夏風拋在腦後，事件留待結局篇收束。",
+            "time_relation": "緊接前篇012調查篇①（週四16:01四人從神木車站前廣場趕回校門口準備上二樓圖書館會面），時間接續為同一天週四16:03至16:35。四人躡手躡腳走進神木高中二樓圖書館並改以群組靜音連線，走到A3靠窗座卻發現早到夏風剛暫時離開，但空椅子前竟投射出雙馬尾低頭寫筆記的陽光剪影，桌上還整齊擺著兩瓶無糖燕麥奶與寫著「去幫妳借下週段考歷屆題，16:15回來」的工整藍字便利貼。同時春花在B區拍到高二阿傑的早到分身正端坐抄英文、窗玻璃卻沒有倒影，而窗外操場上真正的阿傑本人正熱血打籃球；冬月也拍到A3桌上筆記旁壓著一張印有未來時間「16:14」的借書收據（當下才16:11），確認這群早到同學不只是早到，連時間軸都略微超前且毫無惡意。16:14四人先退到二樓走廊陽台避鋒頭，春花向下拍到無領巾熊貓眼柯基（阿魯未收編伏筆）竟一路跟回學校、趴在圖書館一樓石階攤成吐司般投以嫌棄死魚眼。隨後秋雪在走廊盡頭的老舊飲料販賣機發現一個手寫粉紅紙條的「神秘飲品 $20」盲盒按鈕，瞬間引爆四人熱烈討論並徹底接管整串群聊（side_thread_takeover）：四人接力投幣開箱盲盒飲料（夏風抽中古早味蘆筍汁、秋雪抽中黑松沙士、春花抽中微溫紅豆湯、冬月抽中仙草蜜），靠在金色夕陽走廊欄杆邊乾杯評比CP值與明天午休再戰計畫，徹底把圖書館A3座位上即將回來的早到夏風拋在腦後，事件留待結局篇收束。",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/1d71a5ea8925.webp",
+              "assets/hyaku/1ae403a1e6f1.webp",
+              "assets/hyaku/8374050dc891.webp",
+              "assets/hyaku/97cea3d42cfe.webp",
+              "assets/hyaku/ce851d7cc6e6.webp",
+              "assets/hyaku/fdfa900309ed.webp",
+              "assets/hyaku/abc32d3609e9.webp",
+              "assets/hyaku/ba22853019d0.webp",
+              "assets/hyaku/f148f7cf65c5.webp",
+              "assets/hyaku/a89961b75f89.webp",
+              "assets/hyaku/5c7a1734a10a.webp",
+              "assets/hyaku/df686f02611e.webp",
+              "assets/hyaku/730a2471859b.webp",
+              "assets/hyaku/1beb4a840c58.webp",
+              "assets/hyaku/d4bc8c65b13f.webp",
+              "assets/hyaku/099c5f8c29fb.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "xf_a3_desk_anomaly",
+                "src": "assets/hyaku/d7c46034b8bf.webp"
+              },
+              {
+                "id": "qx_xf_frozen_by_a3",
+                "src": "assets/hyaku/b64e9b6fa179.webp"
+              },
+              {
+                "id": "ch_b1_ajie_double_anomaly",
+                "src": "assets/hyaku/4223a00b81c4.webp"
+              },
+              {
+                "id": "dy_math_notes_future_time_anomaly",
+                "src": "assets/hyaku/a3e97d4c5c40.webp"
+              },
+              {
+                "id": "ch_alu_library_stairs_cameo",
+                "src": "assets/hyaku/c2d198389ee0.webp"
+              },
+              {
+                "id": "qx_vending_machine_mystery_drink",
+                "src": "assets/hyaku/4c45a66c8bd0.webp"
+              },
+              {
+                "id": "xf_mystery_can_selfie",
+                "src": "assets/hyaku/7d153183ef48.webp"
+              },
+              {
+                "id": "ch_four_mystery_drinks_lineup",
+                "src": "assets/hyaku/36f2e10f5fc5.webp"
+              }
+            ],
+            "cover": "assets/hyaku/d7c46034b8bf.webp"
           }
         ],
-        "total_pages": 32
+        "total_pages": 48
       },
       {
         "number": 13,
@@ -7008,10 +7083,85 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/c1f644aee424.webp"
+      },
+      {
+        "seq": 44,
+        "scene_id": "hyaku-012-investigation-02",
+        "story_number": 12,
+        "story_code": "SMH-012",
+        "stage": "investigation",
+        "part": 2,
+        "stage_label": "調查篇②",
+        "summary": "緊接前篇012調查篇①（週四16:01四人從神木車站前廣場趕回校門口準備上二樓圖書館會面），時間接續為同一天週四16:03至16:35。四人躡手躡腳走進神木高中二樓圖書館並改以群組靜音連線，走到A3靠窗座卻發現早到夏風剛暫時離開，但空椅子前竟投射出雙馬尾低頭寫筆記的陽光剪影，桌上還整齊擺著兩瓶無糖燕麥奶與寫著「去幫妳借下週段考歷屆題，16:15回來」的工整藍字便利貼。同時春花在B區拍到高二阿傑的早到分身正端坐抄英文、窗玻璃卻沒有倒影，而窗外操場上真正的阿傑本人正熱血打籃球；冬月也拍到A3桌上筆記旁壓著一張印有未來時間「16:14」的借書收據（當下才16:11），確認這群早到同學不只是早到，連時間軸都略微超前且毫無惡意。16:14四人先退到二樓走廊陽台避鋒頭，春花向下拍到無領巾熊貓眼柯基（阿魯未收編伏筆）竟一路跟回學校、趴在圖書館一樓石階攤成吐司般投以嫌棄死魚眼。隨後秋雪在走廊盡頭的老舊飲料販賣機發現一個手寫粉紅紙條的「神秘飲品 $20」盲盒按鈕，瞬間引爆四人熱烈討論並徹底接管整串群聊（side_thread_takeover）：四人接力投幣開箱盲盒飲料（夏風抽中古早味蘆筍汁、秋雪抽中黑松沙士、春花抽中微溫紅豆湯、冬月抽中仙草蜜），靠在金色夕陽走廊欄杆邊乾杯評比CP值與明天午休再戰計畫，徹底把圖書館A3座位上即將回來的早到夏風拋在腦後，事件留待結局篇收束。",
+        "time_relation": "緊接前篇012調查篇①（週四16:01四人從神木車站前廣場趕回校門口準備上二樓圖書館會面），時間接續為同一天週四16:03至16:35。四人躡手躡腳走進神木高中二樓圖書館並改以群組靜音連線，走到A3靠窗座卻發現早到夏風剛暫時離開，但空椅子前竟投射出雙馬尾低頭寫筆記的陽光剪影，桌上還整齊擺著兩瓶無糖燕麥奶與寫著「去幫妳借下週段考歷屆題，16:15回來」的工整藍字便利貼。同時春花在B區拍到高二阿傑的早到分身正端坐抄英文、窗玻璃卻沒有倒影，而窗外操場上真正的阿傑本人正熱血打籃球；冬月也拍到A3桌上筆記旁壓著一張印有未來時間「16:14」的借書收據（當下才16:11），確認這群早到同學不只是早到，連時間軸都略微超前且毫無惡意。16:14四人先退到二樓走廊陽台避鋒頭，春花向下拍到無領巾熊貓眼柯基（阿魯未收編伏筆）竟一路跟回學校、趴在圖書館一樓石階攤成吐司般投以嫌棄死魚眼。隨後秋雪在走廊盡頭的老舊飲料販賣機發現一個手寫粉紅紙條的「神秘飲品 $20」盲盒按鈕，瞬間引爆四人熱烈討論並徹底接管整串群聊（side_thread_takeover）：四人接力投幣開箱盲盒飲料（夏風抽中古早味蘆筍汁、秋雪抽中黑松沙士、春花抽中微溫紅豆湯、冬月抽中仙草蜜），靠在金色夕陽走廊欄杆邊乾杯評比CP值與明天午休再戰計畫，徹底把圖書館A3座位上即將回來的早到夏風拋在腦後，事件留待結局篇收束。",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/1d71a5ea8925.webp",
+          "assets/hyaku/1ae403a1e6f1.webp",
+          "assets/hyaku/8374050dc891.webp",
+          "assets/hyaku/97cea3d42cfe.webp",
+          "assets/hyaku/ce851d7cc6e6.webp",
+          "assets/hyaku/fdfa900309ed.webp",
+          "assets/hyaku/abc32d3609e9.webp",
+          "assets/hyaku/ba22853019d0.webp",
+          "assets/hyaku/f148f7cf65c5.webp",
+          "assets/hyaku/a89961b75f89.webp",
+          "assets/hyaku/5c7a1734a10a.webp",
+          "assets/hyaku/df686f02611e.webp",
+          "assets/hyaku/730a2471859b.webp",
+          "assets/hyaku/1beb4a840c58.webp",
+          "assets/hyaku/d4bc8c65b13f.webp",
+          "assets/hyaku/099c5f8c29fb.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "xf_a3_desk_anomaly",
+            "src": "assets/hyaku/d7c46034b8bf.webp"
+          },
+          {
+            "id": "qx_xf_frozen_by_a3",
+            "src": "assets/hyaku/b64e9b6fa179.webp"
+          },
+          {
+            "id": "ch_b1_ajie_double_anomaly",
+            "src": "assets/hyaku/4223a00b81c4.webp"
+          },
+          {
+            "id": "dy_math_notes_future_time_anomaly",
+            "src": "assets/hyaku/a3e97d4c5c40.webp"
+          },
+          {
+            "id": "ch_alu_library_stairs_cameo",
+            "src": "assets/hyaku/c2d198389ee0.webp"
+          },
+          {
+            "id": "qx_vending_machine_mystery_drink",
+            "src": "assets/hyaku/4c45a66c8bd0.webp"
+          },
+          {
+            "id": "xf_mystery_can_selfie",
+            "src": "assets/hyaku/7d153183ef48.webp"
+          },
+          {
+            "id": "ch_four_mystery_drinks_lineup",
+            "src": "assets/hyaku/36f2e10f5fc5.webp"
+          }
+        ],
+        "cover": "assets/hyaku/d7c46034b8bf.webp"
       }
     ],
     "published_count": 12,
-    "total_chapter_count": 43,
+    "total_chapter_count": 44,
     "total_story_count": 100
   },
   "gallery": {
