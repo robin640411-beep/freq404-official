@@ -3712,12 +3712,112 @@ window.FREQ404_DATA = {
         "summary": "操場另一端有個不斷扭動的白色身影。遠看像晾曬的布，越想辨認動作的人，越會忘記人類正常走路應該是什麼樣子。",
         "source_motif": "扭來扭去／Kunekune",
         "timeline": "現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/baac40ef68ab.webp",
+        "chapters": [
+          {
+            "seq": 49,
+            "scene_id": "hyaku-014-discovery-01",
+            "story_number": 14,
+            "story_code": "SMH-014",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "接續前篇013結局篇（週五黃昏春花用暖米白淺咖格紋便當包巾收編阿魯、事件簿左頁已浮現014《不能看懂的白影》標題與簡介，眾人吃車輪餅散會）。本篇為接下來的週末連假晴朗上午10:12至11:18，頻率404四人換上輕便旅遊便服，帶著脖繫春花格紋便當包巾的新成員阿魯，難得從山上小鎮「神木鎮」搭車南下，前往南台灣著名景點「屏東墾丁國家公園、鵝鑾鼻燈塔與龍磐公園大草原」進行海邊小旅行。10:12抵達鵝鑾鼻燈塔大草原打卡自拍，綁著便當包巾的阿魯立刻對春花瘋狂毒舌吐槽兼說教，由春花笑咪咪在群組翻譯；10:25春花在入口冰品攤買屏東古早味綠豆蒜時，親切的攤位阿姨與旁人完全沒聽過「神木鎮／神木高中」，還誤以為是阿里山、手機地圖也查無資料（外縣市輕量暗線自然帶過）；10:33閒聊時秋雪順口提到聽說下週學校要來一位總看不清五官的新實習老師（未來015謠言伏筆，目前無影響）；同時穿插夏風在墾丁路邊攤試戴誇張海龜造型墨鏡的無關日常副本（brief_interruption）。10:44四人轉往開闊如巨大操場的龍磐公園大草原，秋雪拍風景時意外拍到草地最遠端有個違背海風方向不斷扭動的白色身影，冬月變焦拉近後更確認它像晾曬的白布卻以非人類角度折疊擺動；夏風不服氣死盯著想看懂動作，瞬間觸發Lv.2局部規則束縛——徹底忘記人類正常走路的協調方式，在草地上走出僵硬的同手同腳機器人步伐，連地上影子雙腿也微妙扭成S型！秋雪因放大照片盯太久也跟著不敢邁步，冬月被迫冷靜示範走路分解動作，戴著便當包巾的阿魯氣得對遠方白影汪汪毒舌開罵；11:16眾人暫退到龍磐木棧道邊喝冰飲休息，春花回頭最後偷拍一張，發現那道白影竟悄悄越過半片草原挪近，還滑稽地模仿起夏風剛才的同手同腳扭動姿勢，停在充滿趣味與懸念的發現高潮。",
+            "time_relation": "接續前篇013結局篇（週五黃昏春花用暖米白淺咖格紋便當包巾收編阿魯、事件簿左頁已浮現014《不能看懂的白影》標題與簡介，眾人吃車輪餅散會）。本篇為接下來的週末連假晴朗上午10:12至11:18，頻率404四人換上輕便旅遊便服，帶著脖繫春花格紋便當包巾的新成員阿魯，難得從山上小鎮「神木鎮」搭車南下，前往南台灣著名景點「屏東墾丁國家公園、鵝鑾鼻燈塔與龍磐公園大草原」進行海邊小旅行。10:12抵達鵝鑾鼻燈塔大草原打卡自拍，綁著便當包巾的阿魯立刻對春花瘋狂毒舌吐槽兼說教，由春花笑咪咪在群組翻譯；10:25春花在入口冰品攤買屏東古早味綠豆蒜時，親切的攤位阿姨與旁人完全沒聽過「神木鎮／神木高中」，還誤以為是阿里山、手機地圖也查無資料（外縣市輕量暗線自然帶過）；10:33閒聊時秋雪順口提到聽說下週學校要來一位總看不清五官的新實習老師（未來015謠言伏筆，目前無影響）；同時穿插夏風在墾丁路邊攤試戴誇張海龜造型墨鏡的無關日常副本（brief_interruption）。10:44四人轉往開闊如巨大操場的龍磐公園大草原，秋雪拍風景時意外拍到草地最遠端有個違背海風方向不斷扭動的白色身影，冬月變焦拉近後更確認它像晾曬的白布卻以非人類角度折疊擺動；夏風不服氣死盯著想看懂動作，瞬間觸發Lv.2局部規則束縛——徹底忘記人類正常走路的協調方式，在草地上走出僵硬的同手同腳機器人步伐，連地上影子雙腿也微妙扭成S型！秋雪因放大照片盯太久也跟著不敢邁步，冬月被迫冷靜示範走路分解動作，戴著便當包巾的阿魯氣得對遠方白影汪汪毒舌開罵；11:16眾人暫退到龍磐木棧道邊喝冰飲休息，春花回頭最後偷拍一張，發現那道白影竟悄悄越過半片草原挪近，還滑稽地模仿起夏風剛才的同手同腳扭動姿勢，停在充滿趣味與懸念的發現高潮。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/4d504e9a3c38.webp",
+              "assets/hyaku/9cd8d7343996.webp",
+              "assets/hyaku/b4e05fa109f8.webp",
+              "assets/hyaku/cefe1ef63b89.webp",
+              "assets/hyaku/8e82a32e0a3d.webp",
+              "assets/hyaku/763f2c67eb9b.webp",
+              "assets/hyaku/1797275d274d.webp",
+              "assets/hyaku/cedddae1b9bc.webp",
+              "assets/hyaku/3fd4cc100be9.webp",
+              "assets/hyaku/1771fa82be5f.webp",
+              "assets/hyaku/4443bcf758b9.webp",
+              "assets/hyaku/4b116d1521fb.webp",
+              "assets/hyaku/490ddb63b6de.webp",
+              "assets/hyaku/8a4e43c6f709.webp",
+              "assets/hyaku/4551fff013fa.webp",
+              "assets/hyaku/a70a9d087816.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "xf_eluanbi_lighthouse_arrival",
+                "src": "assets/hyaku/baac40ef68ab.webp"
+              },
+              {
+                "id": "ch_404_alu_grassland_selfie",
+                "src": "assets/hyaku/4ec00d684e99.webp"
+              },
+              {
+                "id": "ch_green_bean_dessert_stall",
+                "src": "assets/hyaku/030304bf5503.webp"
+              },
+              {
+                "id": "xf_sea_turtle_sunglasses_selfie",
+                "src": "assets/hyaku/300feb767e13.webp"
+              },
+              {
+                "id": "dy_alu_unimpressed_wind",
+                "src": "assets/hyaku/c86b583caa39.webp"
+              },
+              {
+                "id": "qx_longpan_meadow_panorama_anomaly",
+                "src": "assets/hyaku/6c4764805008.webp"
+              },
+              {
+                "id": "dy_zoom_white_figure_anomaly",
+                "src": "assets/hyaku/a0e12c93bf8f.webp"
+              },
+              {
+                "id": "xf_squinting_confused_selfie",
+                "src": "assets/hyaku/28c7d01b4bab.webp"
+              },
+              {
+                "id": "ch_xf_robot_walk_candid_anomaly",
+                "src": "assets/hyaku/2d507e172d19.webp"
+              },
+              {
+                "id": "qx_feet_grass_confused_closeup",
+                "src": "assets/hyaku/5522c43c1c5d.webp"
+              },
+              {
+                "id": "dy_demonstrating_walk_serious",
+                "src": "assets/hyaku/d4669875aa89.webp"
+              },
+              {
+                "id": "ch_alu_glaring_white_figure_anomaly",
+                "src": "assets/hyaku/a09a25dea643.webp"
+              },
+              {
+                "id": "qx_looking_away_grass_selfie",
+                "src": "assets/hyaku/dc906844f390.webp"
+              },
+              {
+                "id": "ch_white_figure_closer_horizon_anomaly",
+                "src": "assets/hyaku/57d1d374d8bc.webp"
+              }
+            ],
+            "cover": "assets/hyaku/baac40ef68ab.webp"
+          }
+        ],
+        "total_pages": 16
       },
       {
         "number": 15,
@@ -7939,10 +8039,109 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/3a721600e502.webp"
+      },
+      {
+        "seq": 49,
+        "scene_id": "hyaku-014-discovery-01",
+        "story_number": 14,
+        "story_code": "SMH-014",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "接續前篇013結局篇（週五黃昏春花用暖米白淺咖格紋便當包巾收編阿魯、事件簿左頁已浮現014《不能看懂的白影》標題與簡介，眾人吃車輪餅散會）。本篇為接下來的週末連假晴朗上午10:12至11:18，頻率404四人換上輕便旅遊便服，帶著脖繫春花格紋便當包巾的新成員阿魯，難得從山上小鎮「神木鎮」搭車南下，前往南台灣著名景點「屏東墾丁國家公園、鵝鑾鼻燈塔與龍磐公園大草原」進行海邊小旅行。10:12抵達鵝鑾鼻燈塔大草原打卡自拍，綁著便當包巾的阿魯立刻對春花瘋狂毒舌吐槽兼說教，由春花笑咪咪在群組翻譯；10:25春花在入口冰品攤買屏東古早味綠豆蒜時，親切的攤位阿姨與旁人完全沒聽過「神木鎮／神木高中」，還誤以為是阿里山、手機地圖也查無資料（外縣市輕量暗線自然帶過）；10:33閒聊時秋雪順口提到聽說下週學校要來一位總看不清五官的新實習老師（未來015謠言伏筆，目前無影響）；同時穿插夏風在墾丁路邊攤試戴誇張海龜造型墨鏡的無關日常副本（brief_interruption）。10:44四人轉往開闊如巨大操場的龍磐公園大草原，秋雪拍風景時意外拍到草地最遠端有個違背海風方向不斷扭動的白色身影，冬月變焦拉近後更確認它像晾曬的白布卻以非人類角度折疊擺動；夏風不服氣死盯著想看懂動作，瞬間觸發Lv.2局部規則束縛——徹底忘記人類正常走路的協調方式，在草地上走出僵硬的同手同腳機器人步伐，連地上影子雙腿也微妙扭成S型！秋雪因放大照片盯太久也跟著不敢邁步，冬月被迫冷靜示範走路分解動作，戴著便當包巾的阿魯氣得對遠方白影汪汪毒舌開罵；11:16眾人暫退到龍磐木棧道邊喝冰飲休息，春花回頭最後偷拍一張，發現那道白影竟悄悄越過半片草原挪近，還滑稽地模仿起夏風剛才的同手同腳扭動姿勢，停在充滿趣味與懸念的發現高潮。",
+        "time_relation": "接續前篇013結局篇（週五黃昏春花用暖米白淺咖格紋便當包巾收編阿魯、事件簿左頁已浮現014《不能看懂的白影》標題與簡介，眾人吃車輪餅散會）。本篇為接下來的週末連假晴朗上午10:12至11:18，頻率404四人換上輕便旅遊便服，帶著脖繫春花格紋便當包巾的新成員阿魯，難得從山上小鎮「神木鎮」搭車南下，前往南台灣著名景點「屏東墾丁國家公園、鵝鑾鼻燈塔與龍磐公園大草原」進行海邊小旅行。10:12抵達鵝鑾鼻燈塔大草原打卡自拍，綁著便當包巾的阿魯立刻對春花瘋狂毒舌吐槽兼說教，由春花笑咪咪在群組翻譯；10:25春花在入口冰品攤買屏東古早味綠豆蒜時，親切的攤位阿姨與旁人完全沒聽過「神木鎮／神木高中」，還誤以為是阿里山、手機地圖也查無資料（外縣市輕量暗線自然帶過）；10:33閒聊時秋雪順口提到聽說下週學校要來一位總看不清五官的新實習老師（未來015謠言伏筆，目前無影響）；同時穿插夏風在墾丁路邊攤試戴誇張海龜造型墨鏡的無關日常副本（brief_interruption）。10:44四人轉往開闊如巨大操場的龍磐公園大草原，秋雪拍風景時意外拍到草地最遠端有個違背海風方向不斷扭動的白色身影，冬月變焦拉近後更確認它像晾曬的白布卻以非人類角度折疊擺動；夏風不服氣死盯著想看懂動作，瞬間觸發Lv.2局部規則束縛——徹底忘記人類正常走路的協調方式，在草地上走出僵硬的同手同腳機器人步伐，連地上影子雙腿也微妙扭成S型！秋雪因放大照片盯太久也跟著不敢邁步，冬月被迫冷靜示範走路分解動作，戴著便當包巾的阿魯氣得對遠方白影汪汪毒舌開罵；11:16眾人暫退到龍磐木棧道邊喝冰飲休息，春花回頭最後偷拍一張，發現那道白影竟悄悄越過半片草原挪近，還滑稽地模仿起夏風剛才的同手同腳扭動姿勢，停在充滿趣味與懸念的發現高潮。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/4d504e9a3c38.webp",
+          "assets/hyaku/9cd8d7343996.webp",
+          "assets/hyaku/b4e05fa109f8.webp",
+          "assets/hyaku/cefe1ef63b89.webp",
+          "assets/hyaku/8e82a32e0a3d.webp",
+          "assets/hyaku/763f2c67eb9b.webp",
+          "assets/hyaku/1797275d274d.webp",
+          "assets/hyaku/cedddae1b9bc.webp",
+          "assets/hyaku/3fd4cc100be9.webp",
+          "assets/hyaku/1771fa82be5f.webp",
+          "assets/hyaku/4443bcf758b9.webp",
+          "assets/hyaku/4b116d1521fb.webp",
+          "assets/hyaku/490ddb63b6de.webp",
+          "assets/hyaku/8a4e43c6f709.webp",
+          "assets/hyaku/4551fff013fa.webp",
+          "assets/hyaku/a70a9d087816.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "xf_eluanbi_lighthouse_arrival",
+            "src": "assets/hyaku/baac40ef68ab.webp"
+          },
+          {
+            "id": "ch_404_alu_grassland_selfie",
+            "src": "assets/hyaku/4ec00d684e99.webp"
+          },
+          {
+            "id": "ch_green_bean_dessert_stall",
+            "src": "assets/hyaku/030304bf5503.webp"
+          },
+          {
+            "id": "xf_sea_turtle_sunglasses_selfie",
+            "src": "assets/hyaku/300feb767e13.webp"
+          },
+          {
+            "id": "dy_alu_unimpressed_wind",
+            "src": "assets/hyaku/c86b583caa39.webp"
+          },
+          {
+            "id": "qx_longpan_meadow_panorama_anomaly",
+            "src": "assets/hyaku/6c4764805008.webp"
+          },
+          {
+            "id": "dy_zoom_white_figure_anomaly",
+            "src": "assets/hyaku/a0e12c93bf8f.webp"
+          },
+          {
+            "id": "xf_squinting_confused_selfie",
+            "src": "assets/hyaku/28c7d01b4bab.webp"
+          },
+          {
+            "id": "ch_xf_robot_walk_candid_anomaly",
+            "src": "assets/hyaku/2d507e172d19.webp"
+          },
+          {
+            "id": "qx_feet_grass_confused_closeup",
+            "src": "assets/hyaku/5522c43c1c5d.webp"
+          },
+          {
+            "id": "dy_demonstrating_walk_serious",
+            "src": "assets/hyaku/d4669875aa89.webp"
+          },
+          {
+            "id": "ch_alu_glaring_white_figure_anomaly",
+            "src": "assets/hyaku/a09a25dea643.webp"
+          },
+          {
+            "id": "qx_looking_away_grass_selfie",
+            "src": "assets/hyaku/dc906844f390.webp"
+          },
+          {
+            "id": "ch_white_figure_closer_horizon_anomaly",
+            "src": "assets/hyaku/57d1d374d8bc.webp"
+          }
+        ],
+        "cover": "assets/hyaku/baac40ef68ab.webp"
       }
     ],
-    "published_count": 13,
-    "total_chapter_count": 48,
+    "published_count": 14,
+    "total_chapter_count": 49,
     "total_story_count": 100
   },
   "gallery": {
