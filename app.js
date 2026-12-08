@@ -657,8 +657,7 @@
 
   const readerModal = document.getElementById("readerModal");
   const readerBody = document.getElementById("readerBody");
-  const readerMetaWrap = document.getElementById("readerMetaWrap");
-  const readerMetaToggle = document.getElementById("readerMetaToggle");
+  const summaryModal = document.getElementById("summaryModal");
 
   function openDailyReader(idx) {
     readerState.type = "daily";
@@ -666,10 +665,6 @@
     readerState.page = 0;
     readerState.tab = "comic";
     readerState.mode = isMobileViewport() ? "scroll" : "page";
-    if (readerMetaWrap) {
-      readerMetaWrap.classList.remove("open");
-      readerMetaToggle?.setAttribute("aria-expanded", "false");
-    }
     readerModal.hidden = false;
     document.body.style.overflow = "hidden";
     renderReader();
@@ -681,18 +676,80 @@
     readerState.page = 0;
     readerState.tab = "comic";
     readerState.mode = isMobileViewport() ? "scroll" : "page";
-    if (readerMetaWrap) {
-      readerMetaWrap.classList.remove("open");
-      readerMetaToggle?.setAttribute("aria-expanded", "false");
-    }
     readerModal.hidden = false;
     document.body.style.overflow = "hidden";
     renderReader();
   }
 
   function closeReader() {
+    if (summaryModal) summaryModal.hidden = true;
     readerModal.hidden = true;
     document.body.style.overflow = "";
+  }
+
+  function openSummaryModal() {
+    if (!summaryModal) return;
+    const item = getActiveReaderItem();
+    document.getElementById("summaryModalBadge").textContent = item.badge;
+    document.getElementById("summaryModalTitle").textContent = `${item.title} — 章節簡介`;
+    document.getElementById("summaryModalBody").innerHTML = formatSummaryHtml(item);
+    summaryModal.hidden = false;
+  }
+
+  function closeSummaryModal() {
+    if (summaryModal) summaryModal.hidden = true;
+  }
+
+  function formatSummaryHtml(item) {
+    const chips = [];
+    if (item.onSite) {
+      chips.push(`<span class="summary-chip"><span class="summary-chip-label">現場成員</span>${item.onSite}</span>`);
+    }
+    if (item.remote) {
+      chips.push(`<span class="summary-chip"><span class="summary-chip-label">遠端群聊</span>${item.remote}</span>`);
+    }
+    if (item.pages?.length) {
+      chips.push(`<span class="summary-chip"><span class="summary-chip-label">篇幅</span>${item.pages.length} 頁群聊・${item.photos?.length || 0} 張照片</span>`);
+    }
+
+    const raw = (item.summary || "")
+      .replace(/[（(](?:brief_interruption|stay_on_topic|side_thread_takeover|外縣市輕量暗線自然帶過)[）)]/g, "")
+      .trim();
+
+    // Split by semicolons or sentence breaks into clean readable paragraphs/timeline items
+    const parts = raw
+      ? raw
+          .split(/[；;\n]+/)
+          .map((s) => s.trim())
+          .filter(Boolean)
+      : ["本章暫無文字摘要，可直接閱讀群聊漫畫與現場照片。"];
+
+    const timelineItems = parts
+      .map((seg) => {
+        const m = seg.match(/^(\d{1,2}:\d{2})\s*(.+)$/);
+        if (m) {
+          return `<li><span class="summary-time-tag">${m[1]}</span>${m[2]}</li>`;
+        }
+        return `<li>${seg}</li>`;
+      })
+      .join("");
+
+    const threadsHtml =
+      item.openThreads && item.openThreads.length
+        ? `<div>
+             <p class="summary-section-title">OPEN THREADS · 留白與線索</p>
+             <ul class="summary-threads">${item.openThreads.map((t) => `<li>${t}</li>`).join("")}</ul>
+           </div>`
+        : "";
+
+    return `
+      ${chips.length ? `<div class="summary-chips-row">${chips.join("")}</div>` : ""}
+      <div>
+        <p class="summary-section-title">STORY BRIEF · 劇情摘要</p>
+        <ul class="summary-timeline">${timelineItems}</ul>
+      </div>
+      ${threadsHtml}
+    `;
   }
 
   function getActiveReaderItem() {
@@ -701,7 +758,10 @@
       return {
         badge: `DAILY #${ep.number}`,
         title: ep.is_prologue ? `${ep.title}（百物語序章）` : ep.title,
-        meta: ep.premise,
+        summary: ep.premise,
+        onSite: "",
+        remote: "",
+        openThreads: [],
         pages: ep.pages,
         photos: ep.photos,
         totalItems: DATA.daily.length,
@@ -711,11 +771,13 @@
     const story = DATA.hyakumonogatari.stories.find((s) => s.number === ch.story_number);
     const onSite = (ch.participants?.on_site || []).map((k) => MEMBER_LABELS[k] || k).join("、");
     const remote = (ch.participants?.remote_chat || []).map((k) => MEMBER_LABELS[k] || k).join("、");
-    const partText = onSite ? `現場：${onSite}${remote ? ` ｜ 遠端：${remote}` : ""}` : "";
     return {
       badge: `${ch.story_code} · ${ch.stage_label}`,
       title: `${story ? story.title : ch.story_code}`,
-      meta: `${ch.summary || ""}${partText ? ` 【${partText}】` : ""}`,
+      summary: ch.summary || "",
+      onSite,
+      remote,
+      openThreads: ch.open_threads || [],
       pages: ch.pages,
       photos: ch.photos,
       totalItems: DATA.hyakumonogatari.ordered_chapters.length,
@@ -726,9 +788,8 @@
     const item = getActiveReaderItem();
     document.getElementById("readerBadge").textContent = item.badge;
     document.getElementById("readerTitle").textContent = item.title;
-    document.getElementById("readerMetaBar").textContent = item.meta || "—";
 
-    document.querySelectorAll("#readerViewTabs .pill").forEach((b) => {
+    document.querySelectorAll("#readerViewTabs .pill[data-tab]").forEach((b) => {
       b.classList.toggle("active", b.dataset.tab === readerState.tab);
     });
     document.querySelectorAll("#readerModeToggle .pill").forEach((b) => {
@@ -827,11 +888,17 @@
         if (e.target === readerModal) closeReader();
       });
 
-      document.querySelectorAll("#readerViewTabs .pill").forEach((btn) => {
+      document.querySelectorAll("#readerViewTabs .pill[data-tab]").forEach((btn) => {
         btn.addEventListener("click", () => {
           readerState.tab = btn.dataset.tab;
           renderReader();
         });
+      });
+
+      document.getElementById("btnOpenSummary")?.addEventListener("click", openSummaryModal);
+      document.getElementById("summaryClose")?.addEventListener("click", closeSummaryModal);
+      summaryModal?.addEventListener("click", (e) => {
+        if (e.target === summaryModal) closeSummaryModal();
       });
 
       document.querySelectorAll("#readerModeToggle .pill").forEach((btn) => {
@@ -932,6 +999,10 @@
     });
 
     document.addEventListener("keydown", (e) => {
+      if (summaryModal && !summaryModal.hidden && e.key === "Escape") {
+        closeSummaryModal();
+        return;
+      }
       if (lightboxModal && !lightboxModal.hidden && e.key === "Escape") {
         closeLightbox();
         return;
@@ -950,14 +1021,6 @@
         }
       }
     });
-
-    // Mobile collapsible summary bar inside reader
-    if (readerMetaToggle && readerMetaWrap) {
-      readerMetaToggle.addEventListener("click", () => {
-        const isOpen = readerMetaWrap.classList.toggle("open");
-        readerMetaToggle.setAttribute("aria-expanded", String(isOpen));
-      });
-    }
 
     // Mobile bottom nav active-section scroll spy (home page only)
     const mobileNavItems = document.querySelectorAll("#mobileBottomNav .mnav-item");

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261204b" />
+  <link rel="stylesheet" href="styles.css?v=20261209b" />
 </head>
 <body data-page="hyakumonogatari">
   <div class="grain-overlay" aria-hidden="true"></div>
@@ -174,6 +174,7 @@
           <div class="reader-tabs" id="readerViewTabs">
             <button type="button" class="pill active" data-tab="comic">群聊漫畫</button>
             <button type="button" class="pill" data-tab="photos">現場照片</button>
+            <button type="button" class="pill pill-summary" id="btnOpenSummary">章節簡介</button>
           </div>
           <div class="reader-mode-toggle" id="readerModeToggle">
             <button type="button" class="pill active" data-mode="page">單頁翻閱</button>
@@ -184,13 +185,6 @@
       </div>
       <div class="reader-progress-track" aria-hidden="true">
         <div class="reader-progress-fill" id="readerProgressFill"></div>
-      </div>
-      <div class="reader-meta-wrap" id="readerMetaWrap">
-        <button type="button" class="reader-meta-toggle" id="readerMetaToggle" aria-expanded="false">
-          <span>章節摘要與現場成員</span>
-          <span class="meta-chevron" aria-hidden="true">▾</span>
-        </button>
-        <div class="reader-meta-bar" id="readerMetaBar"></div>
       </div>
       <div class="reader-body" id="readerBody"></div>
       <div class="reader-footer">
@@ -205,6 +199,19 @@
     </div>
   </div>
 
+  <div class="modal-backdrop" id="summaryModal" hidden role="dialog" aria-modal="true" aria-labelledby="summaryModalTitle">
+    <div class="summary-shell">
+      <div class="summary-header">
+        <div>
+          <span class="reader-badge" id="summaryModalBadge"></span>
+          <h3 id="summaryModalTitle"></h3>
+        </div>
+        <button type="button" class="icon-close" id="summaryClose" aria-label="關閉簡介">✕</button>
+      </div>
+      <div class="summary-body" id="summaryModalBody"></div>
+    </div>
+  </div>
+
   <div class="modal-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="圖片放大檢視">
     <div class="lightbox-shell">
       <button type="button" class="icon-close lightbox-close" id="lightboxClose" aria-label="關閉">✕</button>
@@ -213,7 +220,7 @@
     </div>
   </div>
 
-  <script src="data/site-data.js?v=20261204b"></script>
-  <script src="app.js?v=20261204b"></script>
+  <script src="data/site-data.js?v=20261209b"></script>
+  <script src="app.js?v=20261209b"></script>
 </body>
 </html>
