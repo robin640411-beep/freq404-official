@@ -13,10 +13,37 @@
   };
 
   /* ---------- Hero ---------- */
+  let currentHeroIdx = -1;
+  function getHeroPhotos() {
+    const list = DATA.band.hero_photos;
+    if (Array.isArray(list) && list.length) return list;
+    return [{ src: DATA.band.hero_image, label: "頻率404 合照", pos: "center 30%" }];
+  }
+
+  function applyHeroPhoto(forceNext = false) {
+    const heroImg = document.getElementById("heroBgImg");
+    if (!heroImg) return;
+    const photos = getHeroPhotos();
+    if (forceNext && photos.length > 1) {
+      currentHeroIdx = (currentHeroIdx + 1) % photos.length;
+    } else {
+      currentHeroIdx = Math.floor(Math.random() * photos.length);
+    }
+    const chosen = photos[currentHeroIdx];
+    heroImg.src = chosen.src;
+    heroImg.alt = `頻率404｜${chosen.label}`;
+    heroImg.style.objectPosition = chosen.pos || "center 32%";
+    const labelEl = document.getElementById("heroPhotoLabel");
+    if (labelEl) labelEl.textContent = `📷 ${chosen.label}`;
+  }
+
   function renderHero() {
     const heroImg = document.getElementById("heroBgImg");
     if (!heroImg) return;
-    heroImg.src = DATA.band.hero_image;
+    applyHeroPhoto(false);
+    document.getElementById("heroPhotoSwitch")?.addEventListener("click", () => {
+      applyHeroPhoto(true);
+    });
     const tagEl = document.getElementById("heroTagline");
     if (tagEl) tagEl.textContent = DATA.band.tagline;
     const subEl = document.getElementById("heroSubtitle");

@@ -3215,3 +3215,44 @@ body {
 #lightboxCaption {
   color: #f4f3ee;
 }
+
+
+/* Hero Random Lifestyle Photo Switcher */
+.hero-photo-switch {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.36rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(24, 33, 43, 0.56);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(244, 243, 238, 0.28);
+  color: rgba(244, 243, 238, 0.92);
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hero-photo-switch:hover {
+  background: rgba(24, 33, 43, 0.8);
+  transform: translateY(-1px);
+}
+
+.hero-bg img {
+  transition: opacity 0.35s ease;
+}
+
+@media (max-width: 768px) {
+  .hero-photo-switch {
+    top: 0.75rem;
+    right: 0.75rem;
+    font-size: 0.72rem;
+    padding: 0.3rem 0.65rem;
+  }
+}

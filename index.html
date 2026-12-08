@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261204b" />
+  <link rel="stylesheet" href="styles.css?v=20261209" />
 </head>
 <body data-page="home">
   <div class="grain-overlay" aria-hidden="true"></div>
@@ -41,10 +41,14 @@
     <!-- Streamlined Hero -->
     <section class="hero hero-compact" id="hero">
       <div class="hero-bg">
-        <img id="heroBgImg" alt="頻率404 舊校舍探險合照" />
+        <img id="heroBgImg" alt="頻率404 四人日常合照" />
         <div class="hero-scrim"></div>
       </div>
       <canvas id="heroWave" class="hero-wave" aria-hidden="true"></canvas>
+      <button type="button" class="hero-photo-switch" id="heroPhotoSwitch" title="切換首頁生活照">
+        <span id="heroPhotoLabel">日常合照</span>
+        <span aria-hidden="true">↻</span>
+      </button>
 
       <div class="container hero-content">
         <div class="hero-kicker">
@@ -221,7 +225,7 @@
     </div>
   </div>
 
-  <script src="data/site-data.js?v=20261204b"></script>
-  <script src="app.js?v=20261204b"></script>
+  <script src="data/site-data.js?v=20261209"></script>
+  <script src="app.js?v=20261209"></script>
 </body>
 </html>

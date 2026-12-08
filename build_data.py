@@ -513,15 +513,25 @@ def build_suno_music():
     }
 
 
+def build_hero_photos():
+    hero_json = os.path.join(DATA_DIR, "hero-photos.json")
+    if os.path.exists(hero_json):
+        with open(hero_json, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return []
+
+
 def main():
     ensure_symlinks()
+    hero_photos = build_hero_photos()
     data = {
         "band": {
             "name": "頻率404",
             "en_name": "FREQ 404",
             "tagline": "四個人的聲音不需要一樣，只要最後能落在同一首歌裡。",
             "subtitle": "春花 · 夏風 · 秋雪 · 冬月｜四季 × 風花雪月重新組合的四人女子樂團",
-            "hero_image": rel_hyaku("404舊校舍探險合照.png"),
+            "hero_image": hero_photos[0]["src"] if hero_photos else rel_hyaku("404舊校舍探險合照.png"),
+            "hero_photos": hero_photos,
             "casebook_cover": rel_hyaku("assets/神秘事件簿_封面.png"),
             "offstage_routine": [
                 {"phase": "排練前", "text": "冬月先確認器材與時間；春花做鍵盤與和聲檢查；夏風一定先敲幾下 Snare；秋雪最後才拿出「昨天又想到的新版本」。"},

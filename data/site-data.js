@@ -4,7 +4,7 @@ window.FREQ404_DATA = {
     "en_name": "FREQ 404",
     "tagline": "四個人的聲音不需要一樣，只要最後能落在同一首歌裡。",
     "subtitle": "春花 · 夏風 · 秋雪 · 冬月｜四季 × 風花雪月重新組合的四人女子樂團",
-    "hero_image": "assets/hyaku/3a86d38ca8ac.webp",
+    "hero_image": "assets/daily/96d8a12d3a10.webp",
     "casebook_cover": "assets/hyaku/94716411ffb6.webp",
     "offstage_routine": [
       {
@@ -22,6 +22,38 @@ window.FREQ404_DATA = {
       {
         "phase": "404 碎片庫",
         "text": "秋雪丟句子與深夜 Demo，冬月標版本與結構，春花寫和弦與音色備註，夏風上傳節奏與過門 Fill。"
+      }
+    ],
+    "hero_photos": [
+      {
+        "src": "assets/daily/96d8a12d3a10.webp",
+        "label": "放學後的黃昏校門",
+        "pos": "center 26%"
+      },
+      {
+        "src": "assets/hyaku/84ee9ed271ff.webp",
+        "label": "放學後的手搖飲時光",
+        "pos": "center 34%"
+      },
+      {
+        "src": "assets/hyaku/361754814b5a.webp",
+        "label": "校園樹蔭下的午餐便當",
+        "pos": "center 35%"
+      },
+      {
+        "src": "assets/hyaku/45047d2e2bed.webp",
+        "label": "老街柑仔店與口哨糖",
+        "pos": "center 38%"
+      },
+      {
+        "src": "assets/hyaku/5b1873fadcb1.webp",
+        "label": "黃昏街頭車輪餅與阿魯",
+        "pos": "center 35%"
+      },
+      {
+        "src": "assets/hyaku/4ec00d684e99.webp",
+        "label": "海邊燈塔草地出遊合照",
+        "pos": "center 28%"
       }
     ]
   },
