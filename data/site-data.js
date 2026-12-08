@@ -3502,9 +3502,107 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/daa8007c3afe.webp"
+          },
+          {
+            "seq": 47,
+            "scene_id": "hyaku-013-investigation-01",
+            "story_number": 13,
+            "story_code": "SMH-013",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "接續前篇013發現篇（週五午休12:12–12:48四人在中庭樹圃初次目擊無領巾熊貓眼柯基『阿魯』開口說人話吐槽老師、投出嚴師長影與落葉半圓，隨後因香菜花生厚片吐司歪樓收尾，約好放學見）。本篇時間為同一天週五放學後16:15至16:56，地點從神木高中教學樓一樓教務處走廊、二樓欄杆、中庭樹圃石階，一路延伸至校門口斜坡與神木鎮巷口老雜貨店前。16:15放學後夏風先在一樓走廊撞見無領巾阿魯轉戰教師辦公室門口，當面直白吐槽數學老師三合一加兩包糖還裝黑咖啡、算錯考卷正負號，走廊磨石子地投出戴老花眼鏡批改紅筆的嚴師長影；16:19冬月從二樓往下拍到想來抱狗的體育組長也一腳踩進自動排成講台方框的粉筆灰與落葉界線，兩位老師一起立正聽訓（Lv.2局部規則束縛）。四人在一樓匯合後，阿魯用死魚眼把四人逐一點評了一輪（連秋雪帆布包裡的舊車票和眼鏡歪掉的陶土貓阿待都被說中），卻在聞到春花格紋便當包巾上的玉子燒餘香時耳朵微動。隨後阿魯竟邁著短腿一路跟著四人走出校門來到神木鎮巷口，冬月在夕陽紅磚牆上拍到牠投出披著寬大長袍、負手而立的古老威嚴長影（暗示封印的古老存在）；春花笑著給牠取了「阿魯」這個名字還餵了小餅乾。16:34夏風拍晚霞時遠方天台角落拍到無風微扭的白布（014現象伏筆），秋雪亦順口聊起放學樓梯轉角遇到依然被考卷口罩遮住全臉的新實習老師（015謠言伏筆），皆未造成任何影響。16:37起四人經過巷口老雜貨店，夏風被門口復古十元扭蛋機徹底吸走靈魂，引爆「十元扭蛋手氣對決＋柑仔店懷舊零食大掃貨＋巷口吹口哨糖」無關支線全面接管群聊，直接把身後的毒舌柯基忘在腦後（side_thread_takeover），事件尚未解決，尚未進行便當包巾封印收編。",
+            "time_relation": "接續前篇013發現篇（週五午休12:12–12:48四人在中庭樹圃初次目擊無領巾熊貓眼柯基『阿魯』開口說人話吐槽老師、投出嚴師長影與落葉半圓，隨後因香菜花生厚片吐司歪樓收尾，約好放學見）。本篇時間為同一天週五放學後16:15至16:56，地點從神木高中教學樓一樓教務處走廊、二樓欄杆、中庭樹圃石階，一路延伸至校門口斜坡與神木鎮巷口老雜貨店前。16:15放學後夏風先在一樓走廊撞見無領巾阿魯轉戰教師辦公室門口，當面直白吐槽數學老師三合一加兩包糖還裝黑咖啡、算錯考卷正負號，走廊磨石子地投出戴老花眼鏡批改紅筆的嚴師長影；16:19冬月從二樓往下拍到想來抱狗的體育組長也一腳踩進自動排成講台方框的粉筆灰與落葉界線，兩位老師一起立正聽訓（Lv.2局部規則束縛）。四人在一樓匯合後，阿魯用死魚眼把四人逐一點評了一輪（連秋雪帆布包裡的舊車票和眼鏡歪掉的陶土貓阿待都被說中），卻在聞到春花格紋便當包巾上的玉子燒餘香時耳朵微動。隨後阿魯竟邁著短腿一路跟著四人走出校門來到神木鎮巷口，冬月在夕陽紅磚牆上拍到牠投出披著寬大長袍、負手而立的古老威嚴長影（暗示封印的古老存在）；春花笑著給牠取了「阿魯」這個名字還餵了小餅乾。16:34夏風拍晚霞時遠方天台角落拍到無風微扭的白布（014現象伏筆），秋雪亦順口聊起放學樓梯轉角遇到依然被考卷口罩遮住全臉的新實習老師（015謠言伏筆），皆未造成任何影響。16:37起四人經過巷口老雜貨店，夏風被門口復古十元扭蛋機徹底吸走靈魂，引爆「十元扭蛋手氣對決＋柑仔店懷舊零食大掃貨＋巷口吹口哨糖」無關支線全面接管群聊，直接把身後的毒舌柯基忘在腦後（side_thread_takeover），事件尚未解決，尚未進行便當包巾封印收編。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/b5866443b0cc.webp",
+              "assets/hyaku/88aac817720c.webp",
+              "assets/hyaku/fdf557515a7d.webp",
+              "assets/hyaku/413e4a190377.webp",
+              "assets/hyaku/10f4846901cf.webp",
+              "assets/hyaku/3bc0877dad33.webp",
+              "assets/hyaku/4b8336f2b3a5.webp",
+              "assets/hyaku/d6e2d3eeae15.webp",
+              "assets/hyaku/bbd76a5f8be0.webp",
+              "assets/hyaku/baf9d087a7e6.webp",
+              "assets/hyaku/470425f056fb.webp",
+              "assets/hyaku/866c980eb6fc.webp",
+              "assets/hyaku/d72d7075969b.webp",
+              "assets/hyaku/25fe3a0aaad8.webp",
+              "assets/hyaku/843408a938d3.webp"
+            ],
+            "page_count": 15,
+            "photos": [
+              {
+                "id": "xf_corridor_math_teacher_anomaly",
+                "src": "assets/hyaku/90360ebcc203.webp"
+              },
+              {
+                "id": "xf_corridor_peeking_selfie",
+                "src": "assets/hyaku/547dc4374c67.webp"
+              },
+              {
+                "id": "dy_balcony_two_teachers_anomaly",
+                "src": "assets/hyaku/c786c7d80c0f.webp"
+              },
+              {
+                "id": "qx_alu_judging_four_girls",
+                "src": "assets/hyaku/e6e5f4ebbb5e.webp"
+              },
+              {
+                "id": "qx_hiding_ceramic_cat_selfie",
+                "src": "assets/hyaku/f40ecff3fe82.webp"
+              },
+              {
+                "id": "ch_alu_following_school_gate",
+                "src": "assets/hyaku/3db4ea68aa4d.webp"
+              },
+              {
+                "id": "dy_alley_shadow_anomaly",
+                "src": "assets/hyaku/8cb6a2f20b66.webp"
+              },
+              {
+                "id": "ch_alley_alu_stealing_biscuit",
+                "src": "assets/hyaku/82af9a51caa1.webp"
+              },
+              {
+                "id": "xf_sunset_alley_white_cloth_foreshadow",
+                "src": "assets/hyaku/135823c88bad.webp"
+              },
+              {
+                "id": "xf_retro_gacha_machine_sidethread",
+                "src": "assets/hyaku/60317d6e7405.webp"
+              },
+              {
+                "id": "dy_xf_triple_duplicate_gacha",
+                "src": "assets/hyaku/b0a182765076.webp"
+              },
+              {
+                "id": "qx_first_try_secret_capsule",
+                "src": "assets/hyaku/3767c0962d34.webp"
+              },
+              {
+                "id": "ch_old_store_snacks_haul",
+                "src": "assets/hyaku/bd28762880ec.webp"
+              },
+              {
+                "id": "xf_whistle_candy_group_selfie",
+                "src": "assets/hyaku/45047d2e2bed.webp"
+              }
+            ],
+            "cover": "assets/hyaku/90360ebcc203.webp"
           }
         ],
-        "total_pages": 16
+        "total_pages": 31
       },
       {
         "number": 14,
@@ -7545,10 +7643,108 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/daa8007c3afe.webp"
+      },
+      {
+        "seq": 47,
+        "scene_id": "hyaku-013-investigation-01",
+        "story_number": 13,
+        "story_code": "SMH-013",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "接續前篇013發現篇（週五午休12:12–12:48四人在中庭樹圃初次目擊無領巾熊貓眼柯基『阿魯』開口說人話吐槽老師、投出嚴師長影與落葉半圓，隨後因香菜花生厚片吐司歪樓收尾，約好放學見）。本篇時間為同一天週五放學後16:15至16:56，地點從神木高中教學樓一樓教務處走廊、二樓欄杆、中庭樹圃石階，一路延伸至校門口斜坡與神木鎮巷口老雜貨店前。16:15放學後夏風先在一樓走廊撞見無領巾阿魯轉戰教師辦公室門口，當面直白吐槽數學老師三合一加兩包糖還裝黑咖啡、算錯考卷正負號，走廊磨石子地投出戴老花眼鏡批改紅筆的嚴師長影；16:19冬月從二樓往下拍到想來抱狗的體育組長也一腳踩進自動排成講台方框的粉筆灰與落葉界線，兩位老師一起立正聽訓（Lv.2局部規則束縛）。四人在一樓匯合後，阿魯用死魚眼把四人逐一點評了一輪（連秋雪帆布包裡的舊車票和眼鏡歪掉的陶土貓阿待都被說中），卻在聞到春花格紋便當包巾上的玉子燒餘香時耳朵微動。隨後阿魯竟邁著短腿一路跟著四人走出校門來到神木鎮巷口，冬月在夕陽紅磚牆上拍到牠投出披著寬大長袍、負手而立的古老威嚴長影（暗示封印的古老存在）；春花笑著給牠取了「阿魯」這個名字還餵了小餅乾。16:34夏風拍晚霞時遠方天台角落拍到無風微扭的白布（014現象伏筆），秋雪亦順口聊起放學樓梯轉角遇到依然被考卷口罩遮住全臉的新實習老師（015謠言伏筆），皆未造成任何影響。16:37起四人經過巷口老雜貨店，夏風被門口復古十元扭蛋機徹底吸走靈魂，引爆「十元扭蛋手氣對決＋柑仔店懷舊零食大掃貨＋巷口吹口哨糖」無關支線全面接管群聊，直接把身後的毒舌柯基忘在腦後（side_thread_takeover），事件尚未解決，尚未進行便當包巾封印收編。",
+        "time_relation": "接續前篇013發現篇（週五午休12:12–12:48四人在中庭樹圃初次目擊無領巾熊貓眼柯基『阿魯』開口說人話吐槽老師、投出嚴師長影與落葉半圓，隨後因香菜花生厚片吐司歪樓收尾，約好放學見）。本篇時間為同一天週五放學後16:15至16:56，地點從神木高中教學樓一樓教務處走廊、二樓欄杆、中庭樹圃石階，一路延伸至校門口斜坡與神木鎮巷口老雜貨店前。16:15放學後夏風先在一樓走廊撞見無領巾阿魯轉戰教師辦公室門口，當面直白吐槽數學老師三合一加兩包糖還裝黑咖啡、算錯考卷正負號，走廊磨石子地投出戴老花眼鏡批改紅筆的嚴師長影；16:19冬月從二樓往下拍到想來抱狗的體育組長也一腳踩進自動排成講台方框的粉筆灰與落葉界線，兩位老師一起立正聽訓（Lv.2局部規則束縛）。四人在一樓匯合後，阿魯用死魚眼把四人逐一點評了一輪（連秋雪帆布包裡的舊車票和眼鏡歪掉的陶土貓阿待都被說中），卻在聞到春花格紋便當包巾上的玉子燒餘香時耳朵微動。隨後阿魯竟邁著短腿一路跟著四人走出校門來到神木鎮巷口，冬月在夕陽紅磚牆上拍到牠投出披著寬大長袍、負手而立的古老威嚴長影（暗示封印的古老存在）；春花笑著給牠取了「阿魯」這個名字還餵了小餅乾。16:34夏風拍晚霞時遠方天台角落拍到無風微扭的白布（014現象伏筆），秋雪亦順口聊起放學樓梯轉角遇到依然被考卷口罩遮住全臉的新實習老師（015謠言伏筆），皆未造成任何影響。16:37起四人經過巷口老雜貨店，夏風被門口復古十元扭蛋機徹底吸走靈魂，引爆「十元扭蛋手氣對決＋柑仔店懷舊零食大掃貨＋巷口吹口哨糖」無關支線全面接管群聊，直接把身後的毒舌柯基忘在腦後（side_thread_takeover），事件尚未解決，尚未進行便當包巾封印收編。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/b5866443b0cc.webp",
+          "assets/hyaku/88aac817720c.webp",
+          "assets/hyaku/fdf557515a7d.webp",
+          "assets/hyaku/413e4a190377.webp",
+          "assets/hyaku/10f4846901cf.webp",
+          "assets/hyaku/3bc0877dad33.webp",
+          "assets/hyaku/4b8336f2b3a5.webp",
+          "assets/hyaku/d6e2d3eeae15.webp",
+          "assets/hyaku/bbd76a5f8be0.webp",
+          "assets/hyaku/baf9d087a7e6.webp",
+          "assets/hyaku/470425f056fb.webp",
+          "assets/hyaku/866c980eb6fc.webp",
+          "assets/hyaku/d72d7075969b.webp",
+          "assets/hyaku/25fe3a0aaad8.webp",
+          "assets/hyaku/843408a938d3.webp"
+        ],
+        "page_count": 15,
+        "photos": [
+          {
+            "id": "xf_corridor_math_teacher_anomaly",
+            "src": "assets/hyaku/90360ebcc203.webp"
+          },
+          {
+            "id": "xf_corridor_peeking_selfie",
+            "src": "assets/hyaku/547dc4374c67.webp"
+          },
+          {
+            "id": "dy_balcony_two_teachers_anomaly",
+            "src": "assets/hyaku/c786c7d80c0f.webp"
+          },
+          {
+            "id": "qx_alu_judging_four_girls",
+            "src": "assets/hyaku/e6e5f4ebbb5e.webp"
+          },
+          {
+            "id": "qx_hiding_ceramic_cat_selfie",
+            "src": "assets/hyaku/f40ecff3fe82.webp"
+          },
+          {
+            "id": "ch_alu_following_school_gate",
+            "src": "assets/hyaku/3db4ea68aa4d.webp"
+          },
+          {
+            "id": "dy_alley_shadow_anomaly",
+            "src": "assets/hyaku/8cb6a2f20b66.webp"
+          },
+          {
+            "id": "ch_alley_alu_stealing_biscuit",
+            "src": "assets/hyaku/82af9a51caa1.webp"
+          },
+          {
+            "id": "xf_sunset_alley_white_cloth_foreshadow",
+            "src": "assets/hyaku/135823c88bad.webp"
+          },
+          {
+            "id": "xf_retro_gacha_machine_sidethread",
+            "src": "assets/hyaku/60317d6e7405.webp"
+          },
+          {
+            "id": "dy_xf_triple_duplicate_gacha",
+            "src": "assets/hyaku/b0a182765076.webp"
+          },
+          {
+            "id": "qx_first_try_secret_capsule",
+            "src": "assets/hyaku/3767c0962d34.webp"
+          },
+          {
+            "id": "ch_old_store_snacks_haul",
+            "src": "assets/hyaku/bd28762880ec.webp"
+          },
+          {
+            "id": "xf_whistle_candy_group_selfie",
+            "src": "assets/hyaku/45047d2e2bed.webp"
+          }
+        ],
+        "cover": "assets/hyaku/90360ebcc203.webp"
       }
     ],
     "published_count": 13,
-    "total_chapter_count": 46,
+    "total_chapter_count": 47,
     "total_story_count": 100
   },
   "gallery": {
