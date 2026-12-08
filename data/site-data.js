@@ -3058,7 +3058,7 @@ window.FREQ404_DATA = {
         "summary": "每天第一節課前，總有一名同學已坐在座位上，真正的本人卻還在走廊。兩人都能回答昨天的事情，只有對今天放學後的安排完全不同。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/db18158f1dd5.webp",
@@ -3292,9 +3292,103 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/d7c46034b8bf.webp"
+          },
+          {
+            "seq": 45,
+            "scene_id": "hyaku-012-ending-01",
+            "story_number": 12,
+            "story_code": "SMH-012",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "緊接前篇012調查篇②（週四16:35四人在二樓圖書館外走廊乾杯完販賣機盲盒飲料、準備去買鹽酥雞），時間接續為同一天週四16:36至17:12。四人經過二樓圖書館入口準備去丟空鐵罐時，夏風想起自己合作社買的燕麥奶還放在A3桌邊，秋雪透過門窗偷拍竟在玻璃反光裡看見背對整理書包的雙馬尾殘影；進到A3座位後，桌上放著借好的《高一數學段考歷屆試題精選》與新便利貼，揭開令人爆笑的奇妙誤會——這些「早到同學」其實是學生昨晚睡前立下「明天一定要早起念書」的認真決心提早五分鐘出勤代理打卡，因為本人放學後立刻反悔去玩或買鹽酥雞，才造成兩邊放學安排完全對不上。春花也在B1座位拍到蓋著超前日期「明天 07:45」代理打卡章的舊卡片正逐漸淡去。夏風在便利貼背面寫下「今晚不立早起Flag了，明天我自己進教室！謝謝妳！」後，夕陽投在A3桌上的雙馬尾影子竟對她們比出一個大大的讚👍並化作金光消散，事件和平解決。下樓前往神木車站前廣場買九層塔鹽酥雞的途中，秋雪突然穿插「阿待的迷你黑框眼鏡被空沙士罐壓歪了」的日常小副本（brief_interruption）。17:04四人在神木車站前廣場長椅吃鹽酥雞時，春花拍到沒繫任何領巾的熊貓眼柯基（阿魯未收編伏筆）蹲在花台邊用死魚眼嫌棄盯著大吃鹽酥雞的夏風。最後17:08秋雪翻開神秘事件簿確認，發現原本空白的013頁竟然浮現標題與內容《013 會說老師壞話的校犬》，夾頁的神木葉書籤更在路燈下投出一道短腿豎耳、抬頭像在說教的柯基影子，自然銜接下一則故事。",
+            "time_relation": "緊接前篇012調查篇②（週四16:35四人在二樓圖書館外走廊乾杯完販賣機盲盒飲料、準備去買鹽酥雞），時間接續為同一天週四16:36至17:12。四人經過二樓圖書館入口準備去丟空鐵罐時，夏風想起自己合作社買的燕麥奶還放在A3桌邊，秋雪透過門窗偷拍竟在玻璃反光裡看見背對整理書包的雙馬尾殘影；進到A3座位後，桌上放著借好的《高一數學段考歷屆試題精選》與新便利貼，揭開令人爆笑的奇妙誤會——這些「早到同學」其實是學生昨晚睡前立下「明天一定要早起念書」的認真決心提早五分鐘出勤代理打卡，因為本人放學後立刻反悔去玩或買鹽酥雞，才造成兩邊放學安排完全對不上。春花也在B1座位拍到蓋著超前日期「明天 07:45」代理打卡章的舊卡片正逐漸淡去。夏風在便利貼背面寫下「今晚不立早起Flag了，明天我自己進教室！謝謝妳！」後，夕陽投在A3桌上的雙馬尾影子竟對她們比出一個大大的讚👍並化作金光消散，事件和平解決。下樓前往神木車站前廣場買九層塔鹽酥雞的途中，秋雪突然穿插「阿待的迷你黑框眼鏡被空沙士罐壓歪了」的日常小副本（brief_interruption）。17:04四人在神木車站前廣場長椅吃鹽酥雞時，春花拍到沒繫任何領巾的熊貓眼柯基（阿魯未收編伏筆）蹲在花台邊用死魚眼嫌棄盯著大吃鹽酥雞的夏風。最後17:08秋雪翻開神秘事件簿確認，發現原本空白的013頁竟然浮現標題與內容《013 會說老師壞話的校犬》，夾頁的神木葉書籤更在路燈下投出一道短腿豎耳、抬頭像在說教的柯基影子，自然銜接下一則故事。",
+            "participants": {
+              "on_site": [
+                "xf",
+                "qx",
+                "dy",
+                "ch"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/59a4ed85885a.webp",
+              "assets/hyaku/b9af686b11b7.webp",
+              "assets/hyaku/f46c9fad7d02.webp",
+              "assets/hyaku/76949583adde.webp",
+              "assets/hyaku/4e520ff9e8d7.webp",
+              "assets/hyaku/f79154275574.webp",
+              "assets/hyaku/7c9b37c57373.webp",
+              "assets/hyaku/d5b9ed98cdb4.webp",
+              "assets/hyaku/4742c68754f2.webp",
+              "assets/hyaku/0e7219a23565.webp",
+              "assets/hyaku/766eb6557b84.webp",
+              "assets/hyaku/cbff3ec6c27f.webp",
+              "assets/hyaku/6fde07288e6a.webp",
+              "assets/hyaku/e1eb8138ef2c.webp",
+              "assets/hyaku/9b529068b275.webp"
+            ],
+            "page_count": 15,
+            "photos": [
+              {
+                "id": "qx_library_window_peek_anomaly",
+                "src": "assets/hyaku/bf97691e41d4.webp"
+              },
+              {
+                "id": "xf_a3_new_note_closeup",
+                "src": "assets/hyaku/94f41c394b7e.webp"
+              },
+              {
+                "id": "xf_busted_flag_selfie",
+                "src": "assets/hyaku/5fbb7d5e60f5.webp"
+              },
+              {
+                "id": "ch_b1_stamp_card_anomaly",
+                "src": "assets/hyaku/36ec0b8d3b7b.webp"
+              },
+              {
+                "id": "dy_inspecting_card_candid",
+                "src": "assets/hyaku/1be1f71364e9.webp"
+              },
+              {
+                "id": "xf_reply_note_writing",
+                "src": "assets/hyaku/935c5cc7cb29.webp"
+              },
+              {
+                "id": "qx_shadow_thumbs_up_anomaly",
+                "src": "assets/hyaku/c058ce1643de.webp"
+              },
+              {
+                "id": "ch_four_girls_stairs_leaving",
+                "src": "assets/hyaku/7a4587735215.webp"
+              },
+              {
+                "id": "qx_adai_glasses_crooked_sidethread",
+                "src": "assets/hyaku/f352d24b2423.webp"
+              },
+              {
+                "id": "xf_fried_chicken_stall_candid",
+                "src": "assets/hyaku/476782f1b2e1.webp"
+              },
+              {
+                "id": "dy_holding_chicken_plaza",
+                "src": "assets/hyaku/4c7843158e8e.webp"
+              },
+              {
+                "id": "ch_alu_plaza_stare_cameo",
+                "src": "assets/hyaku/7337d71de407.webp"
+              },
+              {
+                "id": "qx_casebook_013_reveal_anomaly",
+                "src": "assets/hyaku/e83d0d61f688.webp"
+              }
+            ],
+            "cover": "assets/hyaku/bf97691e41d4.webp"
           }
         ],
-        "total_pages": 48
+        "total_pages": 63
       },
       {
         "number": 13,
@@ -3305,8 +3399,8 @@ window.FREQ404_DATA = {
         "summary": "校園裡出現一隻黃白毛色、有著大黑眼圈與黑耳朵（像熊貓）的短腿柯基校犬「阿魯」，體內封印著強大靈力的古老神秘存在。牠其實並非造謠說老師壞話，而是極度誠實、口無遮攔地直說老師真實存在的缺點，還熱愛長篇說教與譏諷。最後春花為了讓牠閉嘴，順手把自己包便當的格紋毛巾綁在牠脖子上，卻意外形成封印——只要綁著便當包巾就只有春花聽得懂牠說話，領巾一脫落所有人就會立刻聽到牠的毒舌實話說教。阿魯就此正式成為春花的專屬寵物與404的一員。",
         "source_motif": "人面犬",
         "timeline": "現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -7158,10 +7252,104 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/d7c46034b8bf.webp"
+      },
+      {
+        "seq": 45,
+        "scene_id": "hyaku-012-ending-01",
+        "story_number": 12,
+        "story_code": "SMH-012",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "緊接前篇012調查篇②（週四16:35四人在二樓圖書館外走廊乾杯完販賣機盲盒飲料、準備去買鹽酥雞），時間接續為同一天週四16:36至17:12。四人經過二樓圖書館入口準備去丟空鐵罐時，夏風想起自己合作社買的燕麥奶還放在A3桌邊，秋雪透過門窗偷拍竟在玻璃反光裡看見背對整理書包的雙馬尾殘影；進到A3座位後，桌上放著借好的《高一數學段考歷屆試題精選》與新便利貼，揭開令人爆笑的奇妙誤會——這些「早到同學」其實是學生昨晚睡前立下「明天一定要早起念書」的認真決心提早五分鐘出勤代理打卡，因為本人放學後立刻反悔去玩或買鹽酥雞，才造成兩邊放學安排完全對不上。春花也在B1座位拍到蓋著超前日期「明天 07:45」代理打卡章的舊卡片正逐漸淡去。夏風在便利貼背面寫下「今晚不立早起Flag了，明天我自己進教室！謝謝妳！」後，夕陽投在A3桌上的雙馬尾影子竟對她們比出一個大大的讚👍並化作金光消散，事件和平解決。下樓前往神木車站前廣場買九層塔鹽酥雞的途中，秋雪突然穿插「阿待的迷你黑框眼鏡被空沙士罐壓歪了」的日常小副本（brief_interruption）。17:04四人在神木車站前廣場長椅吃鹽酥雞時，春花拍到沒繫任何領巾的熊貓眼柯基（阿魯未收編伏筆）蹲在花台邊用死魚眼嫌棄盯著大吃鹽酥雞的夏風。最後17:08秋雪翻開神秘事件簿確認，發現原本空白的013頁竟然浮現標題與內容《013 會說老師壞話的校犬》，夾頁的神木葉書籤更在路燈下投出一道短腿豎耳、抬頭像在說教的柯基影子，自然銜接下一則故事。",
+        "time_relation": "緊接前篇012調查篇②（週四16:35四人在二樓圖書館外走廊乾杯完販賣機盲盒飲料、準備去買鹽酥雞），時間接續為同一天週四16:36至17:12。四人經過二樓圖書館入口準備去丟空鐵罐時，夏風想起自己合作社買的燕麥奶還放在A3桌邊，秋雪透過門窗偷拍竟在玻璃反光裡看見背對整理書包的雙馬尾殘影；進到A3座位後，桌上放著借好的《高一數學段考歷屆試題精選》與新便利貼，揭開令人爆笑的奇妙誤會——這些「早到同學」其實是學生昨晚睡前立下「明天一定要早起念書」的認真決心提早五分鐘出勤代理打卡，因為本人放學後立刻反悔去玩或買鹽酥雞，才造成兩邊放學安排完全對不上。春花也在B1座位拍到蓋著超前日期「明天 07:45」代理打卡章的舊卡片正逐漸淡去。夏風在便利貼背面寫下「今晚不立早起Flag了，明天我自己進教室！謝謝妳！」後，夕陽投在A3桌上的雙馬尾影子竟對她們比出一個大大的讚👍並化作金光消散，事件和平解決。下樓前往神木車站前廣場買九層塔鹽酥雞的途中，秋雪突然穿插「阿待的迷你黑框眼鏡被空沙士罐壓歪了」的日常小副本（brief_interruption）。17:04四人在神木車站前廣場長椅吃鹽酥雞時，春花拍到沒繫任何領巾的熊貓眼柯基（阿魯未收編伏筆）蹲在花台邊用死魚眼嫌棄盯著大吃鹽酥雞的夏風。最後17:08秋雪翻開神秘事件簿確認，發現原本空白的013頁竟然浮現標題與內容《013 會說老師壞話的校犬》，夾頁的神木葉書籤更在路燈下投出一道短腿豎耳、抬頭像在說教的柯基影子，自然銜接下一則故事。",
+        "participants": {
+          "on_site": [
+            "xf",
+            "qx",
+            "dy",
+            "ch"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/59a4ed85885a.webp",
+          "assets/hyaku/b9af686b11b7.webp",
+          "assets/hyaku/f46c9fad7d02.webp",
+          "assets/hyaku/76949583adde.webp",
+          "assets/hyaku/4e520ff9e8d7.webp",
+          "assets/hyaku/f79154275574.webp",
+          "assets/hyaku/7c9b37c57373.webp",
+          "assets/hyaku/d5b9ed98cdb4.webp",
+          "assets/hyaku/4742c68754f2.webp",
+          "assets/hyaku/0e7219a23565.webp",
+          "assets/hyaku/766eb6557b84.webp",
+          "assets/hyaku/cbff3ec6c27f.webp",
+          "assets/hyaku/6fde07288e6a.webp",
+          "assets/hyaku/e1eb8138ef2c.webp",
+          "assets/hyaku/9b529068b275.webp"
+        ],
+        "page_count": 15,
+        "photos": [
+          {
+            "id": "qx_library_window_peek_anomaly",
+            "src": "assets/hyaku/bf97691e41d4.webp"
+          },
+          {
+            "id": "xf_a3_new_note_closeup",
+            "src": "assets/hyaku/94f41c394b7e.webp"
+          },
+          {
+            "id": "xf_busted_flag_selfie",
+            "src": "assets/hyaku/5fbb7d5e60f5.webp"
+          },
+          {
+            "id": "ch_b1_stamp_card_anomaly",
+            "src": "assets/hyaku/36ec0b8d3b7b.webp"
+          },
+          {
+            "id": "dy_inspecting_card_candid",
+            "src": "assets/hyaku/1be1f71364e9.webp"
+          },
+          {
+            "id": "xf_reply_note_writing",
+            "src": "assets/hyaku/935c5cc7cb29.webp"
+          },
+          {
+            "id": "qx_shadow_thumbs_up_anomaly",
+            "src": "assets/hyaku/c058ce1643de.webp"
+          },
+          {
+            "id": "ch_four_girls_stairs_leaving",
+            "src": "assets/hyaku/7a4587735215.webp"
+          },
+          {
+            "id": "qx_adai_glasses_crooked_sidethread",
+            "src": "assets/hyaku/f352d24b2423.webp"
+          },
+          {
+            "id": "xf_fried_chicken_stall_candid",
+            "src": "assets/hyaku/476782f1b2e1.webp"
+          },
+          {
+            "id": "dy_holding_chicken_plaza",
+            "src": "assets/hyaku/4c7843158e8e.webp"
+          },
+          {
+            "id": "ch_alu_plaza_stare_cameo",
+            "src": "assets/hyaku/7337d71de407.webp"
+          },
+          {
+            "id": "qx_casebook_013_reveal_anomaly",
+            "src": "assets/hyaku/e83d0d61f688.webp"
+          }
+        ],
+        "cover": "assets/hyaku/bf97691e41d4.webp"
       }
     ],
     "published_count": 12,
-    "total_chapter_count": 44,
+    "total_chapter_count": 45,
     "total_story_count": 100
   },
   "gallery": {
