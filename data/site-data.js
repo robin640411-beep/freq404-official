@@ -3399,12 +3399,112 @@ window.FREQ404_DATA = {
         "summary": "校園裡出現一隻黃白毛色、有著大黑眼圈與黑耳朵（像熊貓）的短腿柯基校犬「阿魯」，體內封印著強大靈力的古老神秘存在。牠其實並非造謠說老師壞話，而是極度誠實、口無遮攔地直說老師真實存在的缺點，還熱愛長篇說教與譏諷。最後春花為了讓牠閉嘴，順手把自己包便當的格紋毛巾綁在牠脖子上，卻意外形成封印——只要綁著便當包巾就只有春花聽得懂牠說話，領巾一脫落所有人就會立刻聽到牠的毒舌實話說教。阿魯就此正式成為春花的專屬寵物與404的一員。",
         "source_motif": "人面犬",
         "timeline": "現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/daa8007c3afe.webp",
+        "chapters": [
+          {
+            "seq": 46,
+            "scene_id": "hyaku-013-discovery-01",
+            "story_number": 13,
+            "story_code": "SMH-013",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "SMH-013《會說老師壞話的校犬》發現篇（part 1，危險等級 Lv.2）初稿已完成。承接 012 結局篇隔天週五午休（12:12–12:48），四人在神木高中中庭樹圃正式目擊無領巾熊貓眼短腿柯基「阿魯」開口說人話，當面直白吐槽教務處陳老師簡報字太小與偷藏泡麵、對路過學生展開帶有嚴師長影的 Lv.2 立正說教，並戳破夏風喝黑糖奶茶、嫌棄春花格紋便當包巾折角沒對齊。中段自然穿插 014 操場遠端扭動白影現象照與 015 實習老師逆光戴口罩謠言伏筆；後段依抽籤結果 side_thread_takeover，由夏風掏出合作社「香菜花生厚片吐司」引爆午餐大評比、搶春花小章魚熱狗便當與週六芋圓冰之約，徹底接管群聊並把校犬忘在腦後。全篇共 91 則訊息、14 張生活照（含 2 張核心異常照）與 20 張本人貼圖，已通過 JSON 完整性與角色貼圖驗證。",
+            "time_relation": "接續前篇012結局篇（週四17:14四人在神木車站前廣場吃完鹽酥雞、看見花台邊無領巾的熊貓眼柯基，且神秘事件簿顯現013《會說老師壞話的校犬》，眾人約好隔天中午抽販賣機盲盒兼找校犬）。本篇時間為隔天週五午休12:12至12:48，地點在神木高中一樓走廊販賣機旁、中庭大樹圃與樹下木長椅。夏風與冬月先在一樓走廊抽販賣機盲盒，春花與秋雪先到中庭大樹下準備吃午餐（春花的便當以暖米白淺咖格紋棉質包巾包裹）。12:17春花與秋雪赫然目擊昨日那隻無領巾、大黑眼圈與黑耳朵的短腿柯基（阿魯正式大登場！）大搖大擺站在樹圃石墩上，竟然口吐流利人話，對教務處老師當面直白吐槽簡報字太小、凌晨兩點躲辦公室吃泡麵等真實缺點，且在陽光下投出雙手插腰訓話的人型背影影子與自動排成半圓的落葉（Lv.2局部規則束縛），老師竟當場臉紅愣住點頭。冬月與夏風趕到後，又拍到路過學生被白牆上的嚴師長影震懾得乖乖立正聽這隻短腿狗長篇說教，連夏風都被阿魯當場戳破昨天發誓喝燕麥奶今天卻喝黑糖奶茶而社死崩潰。春花蹲下想請牠吃玉子燒，反被阿魯嫌棄便當包巾折角沒對齊。12:31春花隨手拍向操場時遠方角落拍到不斷扭動的白色布影（014現象伏筆），冬月亦順口聊起新來實習老師永遠逆光戴口罩看不清臉的校園八卦（015謠言伏筆），兩者皆未對成員造成影響。12:34起，夏風掏出合作社期間限定「香菜花生厚片吐司」引爆全群激烈歪樓，轉向反香菜攻防、合作社午餐開箱、搶食春花便當小章魚熱狗與討論週六放假去吃芋圓冰，完全接管群聊並把樹圃上的校犬忘在腦後（side_thread_takeover），事件尚未解決。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "ch",
+                "dy",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/9f8f4411357d.webp",
+              "assets/hyaku/668f497e1ac0.webp",
+              "assets/hyaku/018596fad1ff.webp",
+              "assets/hyaku/43cb5a133f8d.webp",
+              "assets/hyaku/83063e5b9b7d.webp",
+              "assets/hyaku/63db19b07db0.webp",
+              "assets/hyaku/5ce2ffb84282.webp",
+              "assets/hyaku/c8e4eafcab10.webp",
+              "assets/hyaku/c05a07cde412.webp",
+              "assets/hyaku/0c181b7f1b38.webp",
+              "assets/hyaku/370fb3a4f5c1.webp",
+              "assets/hyaku/a60bb0111b35.webp",
+              "assets/hyaku/40c6eebbce4b.webp",
+              "assets/hyaku/6cb613b636e5.webp",
+              "assets/hyaku/f260489dad8e.webp",
+              "assets/hyaku/994f85517c3f.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "xf_vending_gacha_selfie",
+                "src": "assets/hyaku/daa8007c3afe.webp"
+              },
+              {
+                "id": "ch_courtyard_bento_cloth",
+                "src": "assets/hyaku/355744594506.webp"
+              },
+              {
+                "id": "qx_alu_lecturing_teacher_anomaly",
+                "src": "assets/hyaku/4a6e30f3c513.webp"
+              },
+              {
+                "id": "qx_shocked_whisper_selfie",
+                "src": "assets/hyaku/df71a2799303.webp"
+              },
+              {
+                "id": "ch_alu_deadpan_closeup",
+                "src": "assets/hyaku/a15096e141f0.webp"
+              },
+              {
+                "id": "dy_students_standing_attention_anomaly",
+                "src": "assets/hyaku/86ec550004d8.webp"
+              },
+              {
+                "id": "xf_busted_milktea_selfie",
+                "src": "assets/hyaku/9b9bf3979850.webp"
+              },
+              {
+                "id": "qx_ch_offering_tamagoyaki",
+                "src": "assets/hyaku/dcc7894e5528.webp"
+              },
+              {
+                "id": "ch_playground_white_shadow_foreshadow",
+                "src": "assets/hyaku/6dbe08a58cbd.webp"
+              },
+              {
+                "id": "xf_cilantro_peanut_toast_sidethread",
+                "src": "assets/hyaku/53f4c5514fa4.webp"
+              },
+              {
+                "id": "qx_shocked_cilantro_recoil",
+                "src": "assets/hyaku/8397aea4ceda.webp"
+              },
+              {
+                "id": "dy_pork_floss_bread_deadpan",
+                "src": "assets/hyaku/4b8eb63ca7fa.webp"
+              },
+              {
+                "id": "ch_bento_octopus_sausage_closeup",
+                "src": "assets/hyaku/89285ca00c1a.webp"
+              },
+              {
+                "id": "qx_four_girls_lunch_chaos",
+                "src": "assets/hyaku/361754814b5a.webp"
+              }
+            ],
+            "cover": "assets/hyaku/daa8007c3afe.webp"
+          }
+        ],
+        "total_pages": 16
       },
       {
         "number": 14,
@@ -7346,10 +7446,109 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/bf97691e41d4.webp"
+      },
+      {
+        "seq": 46,
+        "scene_id": "hyaku-013-discovery-01",
+        "story_number": 13,
+        "story_code": "SMH-013",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "SMH-013《會說老師壞話的校犬》發現篇（part 1，危險等級 Lv.2）初稿已完成。承接 012 結局篇隔天週五午休（12:12–12:48），四人在神木高中中庭樹圃正式目擊無領巾熊貓眼短腿柯基「阿魯」開口說人話，當面直白吐槽教務處陳老師簡報字太小與偷藏泡麵、對路過學生展開帶有嚴師長影的 Lv.2 立正說教，並戳破夏風喝黑糖奶茶、嫌棄春花格紋便當包巾折角沒對齊。中段自然穿插 014 操場遠端扭動白影現象照與 015 實習老師逆光戴口罩謠言伏筆；後段依抽籤結果 side_thread_takeover，由夏風掏出合作社「香菜花生厚片吐司」引爆午餐大評比、搶春花小章魚熱狗便當與週六芋圓冰之約，徹底接管群聊並把校犬忘在腦後。全篇共 91 則訊息、14 張生活照（含 2 張核心異常照）與 20 張本人貼圖，已通過 JSON 完整性與角色貼圖驗證。",
+        "time_relation": "接續前篇012結局篇（週四17:14四人在神木車站前廣場吃完鹽酥雞、看見花台邊無領巾的熊貓眼柯基，且神秘事件簿顯現013《會說老師壞話的校犬》，眾人約好隔天中午抽販賣機盲盒兼找校犬）。本篇時間為隔天週五午休12:12至12:48，地點在神木高中一樓走廊販賣機旁、中庭大樹圃與樹下木長椅。夏風與冬月先在一樓走廊抽販賣機盲盒，春花與秋雪先到中庭大樹下準備吃午餐（春花的便當以暖米白淺咖格紋棉質包巾包裹）。12:17春花與秋雪赫然目擊昨日那隻無領巾、大黑眼圈與黑耳朵的短腿柯基（阿魯正式大登場！）大搖大擺站在樹圃石墩上，竟然口吐流利人話，對教務處老師當面直白吐槽簡報字太小、凌晨兩點躲辦公室吃泡麵等真實缺點，且在陽光下投出雙手插腰訓話的人型背影影子與自動排成半圓的落葉（Lv.2局部規則束縛），老師竟當場臉紅愣住點頭。冬月與夏風趕到後，又拍到路過學生被白牆上的嚴師長影震懾得乖乖立正聽這隻短腿狗長篇說教，連夏風都被阿魯當場戳破昨天發誓喝燕麥奶今天卻喝黑糖奶茶而社死崩潰。春花蹲下想請牠吃玉子燒，反被阿魯嫌棄便當包巾折角沒對齊。12:31春花隨手拍向操場時遠方角落拍到不斷扭動的白色布影（014現象伏筆），冬月亦順口聊起新來實習老師永遠逆光戴口罩看不清臉的校園八卦（015謠言伏筆），兩者皆未對成員造成影響。12:34起，夏風掏出合作社期間限定「香菜花生厚片吐司」引爆全群激烈歪樓，轉向反香菜攻防、合作社午餐開箱、搶食春花便當小章魚熱狗與討論週六放假去吃芋圓冰，完全接管群聊並把樹圃上的校犬忘在腦後（side_thread_takeover），事件尚未解決。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "ch",
+            "dy",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/9f8f4411357d.webp",
+          "assets/hyaku/668f497e1ac0.webp",
+          "assets/hyaku/018596fad1ff.webp",
+          "assets/hyaku/43cb5a133f8d.webp",
+          "assets/hyaku/83063e5b9b7d.webp",
+          "assets/hyaku/63db19b07db0.webp",
+          "assets/hyaku/5ce2ffb84282.webp",
+          "assets/hyaku/c8e4eafcab10.webp",
+          "assets/hyaku/c05a07cde412.webp",
+          "assets/hyaku/0c181b7f1b38.webp",
+          "assets/hyaku/370fb3a4f5c1.webp",
+          "assets/hyaku/a60bb0111b35.webp",
+          "assets/hyaku/40c6eebbce4b.webp",
+          "assets/hyaku/6cb613b636e5.webp",
+          "assets/hyaku/f260489dad8e.webp",
+          "assets/hyaku/994f85517c3f.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "xf_vending_gacha_selfie",
+            "src": "assets/hyaku/daa8007c3afe.webp"
+          },
+          {
+            "id": "ch_courtyard_bento_cloth",
+            "src": "assets/hyaku/355744594506.webp"
+          },
+          {
+            "id": "qx_alu_lecturing_teacher_anomaly",
+            "src": "assets/hyaku/4a6e30f3c513.webp"
+          },
+          {
+            "id": "qx_shocked_whisper_selfie",
+            "src": "assets/hyaku/df71a2799303.webp"
+          },
+          {
+            "id": "ch_alu_deadpan_closeup",
+            "src": "assets/hyaku/a15096e141f0.webp"
+          },
+          {
+            "id": "dy_students_standing_attention_anomaly",
+            "src": "assets/hyaku/86ec550004d8.webp"
+          },
+          {
+            "id": "xf_busted_milktea_selfie",
+            "src": "assets/hyaku/9b9bf3979850.webp"
+          },
+          {
+            "id": "qx_ch_offering_tamagoyaki",
+            "src": "assets/hyaku/dcc7894e5528.webp"
+          },
+          {
+            "id": "ch_playground_white_shadow_foreshadow",
+            "src": "assets/hyaku/6dbe08a58cbd.webp"
+          },
+          {
+            "id": "xf_cilantro_peanut_toast_sidethread",
+            "src": "assets/hyaku/53f4c5514fa4.webp"
+          },
+          {
+            "id": "qx_shocked_cilantro_recoil",
+            "src": "assets/hyaku/8397aea4ceda.webp"
+          },
+          {
+            "id": "dy_pork_floss_bread_deadpan",
+            "src": "assets/hyaku/4b8eb63ca7fa.webp"
+          },
+          {
+            "id": "ch_bento_octopus_sausage_closeup",
+            "src": "assets/hyaku/89285ca00c1a.webp"
+          },
+          {
+            "id": "qx_four_girls_lunch_chaos",
+            "src": "assets/hyaku/361754814b5a.webp"
+          }
+        ],
+        "cover": "assets/hyaku/daa8007c3afe.webp"
       }
     ],
-    "published_count": 12,
-    "total_chapter_count": 45,
+    "published_count": 13,
+    "total_chapter_count": 46,
     "total_story_count": 100
   },
   "gallery": {
