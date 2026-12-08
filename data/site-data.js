@@ -3399,7 +3399,7 @@ window.FREQ404_DATA = {
         "summary": "校園裡出現一隻黃白毛色、有著大黑眼圈與黑耳朵（像熊貓）的短腿柯基校犬「阿魯」，體內封印著強大靈力的古老神秘存在。牠其實並非造謠說老師壞話，而是極度誠實、口無遮攔地直說老師真實存在的缺點，還熱愛長篇說教與譏諷。最後春花為了讓牠閉嘴，順手把自己包便當的格紋毛巾綁在牠脖子上，卻意外形成封印——只要綁著便當包巾就只有春花聽得懂牠說話，領巾一脫落所有人就會立刻聽到牠的毒舌實話說教。阿魯就此正式成為春花的專屬寵物與404的一員。",
         "source_motif": "人面犬",
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/daa8007c3afe.webp",
@@ -3600,9 +3600,108 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/90360ebcc203.webp"
+          },
+          {
+            "seq": 48,
+            "scene_id": "hyaku-013-ending-01",
+            "story_number": 13,
+            "story_code": "SMH-013",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "緊接前篇013調查篇（週五放學後16:56四人在神木鎮巷口老柑仔店吹完口哨糖、拍完夕陽合照，正準備各自回家卻把校犬忘在腦後）。本篇時間為同一天週五黃昏16:57至17:31，地點從神木鎮巷口老柑仔店外、紅磚巷弄轉角，一路延伸至傍晚剛點亮暖燈的巷口鐵皮車輪餅攤與路燈長椅。16:57四人剛起身準備散會，秋雪一回頭就看見無領巾的熊貓眼柯基「阿魯」竟然默默坐在長凳後方電線桿旁用死魚眼盯著她們，隨即開口吐槽四人吹口哨糖像小學生；16:59剛好一名下班路過買東西的男老師經過巷口，阿魯立刻轉頭對老師口無遮攔直說缺點，腳邊再次浮現落葉半圓與紅磚牆上的嚴師長影（Lv.2局部規則束縛）。17:01春花為了讓阿魯閉嘴，從容解開自己包空木便當盒的暖米白淺咖格紋棉質便當包巾，17:02順手替阿魯俐落綁在脖子上——竟然意外觸發溫柔金光封印，落葉圈當場消散、老師鬆口氣離開，且從此只要綁著便當包巾就只有春花聽得懂阿魯說話，其餘三人只聽到可愛的汪汪叫！17:08走到一半阿魯甩頭抓癢讓便當包巾意外滑落柏油路，封印暫時解除，全場瞬間聽見阿魯火力全開的毒舌實話說教（連秋雪帆布包裡的舊超商發票、夏風床底藏辣味洋芋片都被抖出來），逼得三人崩潰急喊拜託春花快把便當巾綁回去；17:11春花笑著把格紋便當包巾仔細打好雙結綁回阿魯脖子，阿魯徹底認命乖乖跟在春花腳邊，正式成為春花專屬寵物與頻率404的一員，事件013圓滿結案。17:16在路燈長椅旁，秋雪翻開神秘事件簿確認結案，發現左頁已浮現下一則事件014《不能看懂的白影》標題與簡介，書縫中央夾著乾燥葉子書籤，右頁僅右上角印有015，並由葉子往右頁投出一道不斷微妙扭曲的白影剪影。17:19起冬月在巷口車輪餅攤掏零錢時順手摸出上個月的發票竟發現中了兩百元，立刻引爆「冬月中兩百請吃車輪餅＋紅豆奶油菜脯口味大戰」無關支線全面接管群聊（side_thread_takeover），大家把014事件簿完全拋在腦後，在傍晚暖燈下與戴著格紋便當包巾的阿魯一起開心吃熱騰騰車輪餅收尾。",
+            "time_relation": "緊接前篇013調查篇（週五放學後16:56四人在神木鎮巷口老柑仔店吹完口哨糖、拍完夕陽合照，正準備各自回家卻把校犬忘在腦後）。本篇時間為同一天週五黃昏16:57至17:31，地點從神木鎮巷口老柑仔店外、紅磚巷弄轉角，一路延伸至傍晚剛點亮暖燈的巷口鐵皮車輪餅攤與路燈長椅。16:57四人剛起身準備散會，秋雪一回頭就看見無領巾的熊貓眼柯基「阿魯」竟然默默坐在長凳後方電線桿旁用死魚眼盯著她們，隨即開口吐槽四人吹口哨糖像小學生；16:59剛好一名下班路過買東西的男老師經過巷口，阿魯立刻轉頭對老師口無遮攔直說缺點，腳邊再次浮現落葉半圓與紅磚牆上的嚴師長影（Lv.2局部規則束縛）。17:01春花為了讓阿魯閉嘴，從容解開自己包空木便當盒的暖米白淺咖格紋棉質便當包巾，17:02順手替阿魯俐落綁在脖子上——竟然意外觸發溫柔金光封印，落葉圈當場消散、老師鬆口氣離開，且從此只要綁著便當包巾就只有春花聽得懂阿魯說話，其餘三人只聽到可愛的汪汪叫！17:08走到一半阿魯甩頭抓癢讓便當包巾意外滑落柏油路，封印暫時解除，全場瞬間聽見阿魯火力全開的毒舌實話說教（連秋雪帆布包裡的舊超商發票、夏風床底藏辣味洋芋片都被抖出來），逼得三人崩潰急喊拜託春花快把便當巾綁回去；17:11春花笑著把格紋便當包巾仔細打好雙結綁回阿魯脖子，阿魯徹底認命乖乖跟在春花腳邊，正式成為春花專屬寵物與頻率404的一員，事件013圓滿結案。17:16在路燈長椅旁，秋雪翻開神秘事件簿確認結案，發現左頁已浮現下一則事件014《不能看懂的白影》標題與簡介，書縫中央夾著乾燥葉子書籤，右頁僅右上角印有015，並由葉子往右頁投出一道不斷微妙扭曲的白影剪影。17:19起冬月在巷口車輪餅攤掏零錢時順手摸出上個月的發票竟發現中了兩百元，立刻引爆「冬月中兩百請吃車輪餅＋紅豆奶油菜脯口味大戰」無關支線全面接管群聊（side_thread_takeover），大家把014事件簿完全拋在腦後，在傍晚暖燈下與戴著格紋便當包巾的阿魯一起開心吃熱騰騰車輪餅收尾。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/bf13ec936447.webp",
+              "assets/hyaku/ef44c562f0d7.webp",
+              "assets/hyaku/c71c00d36bff.webp",
+              "assets/hyaku/4b4e48831894.webp",
+              "assets/hyaku/796a5871c3fc.webp",
+              "assets/hyaku/0696f3573689.webp",
+              "assets/hyaku/6be2be932bea.webp",
+              "assets/hyaku/70db04dbe88b.webp",
+              "assets/hyaku/85d7c6a4892e.webp",
+              "assets/hyaku/dfe58e573fa1.webp",
+              "assets/hyaku/049208214735.webp",
+              "assets/hyaku/ef7dddf454e1.webp",
+              "assets/hyaku/8be94d28eb41.webp",
+              "assets/hyaku/e1f8aacdb8ad.webp",
+              "assets/hyaku/bab275d2c6f7.webp",
+              "assets/hyaku/f8efc55c15e5.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "qx_alu_ambush_bench_bare",
+                "src": "assets/hyaku/3a721600e502.webp"
+              },
+              {
+                "id": "xf_alley_teacher_lecture_anomaly",
+                "src": "assets/hyaku/f6a2a01c4d6f.webp"
+              },
+              {
+                "id": "ch_untying_bento_cloth",
+                "src": "assets/hyaku/718e7818ce5d.webp"
+              },
+              {
+                "id": "qx_bento_cloth_seal_moment_anomaly",
+                "src": "assets/hyaku/0f840a5f65ce.webp"
+              },
+              {
+                "id": "ch_alu_sealed_bento_scarf_portrait",
+                "src": "assets/hyaku/466d200713e9.webp"
+              },
+              {
+                "id": "xf_dy_confused_bark_selfie",
+                "src": "assets/hyaku/fd9d5421948b.webp"
+              },
+              {
+                "id": "dy_scarf_slipped_off_panic",
+                "src": "assets/hyaku/b3ff1c6ff8d1.webp"
+              },
+              {
+                "id": "qx_xf_covering_ears_panic_selfie",
+                "src": "assets/hyaku/a960cacda420.webp"
+              },
+              {
+                "id": "ch_double_knot_victory_selfie",
+                "src": "assets/hyaku/e8d9348a6c7d.webp"
+              },
+              {
+                "id": "qx_casebook_014_reveal_anomaly",
+                "src": "assets/hyaku/756449632082.webp"
+              },
+              {
+                "id": "dy_winning_receipt_closeup",
+                "src": "assets/hyaku/d449fa0be773.webp"
+              },
+              {
+                "id": "xf_wheel_cake_griddle_stall",
+                "src": "assets/hyaku/14f8192dba00.webp"
+              },
+              {
+                "id": "qx_custard_wheel_cake_bite",
+                "src": "assets/hyaku/60c06e6bcb6c.webp"
+              },
+              {
+                "id": "ch_twilight_404_and_alu_group_selfie",
+                "src": "assets/hyaku/5b1873fadcb1.webp"
+              }
+            ],
+            "cover": "assets/hyaku/3a721600e502.webp"
           }
         ],
-        "total_pages": 31
+        "total_pages": 47
       },
       {
         "number": 14,
@@ -3613,8 +3712,8 @@ window.FREQ404_DATA = {
         "summary": "操場另一端有個不斷扭動的白色身影。遠看像晾曬的布，越想辨認動作的人，越會忘記人類正常走路應該是什麼樣子。",
         "source_motif": "扭來扭去／Kunekune",
         "timeline": "現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -7741,10 +7840,109 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/90360ebcc203.webp"
+      },
+      {
+        "seq": 48,
+        "scene_id": "hyaku-013-ending-01",
+        "story_number": 13,
+        "story_code": "SMH-013",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "緊接前篇013調查篇（週五放學後16:56四人在神木鎮巷口老柑仔店吹完口哨糖、拍完夕陽合照，正準備各自回家卻把校犬忘在腦後）。本篇時間為同一天週五黃昏16:57至17:31，地點從神木鎮巷口老柑仔店外、紅磚巷弄轉角，一路延伸至傍晚剛點亮暖燈的巷口鐵皮車輪餅攤與路燈長椅。16:57四人剛起身準備散會，秋雪一回頭就看見無領巾的熊貓眼柯基「阿魯」竟然默默坐在長凳後方電線桿旁用死魚眼盯著她們，隨即開口吐槽四人吹口哨糖像小學生；16:59剛好一名下班路過買東西的男老師經過巷口，阿魯立刻轉頭對老師口無遮攔直說缺點，腳邊再次浮現落葉半圓與紅磚牆上的嚴師長影（Lv.2局部規則束縛）。17:01春花為了讓阿魯閉嘴，從容解開自己包空木便當盒的暖米白淺咖格紋棉質便當包巾，17:02順手替阿魯俐落綁在脖子上——竟然意外觸發溫柔金光封印，落葉圈當場消散、老師鬆口氣離開，且從此只要綁著便當包巾就只有春花聽得懂阿魯說話，其餘三人只聽到可愛的汪汪叫！17:08走到一半阿魯甩頭抓癢讓便當包巾意外滑落柏油路，封印暫時解除，全場瞬間聽見阿魯火力全開的毒舌實話說教（連秋雪帆布包裡的舊超商發票、夏風床底藏辣味洋芋片都被抖出來），逼得三人崩潰急喊拜託春花快把便當巾綁回去；17:11春花笑著把格紋便當包巾仔細打好雙結綁回阿魯脖子，阿魯徹底認命乖乖跟在春花腳邊，正式成為春花專屬寵物與頻率404的一員，事件013圓滿結案。17:16在路燈長椅旁，秋雪翻開神秘事件簿確認結案，發現左頁已浮現下一則事件014《不能看懂的白影》標題與簡介，書縫中央夾著乾燥葉子書籤，右頁僅右上角印有015，並由葉子往右頁投出一道不斷微妙扭曲的白影剪影。17:19起冬月在巷口車輪餅攤掏零錢時順手摸出上個月的發票竟發現中了兩百元，立刻引爆「冬月中兩百請吃車輪餅＋紅豆奶油菜脯口味大戰」無關支線全面接管群聊（side_thread_takeover），大家把014事件簿完全拋在腦後，在傍晚暖燈下與戴著格紋便當包巾的阿魯一起開心吃熱騰騰車輪餅收尾。",
+        "time_relation": "緊接前篇013調查篇（週五放學後16:56四人在神木鎮巷口老柑仔店吹完口哨糖、拍完夕陽合照，正準備各自回家卻把校犬忘在腦後）。本篇時間為同一天週五黃昏16:57至17:31，地點從神木鎮巷口老柑仔店外、紅磚巷弄轉角，一路延伸至傍晚剛點亮暖燈的巷口鐵皮車輪餅攤與路燈長椅。16:57四人剛起身準備散會，秋雪一回頭就看見無領巾的熊貓眼柯基「阿魯」竟然默默坐在長凳後方電線桿旁用死魚眼盯著她們，隨即開口吐槽四人吹口哨糖像小學生；16:59剛好一名下班路過買東西的男老師經過巷口，阿魯立刻轉頭對老師口無遮攔直說缺點，腳邊再次浮現落葉半圓與紅磚牆上的嚴師長影（Lv.2局部規則束縛）。17:01春花為了讓阿魯閉嘴，從容解開自己包空木便當盒的暖米白淺咖格紋棉質便當包巾，17:02順手替阿魯俐落綁在脖子上——竟然意外觸發溫柔金光封印，落葉圈當場消散、老師鬆口氣離開，且從此只要綁著便當包巾就只有春花聽得懂阿魯說話，其餘三人只聽到可愛的汪汪叫！17:08走到一半阿魯甩頭抓癢讓便當包巾意外滑落柏油路，封印暫時解除，全場瞬間聽見阿魯火力全開的毒舌實話說教（連秋雪帆布包裡的舊超商發票、夏風床底藏辣味洋芋片都被抖出來），逼得三人崩潰急喊拜託春花快把便當巾綁回去；17:11春花笑著把格紋便當包巾仔細打好雙結綁回阿魯脖子，阿魯徹底認命乖乖跟在春花腳邊，正式成為春花專屬寵物與頻率404的一員，事件013圓滿結案。17:16在路燈長椅旁，秋雪翻開神秘事件簿確認結案，發現左頁已浮現下一則事件014《不能看懂的白影》標題與簡介，書縫中央夾著乾燥葉子書籤，右頁僅右上角印有015，並由葉子往右頁投出一道不斷微妙扭曲的白影剪影。17:19起冬月在巷口車輪餅攤掏零錢時順手摸出上個月的發票竟發現中了兩百元，立刻引爆「冬月中兩百請吃車輪餅＋紅豆奶油菜脯口味大戰」無關支線全面接管群聊（side_thread_takeover），大家把014事件簿完全拋在腦後，在傍晚暖燈下與戴著格紋便當包巾的阿魯一起開心吃熱騰騰車輪餅收尾。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/bf13ec936447.webp",
+          "assets/hyaku/ef44c562f0d7.webp",
+          "assets/hyaku/c71c00d36bff.webp",
+          "assets/hyaku/4b4e48831894.webp",
+          "assets/hyaku/796a5871c3fc.webp",
+          "assets/hyaku/0696f3573689.webp",
+          "assets/hyaku/6be2be932bea.webp",
+          "assets/hyaku/70db04dbe88b.webp",
+          "assets/hyaku/85d7c6a4892e.webp",
+          "assets/hyaku/dfe58e573fa1.webp",
+          "assets/hyaku/049208214735.webp",
+          "assets/hyaku/ef7dddf454e1.webp",
+          "assets/hyaku/8be94d28eb41.webp",
+          "assets/hyaku/e1f8aacdb8ad.webp",
+          "assets/hyaku/bab275d2c6f7.webp",
+          "assets/hyaku/f8efc55c15e5.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "qx_alu_ambush_bench_bare",
+            "src": "assets/hyaku/3a721600e502.webp"
+          },
+          {
+            "id": "xf_alley_teacher_lecture_anomaly",
+            "src": "assets/hyaku/f6a2a01c4d6f.webp"
+          },
+          {
+            "id": "ch_untying_bento_cloth",
+            "src": "assets/hyaku/718e7818ce5d.webp"
+          },
+          {
+            "id": "qx_bento_cloth_seal_moment_anomaly",
+            "src": "assets/hyaku/0f840a5f65ce.webp"
+          },
+          {
+            "id": "ch_alu_sealed_bento_scarf_portrait",
+            "src": "assets/hyaku/466d200713e9.webp"
+          },
+          {
+            "id": "xf_dy_confused_bark_selfie",
+            "src": "assets/hyaku/fd9d5421948b.webp"
+          },
+          {
+            "id": "dy_scarf_slipped_off_panic",
+            "src": "assets/hyaku/b3ff1c6ff8d1.webp"
+          },
+          {
+            "id": "qx_xf_covering_ears_panic_selfie",
+            "src": "assets/hyaku/a960cacda420.webp"
+          },
+          {
+            "id": "ch_double_knot_victory_selfie",
+            "src": "assets/hyaku/e8d9348a6c7d.webp"
+          },
+          {
+            "id": "qx_casebook_014_reveal_anomaly",
+            "src": "assets/hyaku/756449632082.webp"
+          },
+          {
+            "id": "dy_winning_receipt_closeup",
+            "src": "assets/hyaku/d449fa0be773.webp"
+          },
+          {
+            "id": "xf_wheel_cake_griddle_stall",
+            "src": "assets/hyaku/14f8192dba00.webp"
+          },
+          {
+            "id": "qx_custard_wheel_cake_bite",
+            "src": "assets/hyaku/60c06e6bcb6c.webp"
+          },
+          {
+            "id": "ch_twilight_404_and_alu_group_selfie",
+            "src": "assets/hyaku/5b1873fadcb1.webp"
+          }
+        ],
+        "cover": "assets/hyaku/3a721600e502.webp"
       }
     ],
     "published_count": 13,
-    "total_chapter_count": 47,
+    "total_chapter_count": 48,
     "total_story_count": 100
   },
   "gallery": {
