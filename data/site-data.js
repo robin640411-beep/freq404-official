@@ -933,10 +933,6 @@ window.FREQ404_DATA = {
               {
                 "id": "question",
                 "src": "assets/hyaku/63912f2dbe1e.webp"
-              },
-              {
-                "id": "crane",
-                "src": "assets/hyaku/b345bd444b9b.webp"
               }
             ],
             "cover": "assets/hyaku/a2339def7f9e.webp"
@@ -3744,7 +3740,7 @@ window.FREQ404_DATA = {
         "summary": "操場另一端有個不斷扭動的白色身影。遠看像晾曬的布，越想辨認動作的人，越會忘記人類正常走路應該是什麼樣子。",
         "source_motif": "扭來扭去／Kunekune",
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/baac40ef68ab.webp",
@@ -3947,9 +3943,107 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/145fcb63ade4.webp"
+          },
+          {
+            "seq": 51,
+            "scene_id": "hyaku-014-ending-01",
+            "story_number": 14,
+            "story_code": "SMH-014",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "承接014調查篇12:55海景涼亭懸念，四人與戴格紋便當包巾的阿魯在夏風戴海龜墨鏡打四拍正步示範與阿魯毒舌說教下，奇蹟般教會了純白布影正常人類走路；白影解開扭曲雙腿並正常揮手道別後消失在墾丁海風陽光中，只在沙灘留下憑空終止的整齊腳印。眾人隨後逛鵝鑾鼻燈塔、吃屏東芒果雪花冰（輕量觸及冰店老闆娘沒聽過神木鎮暗線與秋雪左手曬黑短副本），並在春花聊起新實習老師傳聞後，於神秘事件簿左頁解鎖015《實習教師沒有臉》與校園平面圖無臉人頭影子，最後全員與阿魯在燈塔前拍下燦爛大合照收尾。",
+            "time_relation": "緊接前篇 hyaku-014-investigation-01（週末連假中午 12:55 四人與阿魯在墾丁南灣海景涼亭內，發現純白身影已沿著沙灘走到涼亭階梯外十公尺處，還笨拙舉臂模仿夏風拍手並往階梯走上來）。本篇時間為同日 12:56 至 13:36。12:56 白影踏上涼亭木階梯中段繼續笨拙拍手；冬月提議別直視它，直接用穩定四拍行進節奏把正確的走路方式示範給它看。12:58 夏風重新戴上亮藍立體小海龜墨鏡（充當防看懂護目鏡），在海邊木棧道上超浮誇正步走並大聲拍手喊「一二一二」；繫著春花格紋便當包巾的阿魯在涼亭地板上氣呼呼狂汪說教，由春花笑咪咪翻譯牠罵白影「連四分音符都踩不穩，左腳先出啦笨蛋」。四人排成一列目不斜視跟著節奏踏步往前走，沒想到原本渾身亂扭的白影竟奇蹟般「學會」了正常人類步伐——13:03 冬月回頭斜拍發現白影已經解開麻花捲雙腿、筆直俐落地左腳配右手跟拍行走；13:05 白影走到海邊草坡前停下，用不再折成Z字型的正常手臂朝她們禮貌揮手道別，隨即大步走入耀眼海風日光中消失不見。13:07 夏風回沙灘查看，發現原本混亂的S型拖痕已變成一排整齊正常的左右腳印，卻在空曠沙灘正中央戛然而止（misunderstanding_with_lingering_mystery）。事件和平落幕後，四人帶著阿魯前往鵝鑾鼻燈塔大草原散步打卡，並於附近海邊冰店大啖屏東芒果雪花冰；點冰時親切老闆娘閒聊問起她們哪裡來，聽見「神木高中」卻以為在阿里山且手機查不到（外縣市輕量暗線自然帶過）；吃冰時秋雪一閃而過發現左手曬得比右手黑一圈（stay_on_topic 簡短無關副本）。13:27 春花滑到高二群組八卦，隨口聊起聽說下禮拜學校將來一位新實習老師、據說總是逆光加戴口罩讓人完全看不清五官（未來015謠言伏筆，目前無影響）；13:29 秋雪在樹蔭木長椅上攤開神秘事件簿確認014結案，驚見左頁已浮現015《實習教師沒有臉》標題與簡介，書縫中央夾著乾燥葉子書籤，右頁僅右上角印有016，而乾燥葉子竟往空白右頁投出一顆內部刻滿校園平面圖線條的無臉人頭奇異影子。13:35 四人與阿魯在鵝鑾鼻燈塔藍天草地上拍下燦爛大合照，為這趟奇妙又歡樂的墾丁白影之旅畫下餘韻十足的句點。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/942bc36bf65c.webp",
+              "assets/hyaku/2a2157b02450.webp",
+              "assets/hyaku/eccf99426e8e.webp",
+              "assets/hyaku/7b4e0cf9961f.webp",
+              "assets/hyaku/d701cf0e8945.webp",
+              "assets/hyaku/fd2675ef4848.webp",
+              "assets/hyaku/8a9f8d1bce25.webp",
+              "assets/hyaku/c562e240b4c7.webp",
+              "assets/hyaku/1cc9c65060f2.webp",
+              "assets/hyaku/6def855ac72a.webp",
+              "assets/hyaku/346900a28d37.webp",
+              "assets/hyaku/d28d645ab90b.webp",
+              "assets/hyaku/b4ff8ba8cdac.webp",
+              "assets/hyaku/6d808683ad7c.webp",
+              "assets/hyaku/bc97d5b2a4cb.webp"
+            ],
+            "page_count": 15,
+            "photos": [
+              {
+                "id": "qx_white_figure_stairs_clapping_anomaly",
+                "src": "assets/hyaku/4e5e6aca7564.webp"
+              },
+              {
+                "id": "dy_xf_turtle_march_coach",
+                "src": "assets/hyaku/0bfbf81861e8.webp"
+              },
+              {
+                "id": "qx_alu_coach_barking_bento_cloth",
+                "src": "assets/hyaku/570dfcfda43e.webp"
+              },
+              {
+                "id": "ch_404_march_line_selfie",
+                "src": "assets/hyaku/3d3b153251fc.webp"
+              },
+              {
+                "id": "dy_white_figure_learning_walk_anomaly",
+                "src": "assets/hyaku/ef324403709a.webp"
+              },
+              {
+                "id": "qx_white_figure_normal_wave_anomaly",
+                "src": "assets/hyaku/7fce57560e98.webp"
+              },
+              {
+                "id": "xf_neat_sand_footprints_stop_anomaly",
+                "src": "assets/hyaku/eeffbef72150.webp"
+              },
+              {
+                "id": "xf_victory_turtle_glasses_selfie",
+                "src": "assets/hyaku/1c22d9c8afff.webp"
+              },
+              {
+                "id": "ch_eluanbi_lighthouse_walk",
+                "src": "assets/hyaku/898d368b3e1d.webp"
+              },
+              {
+                "id": "xf_kenting_mango_shaved_ice",
+                "src": "assets/hyaku/11286bcb0fdf.webp"
+              },
+              {
+                "id": "dy_alu_side_eye_ice_cream",
+                "src": "assets/hyaku/e5b92d4fb3c8.webp"
+              },
+              {
+                "id": "qx_casebook_015_reveal_anomaly",
+                "src": "assets/hyaku/96a8cc667b4e.webp"
+              },
+              {
+                "id": "dy_qx_casebook_reaction_candid",
+                "src": "assets/hyaku/c79be4a9c3dd.webp"
+              },
+              {
+                "id": "ch_eluanbi_404_alu_group_selfie",
+                "src": "assets/hyaku/ee26bc40c9fa.webp"
+              }
+            ],
+            "cover": "assets/hyaku/4e5e6aca7564.webp"
           }
         ],
-        "total_pages": 33
+        "total_pages": 48
       },
       {
         "number": 15,
@@ -3960,8 +4054,8 @@ window.FREQ404_DATA = {
         "summary": "一名實習教師的五官總因逆光、口罩或遮擋而看不清。404分別畫下對他的印象，拼起來竟是一張完整的校園平面圖。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -5560,10 +5654,6 @@ window.FREQ404_DATA = {
           {
             "id": "question",
             "src": "assets/hyaku/63912f2dbe1e.webp"
-          },
-          {
-            "id": "crane",
-            "src": "assets/hyaku/b345bd444b9b.webp"
           }
         ],
         "cover": "assets/hyaku/a2339def7f9e.webp"
@@ -8370,10 +8460,108 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/145fcb63ade4.webp"
+      },
+      {
+        "seq": 51,
+        "scene_id": "hyaku-014-ending-01",
+        "story_number": 14,
+        "story_code": "SMH-014",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "承接014調查篇12:55海景涼亭懸念，四人與戴格紋便當包巾的阿魯在夏風戴海龜墨鏡打四拍正步示範與阿魯毒舌說教下，奇蹟般教會了純白布影正常人類走路；白影解開扭曲雙腿並正常揮手道別後消失在墾丁海風陽光中，只在沙灘留下憑空終止的整齊腳印。眾人隨後逛鵝鑾鼻燈塔、吃屏東芒果雪花冰（輕量觸及冰店老闆娘沒聽過神木鎮暗線與秋雪左手曬黑短副本），並在春花聊起新實習老師傳聞後，於神秘事件簿左頁解鎖015《實習教師沒有臉》與校園平面圖無臉人頭影子，最後全員與阿魯在燈塔前拍下燦爛大合照收尾。",
+        "time_relation": "緊接前篇 hyaku-014-investigation-01（週末連假中午 12:55 四人與阿魯在墾丁南灣海景涼亭內，發現純白身影已沿著沙灘走到涼亭階梯外十公尺處，還笨拙舉臂模仿夏風拍手並往階梯走上來）。本篇時間為同日 12:56 至 13:36。12:56 白影踏上涼亭木階梯中段繼續笨拙拍手；冬月提議別直視它，直接用穩定四拍行進節奏把正確的走路方式示範給它看。12:58 夏風重新戴上亮藍立體小海龜墨鏡（充當防看懂護目鏡），在海邊木棧道上超浮誇正步走並大聲拍手喊「一二一二」；繫著春花格紋便當包巾的阿魯在涼亭地板上氣呼呼狂汪說教，由春花笑咪咪翻譯牠罵白影「連四分音符都踩不穩，左腳先出啦笨蛋」。四人排成一列目不斜視跟著節奏踏步往前走，沒想到原本渾身亂扭的白影竟奇蹟般「學會」了正常人類步伐——13:03 冬月回頭斜拍發現白影已經解開麻花捲雙腿、筆直俐落地左腳配右手跟拍行走；13:05 白影走到海邊草坡前停下，用不再折成Z字型的正常手臂朝她們禮貌揮手道別，隨即大步走入耀眼海風日光中消失不見。13:07 夏風回沙灘查看，發現原本混亂的S型拖痕已變成一排整齊正常的左右腳印，卻在空曠沙灘正中央戛然而止（misunderstanding_with_lingering_mystery）。事件和平落幕後，四人帶著阿魯前往鵝鑾鼻燈塔大草原散步打卡，並於附近海邊冰店大啖屏東芒果雪花冰；點冰時親切老闆娘閒聊問起她們哪裡來，聽見「神木高中」卻以為在阿里山且手機查不到（外縣市輕量暗線自然帶過）；吃冰時秋雪一閃而過發現左手曬得比右手黑一圈（stay_on_topic 簡短無關副本）。13:27 春花滑到高二群組八卦，隨口聊起聽說下禮拜學校將來一位新實習老師、據說總是逆光加戴口罩讓人完全看不清五官（未來015謠言伏筆，目前無影響）；13:29 秋雪在樹蔭木長椅上攤開神秘事件簿確認014結案，驚見左頁已浮現015《實習教師沒有臉》標題與簡介，書縫中央夾著乾燥葉子書籤，右頁僅右上角印有016，而乾燥葉子竟往空白右頁投出一顆內部刻滿校園平面圖線條的無臉人頭奇異影子。13:35 四人與阿魯在鵝鑾鼻燈塔藍天草地上拍下燦爛大合照，為這趟奇妙又歡樂的墾丁白影之旅畫下餘韻十足的句點。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/942bc36bf65c.webp",
+          "assets/hyaku/2a2157b02450.webp",
+          "assets/hyaku/eccf99426e8e.webp",
+          "assets/hyaku/7b4e0cf9961f.webp",
+          "assets/hyaku/d701cf0e8945.webp",
+          "assets/hyaku/fd2675ef4848.webp",
+          "assets/hyaku/8a9f8d1bce25.webp",
+          "assets/hyaku/c562e240b4c7.webp",
+          "assets/hyaku/1cc9c65060f2.webp",
+          "assets/hyaku/6def855ac72a.webp",
+          "assets/hyaku/346900a28d37.webp",
+          "assets/hyaku/d28d645ab90b.webp",
+          "assets/hyaku/b4ff8ba8cdac.webp",
+          "assets/hyaku/6d808683ad7c.webp",
+          "assets/hyaku/bc97d5b2a4cb.webp"
+        ],
+        "page_count": 15,
+        "photos": [
+          {
+            "id": "qx_white_figure_stairs_clapping_anomaly",
+            "src": "assets/hyaku/4e5e6aca7564.webp"
+          },
+          {
+            "id": "dy_xf_turtle_march_coach",
+            "src": "assets/hyaku/0bfbf81861e8.webp"
+          },
+          {
+            "id": "qx_alu_coach_barking_bento_cloth",
+            "src": "assets/hyaku/570dfcfda43e.webp"
+          },
+          {
+            "id": "ch_404_march_line_selfie",
+            "src": "assets/hyaku/3d3b153251fc.webp"
+          },
+          {
+            "id": "dy_white_figure_learning_walk_anomaly",
+            "src": "assets/hyaku/ef324403709a.webp"
+          },
+          {
+            "id": "qx_white_figure_normal_wave_anomaly",
+            "src": "assets/hyaku/7fce57560e98.webp"
+          },
+          {
+            "id": "xf_neat_sand_footprints_stop_anomaly",
+            "src": "assets/hyaku/eeffbef72150.webp"
+          },
+          {
+            "id": "xf_victory_turtle_glasses_selfie",
+            "src": "assets/hyaku/1c22d9c8afff.webp"
+          },
+          {
+            "id": "ch_eluanbi_lighthouse_walk",
+            "src": "assets/hyaku/898d368b3e1d.webp"
+          },
+          {
+            "id": "xf_kenting_mango_shaved_ice",
+            "src": "assets/hyaku/11286bcb0fdf.webp"
+          },
+          {
+            "id": "dy_alu_side_eye_ice_cream",
+            "src": "assets/hyaku/e5b92d4fb3c8.webp"
+          },
+          {
+            "id": "qx_casebook_015_reveal_anomaly",
+            "src": "assets/hyaku/96a8cc667b4e.webp"
+          },
+          {
+            "id": "dy_qx_casebook_reaction_candid",
+            "src": "assets/hyaku/c79be4a9c3dd.webp"
+          },
+          {
+            "id": "ch_eluanbi_404_alu_group_selfie",
+            "src": "assets/hyaku/ee26bc40c9fa.webp"
+          }
+        ],
+        "cover": "assets/hyaku/4e5e6aca7564.webp"
       }
     ],
     "published_count": 14,
-    "total_chapter_count": 50,
+    "total_chapter_count": 51,
     "total_story_count": 100
   },
   "gallery": {
