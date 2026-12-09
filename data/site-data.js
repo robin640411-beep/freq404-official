@@ -4158,9 +4158,111 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/6873043e76d1.webp"
+          },
+          {
+            "seq": 53,
+            "scene_id": "hyaku-015-investigation-01",
+            "story_number": 15,
+            "story_code": "SMH-015",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "週二放學後四人在神木高中中庭發現2×2手繪平面圖上的紅筆虛線變成實線並多出箭頭，跟著脖繫春花便當包巾的阿魯毒舌吐槽與指路，於販賣機旁實牆處踏入一條憑空多出的夕陽舊走廊，陷入地板浮現藍圖比例尺、門牌變成手繪幾何符號的 Lv.2 局部循環空間；最後靠阿魯領路在深處夕陽製圖室近距離撞見仍被捲軸與窗光完美擋臉的實習老師並獲對方友善指出口，跨出後走廊憑空消失，筆記本平面圖上卻多出紅筆批改「85分，舊樓梯畫反了。下次見！」，四人帶著阿魯笑鬧散步去神木河堤吃菜脯紅豆餅，為結局篇留下奇妙懸念。",
+            "time_relation": "接續前篇 hyaku-015-discovery-01（週一傍晚四人在神木河堤草地拼出實習老師的2×2神木高中校園平面圖，中央憑空浮現紅筆虛線走廊，並目擊逆光無臉實習老師在堤防頂端揮手、影子呈校舍稜角；秋雪將平面圖夾進筆記本，提議隔天去學校找那條紅線走廊）。本篇為隔天（週二）下午放學後至黃昏 16:05–17:08，四人穿著神木高中平日制服在校園中庭會合。16:05 秋雪翻開筆記本驚見四張拼圖中央的紅筆虛線已變成實線並多出紅箭頭，冬月比對走廊官方平面圖確認中庭與圖書館間原本只是實牆；期間穿插夏風買到菜脯口味紅豆餅的無關日常副本（brief_interruption），並輕輕帶入未來016（舊國小部娃娃與作業簿多出一頁日記傳聞）及017（圖書館還書車上的缺結尾牛頭故事書）之無害前兆。16:18 春花帶著脖繫格紋便當包巾的阿魯來到中庭，阿魯對她們瘋狂汪汪毒舌吐槽兼指路，四人果然在圖書館與販賣機夾縫發現一條昨天不存在的夕陽舊走廊。踏入後她們陷入有趣的 Lv.2 局部規則束縛：怎麼走都會繞回原點、地板光影透出建築藍圖格線、教室門牌變成幾何平面圖符號。綁著包巾的阿魯再度毒舌說教並領路，帶她們在走廊深處一間灑滿夕陽的製圖小房間撞見那位仍被藍圖捲筒、逆光與白口罩完美擋臉的實習老師；對方禮貌揮手指向側門。四人跟著阿魯走出側門竟瞬間回到正常校園中庭，身後多出來的走廊已消失無蹤，而秋雪筆記本上的2×2平面圖中央，竟多出工整紅筆批改字跡『85分，舊樓梯畫反了。下次見！』，停在輕鬆好奇又充滿懸念的調查高潮，四人與阿魯隨後笑鬧著往神木河堤散步吃紅豆餅。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/09d333297a47.webp",
+              "assets/hyaku/7209e8c694d7.webp",
+              "assets/hyaku/2702a50c95cf.webp",
+              "assets/hyaku/cd2f82f3ea79.webp",
+              "assets/hyaku/e1511c0b4a89.webp",
+              "assets/hyaku/cae523a25a77.webp",
+              "assets/hyaku/c6b6172bfc07.webp",
+              "assets/hyaku/87df6ffc048d.webp",
+              "assets/hyaku/0c54f5fd9e99.webp",
+              "assets/hyaku/bf5ce7a701ad.webp",
+              "assets/hyaku/9acf8ef99c56.webp",
+              "assets/hyaku/13059c306476.webp",
+              "assets/hyaku/3dc16b8e8953.webp",
+              "assets/hyaku/f1ada503bbe1.webp",
+              "assets/hyaku/894c22f09181.webp",
+              "assets/hyaku/c18bcc0c5325.webp",
+              "assets/hyaku/c63d5d6a43a6.webp",
+              "assets/hyaku/520d103f7b8e.webp",
+              "assets/hyaku/f7bebba72570.webp"
+            ],
+            "page_count": 19,
+            "photos": [
+              {
+                "id": "qx_map_red_line_shift_anomaly",
+                "src": "assets/hyaku/fd1686e73512.webp"
+              },
+              {
+                "id": "dy_official_map_plaque_comparison",
+                "src": "assets/hyaku/ba9e3638479d.webp"
+              },
+              {
+                "id": "xf_wheelcake_investigator_selfie",
+                "src": "assets/hyaku/2eecef9f92d5.webp"
+              },
+              {
+                "id": "ch_courtyard_alu_arrival",
+                "src": "assets/hyaku/5f391fe48698.webp"
+              },
+              {
+                "id": "qx_hidden_corridor_entrance_anomaly",
+                "src": "assets/hyaku/392c84cf7d24.webp"
+              },
+              {
+                "id": "xf_corridor_loop_puzzled_selfie",
+                "src": "assets/hyaku/65c4b84b359d.webp"
+              },
+              {
+                "id": "dy_corridor_floor_blueprint_anomaly",
+                "src": "assets/hyaku/f075083a2bc0.webp"
+              },
+              {
+                "id": "ch_door_plaque_icon_anomaly",
+                "src": "assets/hyaku/c227297ebbe0.webp"
+              },
+              {
+                "id": "dy_alu_corridor_lecture",
+                "src": "assets/hyaku/a107b98b548e.webp"
+              },
+              {
+                "id": "qx_drafting_room_teacher_anomaly",
+                "src": "assets/hyaku/2791bc67cffc.webp"
+              },
+              {
+                "id": "ch_girls_peeking_reaction",
+                "src": "assets/hyaku/ca2047b0f84d.webp"
+              },
+              {
+                "id": "xf_corridor_vanished_wall",
+                "src": "assets/hyaku/a9420b2bb390.webp"
+              },
+              {
+                "id": "dy_map_red_grade_anomaly",
+                "src": "assets/hyaku/c1a125e43585.webp"
+              },
+              {
+                "id": "ch_riverbank_dusk_group_selfie",
+                "src": "assets/hyaku/33fbb4b301ba.webp"
+              }
+            ],
+            "cover": "assets/hyaku/fd1686e73512.webp"
           }
         ],
-        "total_pages": 17
+        "total_pages": 36
       },
       {
         "number": 16,
@@ -8759,10 +8861,112 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/6873043e76d1.webp"
+      },
+      {
+        "seq": 53,
+        "scene_id": "hyaku-015-investigation-01",
+        "story_number": 15,
+        "story_code": "SMH-015",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "週二放學後四人在神木高中中庭發現2×2手繪平面圖上的紅筆虛線變成實線並多出箭頭，跟著脖繫春花便當包巾的阿魯毒舌吐槽與指路，於販賣機旁實牆處踏入一條憑空多出的夕陽舊走廊，陷入地板浮現藍圖比例尺、門牌變成手繪幾何符號的 Lv.2 局部循環空間；最後靠阿魯領路在深處夕陽製圖室近距離撞見仍被捲軸與窗光完美擋臉的實習老師並獲對方友善指出口，跨出後走廊憑空消失，筆記本平面圖上卻多出紅筆批改「85分，舊樓梯畫反了。下次見！」，四人帶著阿魯笑鬧散步去神木河堤吃菜脯紅豆餅，為結局篇留下奇妙懸念。",
+        "time_relation": "接續前篇 hyaku-015-discovery-01（週一傍晚四人在神木河堤草地拼出實習老師的2×2神木高中校園平面圖，中央憑空浮現紅筆虛線走廊，並目擊逆光無臉實習老師在堤防頂端揮手、影子呈校舍稜角；秋雪將平面圖夾進筆記本，提議隔天去學校找那條紅線走廊）。本篇為隔天（週二）下午放學後至黃昏 16:05–17:08，四人穿著神木高中平日制服在校園中庭會合。16:05 秋雪翻開筆記本驚見四張拼圖中央的紅筆虛線已變成實線並多出紅箭頭，冬月比對走廊官方平面圖確認中庭與圖書館間原本只是實牆；期間穿插夏風買到菜脯口味紅豆餅的無關日常副本（brief_interruption），並輕輕帶入未來016（舊國小部娃娃與作業簿多出一頁日記傳聞）及017（圖書館還書車上的缺結尾牛頭故事書）之無害前兆。16:18 春花帶著脖繫格紋便當包巾的阿魯來到中庭，阿魯對她們瘋狂汪汪毒舌吐槽兼指路，四人果然在圖書館與販賣機夾縫發現一條昨天不存在的夕陽舊走廊。踏入後她們陷入有趣的 Lv.2 局部規則束縛：怎麼走都會繞回原點、地板光影透出建築藍圖格線、教室門牌變成幾何平面圖符號。綁著包巾的阿魯再度毒舌說教並領路，帶她們在走廊深處一間灑滿夕陽的製圖小房間撞見那位仍被藍圖捲筒、逆光與白口罩完美擋臉的實習老師；對方禮貌揮手指向側門。四人跟著阿魯走出側門竟瞬間回到正常校園中庭，身後多出來的走廊已消失無蹤，而秋雪筆記本上的2×2平面圖中央，竟多出工整紅筆批改字跡『85分，舊樓梯畫反了。下次見！』，停在輕鬆好奇又充滿懸念的調查高潮，四人與阿魯隨後笑鬧著往神木河堤散步吃紅豆餅。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/09d333297a47.webp",
+          "assets/hyaku/7209e8c694d7.webp",
+          "assets/hyaku/2702a50c95cf.webp",
+          "assets/hyaku/cd2f82f3ea79.webp",
+          "assets/hyaku/e1511c0b4a89.webp",
+          "assets/hyaku/cae523a25a77.webp",
+          "assets/hyaku/c6b6172bfc07.webp",
+          "assets/hyaku/87df6ffc048d.webp",
+          "assets/hyaku/0c54f5fd9e99.webp",
+          "assets/hyaku/bf5ce7a701ad.webp",
+          "assets/hyaku/9acf8ef99c56.webp",
+          "assets/hyaku/13059c306476.webp",
+          "assets/hyaku/3dc16b8e8953.webp",
+          "assets/hyaku/f1ada503bbe1.webp",
+          "assets/hyaku/894c22f09181.webp",
+          "assets/hyaku/c18bcc0c5325.webp",
+          "assets/hyaku/c63d5d6a43a6.webp",
+          "assets/hyaku/520d103f7b8e.webp",
+          "assets/hyaku/f7bebba72570.webp"
+        ],
+        "page_count": 19,
+        "photos": [
+          {
+            "id": "qx_map_red_line_shift_anomaly",
+            "src": "assets/hyaku/fd1686e73512.webp"
+          },
+          {
+            "id": "dy_official_map_plaque_comparison",
+            "src": "assets/hyaku/ba9e3638479d.webp"
+          },
+          {
+            "id": "xf_wheelcake_investigator_selfie",
+            "src": "assets/hyaku/2eecef9f92d5.webp"
+          },
+          {
+            "id": "ch_courtyard_alu_arrival",
+            "src": "assets/hyaku/5f391fe48698.webp"
+          },
+          {
+            "id": "qx_hidden_corridor_entrance_anomaly",
+            "src": "assets/hyaku/392c84cf7d24.webp"
+          },
+          {
+            "id": "xf_corridor_loop_puzzled_selfie",
+            "src": "assets/hyaku/65c4b84b359d.webp"
+          },
+          {
+            "id": "dy_corridor_floor_blueprint_anomaly",
+            "src": "assets/hyaku/f075083a2bc0.webp"
+          },
+          {
+            "id": "ch_door_plaque_icon_anomaly",
+            "src": "assets/hyaku/c227297ebbe0.webp"
+          },
+          {
+            "id": "dy_alu_corridor_lecture",
+            "src": "assets/hyaku/a107b98b548e.webp"
+          },
+          {
+            "id": "qx_drafting_room_teacher_anomaly",
+            "src": "assets/hyaku/2791bc67cffc.webp"
+          },
+          {
+            "id": "ch_girls_peeking_reaction",
+            "src": "assets/hyaku/ca2047b0f84d.webp"
+          },
+          {
+            "id": "xf_corridor_vanished_wall",
+            "src": "assets/hyaku/a9420b2bb390.webp"
+          },
+          {
+            "id": "dy_map_red_grade_anomaly",
+            "src": "assets/hyaku/c1a125e43585.webp"
+          },
+          {
+            "id": "ch_riverbank_dusk_group_selfie",
+            "src": "assets/hyaku/33fbb4b301ba.webp"
+          }
+        ],
+        "cover": "assets/hyaku/fd1686e73512.webp"
       }
     ],
     "published_count": 15,
-    "total_chapter_count": 52,
+    "total_chapter_count": 53,
     "total_story_count": 100
   },
   "gallery": {
