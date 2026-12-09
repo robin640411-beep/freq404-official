@@ -4054,7 +4054,7 @@ window.FREQ404_DATA = {
         "summary": "一名實習教師的五官總因逆光、口罩或遮擋而看不清。404分別畫下對他的印象，拼起來竟是一張完整的校園平面圖。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/6873043e76d1.webp",
@@ -4260,9 +4260,109 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/fd1686e73512.webp"
+          },
+          {
+            "seq": 54,
+            "scene_id": "hyaku-015-ending-01",
+            "story_number": 15,
+            "story_code": "SMH-015",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "SMH-015《實習教師沒有臉》結局篇（Lv.2，odd_misunderstanding，已解決）。接續週二調查篇，四人週三放學穿制服在神木高中舊樓梯間重畫平面圖，穿插冬月買錯0.7mm自動鉛筆筆芯的無關副本（brief_interruption）。春花帶繫著格紋便當包巾的阿魯會合，阿魯狂汪毒舌吐槽樓上有嚴重路癡；眾人遇見影子變成帶問號平面圖的實習老師後，夏風高舉修正好的2×2平面圖上前導航，筆記本立刻浮現紅筆『100分！謝謝指路，終於找到教務處了！』與小笑臉，老師影子恢復正常揮手道別。公告欄揭曉他是空間與製圖實習老師「林圖南」（今日實習期滿），連證件照都巧合被便利貼與反光遮住上半臉。事件和平結案後四人與阿魯前往神木河堤草地吹風練歌，秋雪翻開事件簿解鎖左頁016《娃娃的頭髮長進課桌》（右頁僅印017並投出課桌長髮影子），最後五人在晚霞草地合照收尾。全篇共14張生活照（含3張異常照、並於遠景背景自然埋入016與017微弱伏筆）、24張本人貼圖與87則簡短對話。",
+            "time_relation": "接續前篇 hyaku-015-investigation-01（週二放學後四人與阿魯誤入中庭與圖書館間憑空出現的夕陽走廊與製圖室，平安離開後秋雪筆記本上的2×2手繪校園平面圖多出紅筆評語『85分，舊樓梯畫反了。下次見！』，四人約好隔天放學去舊樓梯重畫衝100分）。本篇為隔天（週三）下午放學後至黃昏 16:10–17:10，四人穿著神木高中平日制服於舊樓梯間會合重畫平面圖；期間穿插冬月在文具店買錯0.7mm自動鉛筆筆芯塞不進0.5mm筆管的無關日常副本（brief_interruption）。16:16 春花帶著脖繫暖米白淺咖格紋便當包巾的阿魯抵達，阿魯對樓梯間狂汪說教，由春花笑咪咪翻譯牠吐槽「那個嚴重路癡又在樓梯間迷路了」。16:19 眾人果然在舊樓梯轉角撞見被資料夾、逆光與白口罩完美遮臉的實習老師，其牆上影子竟是標著問號的校園平面圖。夏風鼓起勇氣高舉修正好的2×2平面圖上前「導航」，老師用紅筆輕點紙角後，筆記本瞬間浮現『100分！謝謝指路，終於找到教務處了！』與小笑臉。老師禮貌揮手大步走向教務處，影子恢復成普通人影；眾人路過走廊公告欄才發現他是建築與空間製圖代課實習老師「林圖南」，實習剛好今天期滿，而公告欄相片上竟巧合被便利貼與反光遮住上半臉。原來整件事是嚴重路癡老師把校園平面圖刻進執念氣場、把四人當成導覽員打分數的奇妙誤會（odd_misunderstanding）。事件圓滿解決後，四人與阿魯到神木河堤草地吹風哼歌慶祝；16:59 秋雪在草地翻開神秘事件簿，左頁正式解鎖016《娃娃的頭髮長進課桌》，書縫乾燥葉子往僅印有017的空白右頁投出課桌裂縫長出長髮的奇異影子，最後五人在夕陽草地拍下合照收尾。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/22d8ea8eeceb.webp",
+              "assets/hyaku/56142e0f80f1.webp",
+              "assets/hyaku/81bb811456a4.webp",
+              "assets/hyaku/76ae6c4cf9d6.webp",
+              "assets/hyaku/3b1da1291b61.webp",
+              "assets/hyaku/cbdc95df8035.webp",
+              "assets/hyaku/06c221bbbc60.webp",
+              "assets/hyaku/488ff3e16ea9.webp",
+              "assets/hyaku/50b9ede983a0.webp",
+              "assets/hyaku/112913e20f0d.webp",
+              "assets/hyaku/c48e065796a2.webp",
+              "assets/hyaku/f22da7982fdb.webp",
+              "assets/hyaku/0a3f032c3db7.webp",
+              "assets/hyaku/78447928549a.webp",
+              "assets/hyaku/d9ac6d5fa675.webp",
+              "assets/hyaku/7f475c5b972c.webp",
+              "assets/hyaku/6d8c46cd106e.webp"
+            ],
+            "page_count": 17,
+            "photos": [
+              {
+                "id": "xf_old_stairs_redraw_selfie",
+                "src": "assets/hyaku/9c07e1218ea1.webp"
+              },
+              {
+                "id": "qx_corrected_map_100_attempt",
+                "src": "assets/hyaku/6b2771bc13a8.webp"
+              },
+              {
+                "id": "ch_stairs_alu_arrival_bark",
+                "src": "assets/hyaku/4f47e2633c59.webp"
+              },
+              {
+                "id": "qx_stairwell_teacher_blueprint_anomaly",
+                "src": "assets/hyaku/19b754bc1c83.webp"
+              },
+              {
+                "id": "dy_xf_map_navigation_candid",
+                "src": "assets/hyaku/7010b34220b1.webp"
+              },
+              {
+                "id": "qx_map_red_100_stamp_anomaly",
+                "src": "assets/hyaku/8b290fc5841c.webp"
+              },
+              {
+                "id": "dy_teacher_normal_shadow_exit",
+                "src": "assets/hyaku/ab428aa0b9c4.webp"
+              },
+              {
+                "id": "xf_bulletin_board_teacher_card",
+                "src": "assets/hyaku/8c5aa3d2b10b.webp"
+              },
+              {
+                "id": "ch_alu_savage_lecture_hallway",
+                "src": "assets/hyaku/3e977e04a6c7.webp"
+              },
+              {
+                "id": "qx_riverbank_sunset_walk",
+                "src": "assets/hyaku/9256a1883907.webp"
+              },
+              {
+                "id": "xf_riverbank_singing_selfie",
+                "src": "assets/hyaku/ccf6288213a9.webp"
+              },
+              {
+                "id": "qx_casebook_016_reveal_anomaly",
+                "src": "assets/hyaku/a28f9f82a00b.webp"
+              },
+              {
+                "id": "ch_qx_dy_casebook_reaction",
+                "src": "assets/hyaku/de416a5e857d.webp"
+              },
+              {
+                "id": "ch_riverbank_404_alu_finale_selfie",
+                "src": "assets/hyaku/7dc89b6585e6.webp"
+              }
+            ],
+            "cover": "assets/hyaku/9c07e1218ea1.webp"
           }
         ],
-        "total_pages": 36
+        "total_pages": 53
       },
       {
         "number": 16,
@@ -4273,8 +4373,8 @@ window.FREQ404_DATA = {
         "summary": "舊國小部的人偶被鎖在展示櫃裡，頭髮卻從學生課桌的裂縫冒出。每剪斷一束，就有一本舊作業簿多出一頁日記。",
         "source_motif": "會長髮的人偶",
         "timeline": "過去→現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -8963,10 +9063,110 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/fd1686e73512.webp"
+      },
+      {
+        "seq": 54,
+        "scene_id": "hyaku-015-ending-01",
+        "story_number": 15,
+        "story_code": "SMH-015",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "SMH-015《實習教師沒有臉》結局篇（Lv.2，odd_misunderstanding，已解決）。接續週二調查篇，四人週三放學穿制服在神木高中舊樓梯間重畫平面圖，穿插冬月買錯0.7mm自動鉛筆筆芯的無關副本（brief_interruption）。春花帶繫著格紋便當包巾的阿魯會合，阿魯狂汪毒舌吐槽樓上有嚴重路癡；眾人遇見影子變成帶問號平面圖的實習老師後，夏風高舉修正好的2×2平面圖上前導航，筆記本立刻浮現紅筆『100分！謝謝指路，終於找到教務處了！』與小笑臉，老師影子恢復正常揮手道別。公告欄揭曉他是空間與製圖實習老師「林圖南」（今日實習期滿），連證件照都巧合被便利貼與反光遮住上半臉。事件和平結案後四人與阿魯前往神木河堤草地吹風練歌，秋雪翻開事件簿解鎖左頁016《娃娃的頭髮長進課桌》（右頁僅印017並投出課桌長髮影子），最後五人在晚霞草地合照收尾。全篇共14張生活照（含3張異常照、並於遠景背景自然埋入016與017微弱伏筆）、24張本人貼圖與87則簡短對話。",
+        "time_relation": "接續前篇 hyaku-015-investigation-01（週二放學後四人與阿魯誤入中庭與圖書館間憑空出現的夕陽走廊與製圖室，平安離開後秋雪筆記本上的2×2手繪校園平面圖多出紅筆評語『85分，舊樓梯畫反了。下次見！』，四人約好隔天放學去舊樓梯重畫衝100分）。本篇為隔天（週三）下午放學後至黃昏 16:10–17:10，四人穿著神木高中平日制服於舊樓梯間會合重畫平面圖；期間穿插冬月在文具店買錯0.7mm自動鉛筆筆芯塞不進0.5mm筆管的無關日常副本（brief_interruption）。16:16 春花帶著脖繫暖米白淺咖格紋便當包巾的阿魯抵達，阿魯對樓梯間狂汪說教，由春花笑咪咪翻譯牠吐槽「那個嚴重路癡又在樓梯間迷路了」。16:19 眾人果然在舊樓梯轉角撞見被資料夾、逆光與白口罩完美遮臉的實習老師，其牆上影子竟是標著問號的校園平面圖。夏風鼓起勇氣高舉修正好的2×2平面圖上前「導航」，老師用紅筆輕點紙角後，筆記本瞬間浮現『100分！謝謝指路，終於找到教務處了！』與小笑臉。老師禮貌揮手大步走向教務處，影子恢復成普通人影；眾人路過走廊公告欄才發現他是建築與空間製圖代課實習老師「林圖南」，實習剛好今天期滿，而公告欄相片上竟巧合被便利貼與反光遮住上半臉。原來整件事是嚴重路癡老師把校園平面圖刻進執念氣場、把四人當成導覽員打分數的奇妙誤會（odd_misunderstanding）。事件圓滿解決後，四人與阿魯到神木河堤草地吹風哼歌慶祝；16:59 秋雪在草地翻開神秘事件簿，左頁正式解鎖016《娃娃的頭髮長進課桌》，書縫乾燥葉子往僅印有017的空白右頁投出課桌裂縫長出長髮的奇異影子，最後五人在夕陽草地拍下合照收尾。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/22d8ea8eeceb.webp",
+          "assets/hyaku/56142e0f80f1.webp",
+          "assets/hyaku/81bb811456a4.webp",
+          "assets/hyaku/76ae6c4cf9d6.webp",
+          "assets/hyaku/3b1da1291b61.webp",
+          "assets/hyaku/cbdc95df8035.webp",
+          "assets/hyaku/06c221bbbc60.webp",
+          "assets/hyaku/488ff3e16ea9.webp",
+          "assets/hyaku/50b9ede983a0.webp",
+          "assets/hyaku/112913e20f0d.webp",
+          "assets/hyaku/c48e065796a2.webp",
+          "assets/hyaku/f22da7982fdb.webp",
+          "assets/hyaku/0a3f032c3db7.webp",
+          "assets/hyaku/78447928549a.webp",
+          "assets/hyaku/d9ac6d5fa675.webp",
+          "assets/hyaku/7f475c5b972c.webp",
+          "assets/hyaku/6d8c46cd106e.webp"
+        ],
+        "page_count": 17,
+        "photos": [
+          {
+            "id": "xf_old_stairs_redraw_selfie",
+            "src": "assets/hyaku/9c07e1218ea1.webp"
+          },
+          {
+            "id": "qx_corrected_map_100_attempt",
+            "src": "assets/hyaku/6b2771bc13a8.webp"
+          },
+          {
+            "id": "ch_stairs_alu_arrival_bark",
+            "src": "assets/hyaku/4f47e2633c59.webp"
+          },
+          {
+            "id": "qx_stairwell_teacher_blueprint_anomaly",
+            "src": "assets/hyaku/19b754bc1c83.webp"
+          },
+          {
+            "id": "dy_xf_map_navigation_candid",
+            "src": "assets/hyaku/7010b34220b1.webp"
+          },
+          {
+            "id": "qx_map_red_100_stamp_anomaly",
+            "src": "assets/hyaku/8b290fc5841c.webp"
+          },
+          {
+            "id": "dy_teacher_normal_shadow_exit",
+            "src": "assets/hyaku/ab428aa0b9c4.webp"
+          },
+          {
+            "id": "xf_bulletin_board_teacher_card",
+            "src": "assets/hyaku/8c5aa3d2b10b.webp"
+          },
+          {
+            "id": "ch_alu_savage_lecture_hallway",
+            "src": "assets/hyaku/3e977e04a6c7.webp"
+          },
+          {
+            "id": "qx_riverbank_sunset_walk",
+            "src": "assets/hyaku/9256a1883907.webp"
+          },
+          {
+            "id": "xf_riverbank_singing_selfie",
+            "src": "assets/hyaku/ccf6288213a9.webp"
+          },
+          {
+            "id": "qx_casebook_016_reveal_anomaly",
+            "src": "assets/hyaku/a28f9f82a00b.webp"
+          },
+          {
+            "id": "ch_qx_dy_casebook_reaction",
+            "src": "assets/hyaku/de416a5e857d.webp"
+          },
+          {
+            "id": "ch_riverbank_404_alu_finale_selfie",
+            "src": "assets/hyaku/7dc89b6585e6.webp"
+          }
+        ],
+        "cover": "assets/hyaku/9c07e1218ea1.webp"
       }
     ],
     "published_count": 15,
-    "total_chapter_count": 53,
+    "total_chapter_count": 54,
     "total_story_count": 100
   },
   "gallery": {
