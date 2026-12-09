@@ -5,25 +5,6 @@ window.FREQ404_DATA = {
     "tagline": "四個人的聲音不需要一樣，只要最後能落在同一首歌裡。",
     "subtitle": "春花 · 夏風 · 秋雪 · 冬月｜四季 × 風花雪月重新組合的四人女子樂團",
     "hero_image": "assets/daily/96d8a12d3a10.webp",
-    "casebook_cover": "assets/hyaku/94716411ffb6.webp",
-    "offstage_routine": [
-      {
-        "phase": "排練前",
-        "text": "冬月先確認器材與時間；春花做鍵盤與和聲檢查；夏風一定先敲幾下 Snare；秋雪最後才拿出「昨天又想到的新版本」。"
-      },
-      {
-        "phase": "排練中",
-        "text": "新歌先完整跑一遍再討論。夏風讓討論變成演奏，冬月列出結構問題，春花調整和聲光線，秋雪守住主旋律核心。"
-      },
-      {
-        "phase": "排練後",
-        "text": "早一點去咖啡廳或唱片行；晚一點就是便利商店、鹽酥雞或路邊小店。夏風發起宵夜，冬月提醒明天早八。"
-      },
-      {
-        "phase": "404 碎片庫",
-        "text": "秋雪丟句子與深夜 Demo，冬月標版本與結構，春花寫和弦與音色備註，夏風上傳節奏與過門 Fill。"
-      }
-    ],
     "hero_photos": [
       {
         "src": "assets/daily/96d8a12d3a10.webp",
@@ -54,6 +35,25 @@ window.FREQ404_DATA = {
         "src": "assets/hyaku/4ec00d684e99.webp",
         "label": "海邊燈塔草地出遊合照",
         "pos": "center 28%"
+      }
+    ],
+    "casebook_cover": "assets/hyaku/94716411ffb6.webp",
+    "offstage_routine": [
+      {
+        "phase": "排練前",
+        "text": "冬月先確認器材與時間；春花做鍵盤與和聲檢查；夏風一定先敲幾下 Snare；秋雪最後才拿出「昨天又想到的新版本」。"
+      },
+      {
+        "phase": "排練中",
+        "text": "新歌先完整跑一遍再討論。夏風讓討論變成演奏，冬月列出結構問題，春花調整和聲光線，秋雪守住主旋律核心。"
+      },
+      {
+        "phase": "排練後",
+        "text": "早一點去咖啡廳或唱片行；晚一點就是便利商店、鹽酥雞或路邊小店。夏風發起宵夜，冬月提醒明天早八。"
+      },
+      {
+        "phase": "404 碎片庫",
+        "text": "秋雪丟句子與深夜 Demo，冬月標版本與結構，春花寫和弦與音色備註，夏風上傳節奏與過門 Fill。"
       }
     ]
   },
@@ -3847,9 +3847,109 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/baac40ef68ab.webp"
+          },
+          {
+            "seq": 50,
+            "scene_id": "hyaku-014-investigation-01",
+            "story_number": 14,
+            "story_code": "SMH-014",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "接續前篇龍磐公園撤退後，四人與繫著春花便當包巾的阿魯搭公車前往墾丁大街吃南洋午餐，白影卻先追到站牌學揮手攔車，又跟進墾丁大街偽裝成民宿陽台白床單與街尾斑馬線倒影；席間自然帶出寄明信片查無「神木鎮」郵遞區號的外縣市暗線、秋雪帶兩把防曬折傘的 stay_on_topic 短副本，以及舊國小部展示櫃娃娃頭髮傳聞（016 伏筆）。轉往海邊步道測試時春花因多看倒影照中招卡步、阿魯狂汪說教點醒冬月「節奏感」關鍵；冬月推論白影是不懂人類關節卻拚命學走路的規則怪異，夏風拍手打拍子成功幫春花恢復走路，卻引來白影沿著沙灘怪異腳印一路走到海景涼亭階梯下十公尺，歪頭笨拙模仿拍手走上來，停在趣味與懸念兼具的調查篇高潮。",
+            "time_relation": "緊接前篇 hyaku-014-discovery-01（週末連假上午 11:18 四人在龍磐公園木棧道撤退、準備搭公車前往墾丁大街吃午餐）。本篇時間為同日 11:32 至 12:54。11:32 四人帶著脖繫春花格紋便當包巾的阿魯搭上墾丁街車離開龍磐，秋雪拍車窗風景時驚見白影追到站牌旁草坡、還把白布手臂折成怪異Z字型模仿攔公車；11:52 抵達墾丁大街在半露天南洋風味餐廳吃午餐，阿魯狂對春花毒舌吐槽夏風與團員並由春花笑咪咪翻譯；席間秋雪一閃而過提起自己竟然帶了兩把一模一樣的防曬折傘（stay_on_topic 簡短無關副本）；餐後在櫃檯拿墾丁手繪明信片蓋紀念章、問店員寄回「神木鎮神木高中」郵遞區號時，店員查遍系統與地圖皆查無「神木鎮」（外縣市輕量暗線自然帶過）；離開餐廳路過文創店復古布偶櫥窗時，春花隨口聊起聽說學校舊國小部展示櫃娃娃最近傳聞頭髮長進課桌縫（未來016謠言伏筆，目前無影響）。12:15 走出餐廳驚見對面民宿二樓晾衣桿的白床單在無風處自行扭成交叉腿；夏風買下之前看中的海龜墨鏡展開超鬧「防看懂偵查」，春花則改用飲料店玻璃倒影間接拍攝，竟拍到白影出現在街尾斑馬線像麻花捲般學路人過馬路！12:35 四人轉往海邊椰林步道與南灣沙灘邊測試規則邊界，春花因多看一眼倒影照而突然中招卡在步道磚上、影子雙腿也扭成S型，阿魯氣得在腳邊狂汪說教「連節奏感都沒有」；冬月從阿魯的話與白影模仿行為中靈光一閃，畫下步行拆解圖並發現白影其實是不懂人類關節、只想笨拙學走路的規則怪異，而越想看懂它的人大腦反而會被錯誤步行邏輯覆蓋！夏風現場拍手打四拍節奏奇蹟幫春花恢復走路，但沙灘上卻浮現歪扭拖曳腳印一路延伸向海邊涼亭；12:52 冬月拍下白影竟已來到涼亭下十公尺處的沙灘礁石邊，學著夏風的動作笨拙開合「拍手」並歪斜走上階梯，阿魯便當包巾差點被海風吹鬆並毒舌警告「這傢伙把妳們當免費舞蹈老師了」，將調查篇推向充滿趣味與懸念的高潮。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/f8a461ddd4fc.webp",
+              "assets/hyaku/0ccb42da74c3.webp",
+              "assets/hyaku/2d9e033c9556.webp",
+              "assets/hyaku/65ddfa6447b7.webp",
+              "assets/hyaku/af43a2fa1dad.webp",
+              "assets/hyaku/da46ffa94e0f.webp",
+              "assets/hyaku/2e63436f1782.webp",
+              "assets/hyaku/55fd29f1bb1f.webp",
+              "assets/hyaku/e9bc1a6d8090.webp",
+              "assets/hyaku/0c2a975932ff.webp",
+              "assets/hyaku/49a497a8e89b.webp",
+              "assets/hyaku/0b7154d58ff6.webp",
+              "assets/hyaku/9328cd563fb0.webp",
+              "assets/hyaku/571f9a0920c1.webp",
+              "assets/hyaku/21f51b395118.webp",
+              "assets/hyaku/ee6f13f6fb25.webp",
+              "assets/hyaku/f6948156067b.webp"
+            ],
+            "page_count": 17,
+            "photos": [
+              {
+                "id": "qx_kenting_bus_window_anomaly",
+                "src": "assets/hyaku/145fcb63ade4.webp"
+              },
+              {
+                "id": "xf_kenting_street_lunch",
+                "src": "assets/hyaku/2fc93022d10c.webp"
+              },
+              {
+                "id": "ch_alu_bento_cloth_cafe",
+                "src": "assets/hyaku/14e785f8d4ab.webp"
+              },
+              {
+                "id": "qx_postcard_stamp_desk",
+                "src": "assets/hyaku/8d556d336d9e.webp"
+              },
+              {
+                "id": "xf_balcony_white_sheet_anomaly",
+                "src": "assets/hyaku/c070296f2b50.webp"
+              },
+              {
+                "id": "dy_xf_turtle_glasses_recon",
+                "src": "assets/hyaku/111b2a596d72.webp"
+              },
+              {
+                "id": "ch_coffee_glass_reflection_anomaly",
+                "src": "assets/hyaku/ba95c98b419f.webp"
+              },
+              {
+                "id": "qx_palm_walkway_selfie",
+                "src": "assets/hyaku/25b25f24cfd0.webp"
+              },
+              {
+                "id": "xf_ch_frozen_sandals_anomaly",
+                "src": "assets/hyaku/9540b2abdf83.webp"
+              },
+              {
+                "id": "qx_alu_lecturing_ch",
+                "src": "assets/hyaku/9c34f3af251d.webp"
+              },
+              {
+                "id": "dy_notebook_sketch_walk",
+                "src": "assets/hyaku/4e7b33c3927c.webp"
+              },
+              {
+                "id": "xf_sand_footprints_anomaly",
+                "src": "assets/hyaku/59072fe4f2ef.webp"
+              },
+              {
+                "id": "ch_xf_qx_rhythm_practice",
+                "src": "assets/hyaku/07245193266f.webp"
+              },
+              {
+                "id": "dy_pavilion_white_figure_clapping_anomaly",
+                "src": "assets/hyaku/6fb61825a99a.webp"
+              }
+            ],
+            "cover": "assets/hyaku/145fcb63ade4.webp"
           }
         ],
-        "total_pages": 16
+        "total_pages": 33
       },
       {
         "number": 15,
@@ -8170,10 +8270,110 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/baac40ef68ab.webp"
+      },
+      {
+        "seq": 50,
+        "scene_id": "hyaku-014-investigation-01",
+        "story_number": 14,
+        "story_code": "SMH-014",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "接續前篇龍磐公園撤退後，四人與繫著春花便當包巾的阿魯搭公車前往墾丁大街吃南洋午餐，白影卻先追到站牌學揮手攔車，又跟進墾丁大街偽裝成民宿陽台白床單與街尾斑馬線倒影；席間自然帶出寄明信片查無「神木鎮」郵遞區號的外縣市暗線、秋雪帶兩把防曬折傘的 stay_on_topic 短副本，以及舊國小部展示櫃娃娃頭髮傳聞（016 伏筆）。轉往海邊步道測試時春花因多看倒影照中招卡步、阿魯狂汪說教點醒冬月「節奏感」關鍵；冬月推論白影是不懂人類關節卻拚命學走路的規則怪異，夏風拍手打拍子成功幫春花恢復走路，卻引來白影沿著沙灘怪異腳印一路走到海景涼亭階梯下十公尺，歪頭笨拙模仿拍手走上來，停在趣味與懸念兼具的調查篇高潮。",
+        "time_relation": "緊接前篇 hyaku-014-discovery-01（週末連假上午 11:18 四人在龍磐公園木棧道撤退、準備搭公車前往墾丁大街吃午餐）。本篇時間為同日 11:32 至 12:54。11:32 四人帶著脖繫春花格紋便當包巾的阿魯搭上墾丁街車離開龍磐，秋雪拍車窗風景時驚見白影追到站牌旁草坡、還把白布手臂折成怪異Z字型模仿攔公車；11:52 抵達墾丁大街在半露天南洋風味餐廳吃午餐，阿魯狂對春花毒舌吐槽夏風與團員並由春花笑咪咪翻譯；席間秋雪一閃而過提起自己竟然帶了兩把一模一樣的防曬折傘（stay_on_topic 簡短無關副本）；餐後在櫃檯拿墾丁手繪明信片蓋紀念章、問店員寄回「神木鎮神木高中」郵遞區號時，店員查遍系統與地圖皆查無「神木鎮」（外縣市輕量暗線自然帶過）；離開餐廳路過文創店復古布偶櫥窗時，春花隨口聊起聽說學校舊國小部展示櫃娃娃最近傳聞頭髮長進課桌縫（未來016謠言伏筆，目前無影響）。12:15 走出餐廳驚見對面民宿二樓晾衣桿的白床單在無風處自行扭成交叉腿；夏風買下之前看中的海龜墨鏡展開超鬧「防看懂偵查」，春花則改用飲料店玻璃倒影間接拍攝，竟拍到白影出現在街尾斑馬線像麻花捲般學路人過馬路！12:35 四人轉往海邊椰林步道與南灣沙灘邊測試規則邊界，春花因多看一眼倒影照而突然中招卡在步道磚上、影子雙腿也扭成S型，阿魯氣得在腳邊狂汪說教「連節奏感都沒有」；冬月從阿魯的話與白影模仿行為中靈光一閃，畫下步行拆解圖並發現白影其實是不懂人類關節、只想笨拙學走路的規則怪異，而越想看懂它的人大腦反而會被錯誤步行邏輯覆蓋！夏風現場拍手打四拍節奏奇蹟幫春花恢復走路，但沙灘上卻浮現歪扭拖曳腳印一路延伸向海邊涼亭；12:52 冬月拍下白影竟已來到涼亭下十公尺處的沙灘礁石邊，學著夏風的動作笨拙開合「拍手」並歪斜走上階梯，阿魯便當包巾差點被海風吹鬆並毒舌警告「這傢伙把妳們當免費舞蹈老師了」，將調查篇推向充滿趣味與懸念的高潮。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/f8a461ddd4fc.webp",
+          "assets/hyaku/0ccb42da74c3.webp",
+          "assets/hyaku/2d9e033c9556.webp",
+          "assets/hyaku/65ddfa6447b7.webp",
+          "assets/hyaku/af43a2fa1dad.webp",
+          "assets/hyaku/da46ffa94e0f.webp",
+          "assets/hyaku/2e63436f1782.webp",
+          "assets/hyaku/55fd29f1bb1f.webp",
+          "assets/hyaku/e9bc1a6d8090.webp",
+          "assets/hyaku/0c2a975932ff.webp",
+          "assets/hyaku/49a497a8e89b.webp",
+          "assets/hyaku/0b7154d58ff6.webp",
+          "assets/hyaku/9328cd563fb0.webp",
+          "assets/hyaku/571f9a0920c1.webp",
+          "assets/hyaku/21f51b395118.webp",
+          "assets/hyaku/ee6f13f6fb25.webp",
+          "assets/hyaku/f6948156067b.webp"
+        ],
+        "page_count": 17,
+        "photos": [
+          {
+            "id": "qx_kenting_bus_window_anomaly",
+            "src": "assets/hyaku/145fcb63ade4.webp"
+          },
+          {
+            "id": "xf_kenting_street_lunch",
+            "src": "assets/hyaku/2fc93022d10c.webp"
+          },
+          {
+            "id": "ch_alu_bento_cloth_cafe",
+            "src": "assets/hyaku/14e785f8d4ab.webp"
+          },
+          {
+            "id": "qx_postcard_stamp_desk",
+            "src": "assets/hyaku/8d556d336d9e.webp"
+          },
+          {
+            "id": "xf_balcony_white_sheet_anomaly",
+            "src": "assets/hyaku/c070296f2b50.webp"
+          },
+          {
+            "id": "dy_xf_turtle_glasses_recon",
+            "src": "assets/hyaku/111b2a596d72.webp"
+          },
+          {
+            "id": "ch_coffee_glass_reflection_anomaly",
+            "src": "assets/hyaku/ba95c98b419f.webp"
+          },
+          {
+            "id": "qx_palm_walkway_selfie",
+            "src": "assets/hyaku/25b25f24cfd0.webp"
+          },
+          {
+            "id": "xf_ch_frozen_sandals_anomaly",
+            "src": "assets/hyaku/9540b2abdf83.webp"
+          },
+          {
+            "id": "qx_alu_lecturing_ch",
+            "src": "assets/hyaku/9c34f3af251d.webp"
+          },
+          {
+            "id": "dy_notebook_sketch_walk",
+            "src": "assets/hyaku/4e7b33c3927c.webp"
+          },
+          {
+            "id": "xf_sand_footprints_anomaly",
+            "src": "assets/hyaku/59072fe4f2ef.webp"
+          },
+          {
+            "id": "ch_xf_qx_rhythm_practice",
+            "src": "assets/hyaku/07245193266f.webp"
+          },
+          {
+            "id": "dy_pavilion_white_figure_clapping_anomaly",
+            "src": "assets/hyaku/6fb61825a99a.webp"
+          }
+        ],
+        "cover": "assets/hyaku/145fcb63ade4.webp"
       }
     ],
     "published_count": 14,
-    "total_chapter_count": 49,
+    "total_chapter_count": 50,
     "total_story_count": 100
   },
   "gallery": {
