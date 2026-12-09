@@ -4373,12 +4373,111 @@ window.FREQ404_DATA = {
         "summary": "舊國小部的人偶被鎖在展示櫃裡，頭髮卻從學生課桌的裂縫冒出。每剪斷一束，就有一本舊作業簿多出一頁日記。",
         "source_motif": "會長髮的人偶",
         "timeline": "過去→現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/9341366af4c9.webp",
+        "chapters": [
+          {
+            "seq": 55,
+            "scene_id": "hyaku-016-discovery-01",
+            "story_number": 16,
+            "story_code": "SMH-016",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "週末下午四人換穿便服帶著阿魯在神木河堤草地吹風練歌野餐，意外在緊鄰舊國小部後門涼亭的老木課桌裂縫發現冒出柔亮烏黑人偶長髮，並隔窗拍到鎖在展示櫃裡的人偶長髮穿縫延伸而來。夏風拿隨身迷你文具剪刀剪斷一小束後，舊作業簿自動翻頁浮現指名要與「小琳（夏風）」交換紫色404帽與位置的鉛筆日記，夏風隨即出現短暫忘記自己帽子的 Lv.5 記憶置換徵兆；阿魯急得差點抓鬆便當包巾狂叫，透過春花嚴肅警告絕不能再亂剪，夕陽下空課桌更投出戴棒球帽雙馬尾少女的奇異長影，留下強烈懸念。",
+            "time_relation": "接續前篇 hyaku-015-ending-01（週三傍晚 16:59 在神木河堤草地結案015後，秋雪翻開神秘事件簿於左頁解鎖016《娃娃的頭髮長進課桌》，書縫葉子往017空白右頁投出課桌裂縫長出長髮的影子，眾人先收好事件簿拍完合照去吃鍋燒意麵）。本篇為幾天後的週末週六下午至傍晚 15:40–16:39，四人換穿輕鬆便服帶著脖繫格紋便當包巾的阿魯，相約在神木河堤草地吹風練歌野餐。期間穿插秋雪隨口提到巷口超商霜淇淋換新口味的極短無關副本（stay_on_topic，一閃而過）。河堤草地緊鄰神木學園舊國小部紅磚圍牆與後門涼亭，涼亭邊剛好暫放幾張從舊國小部清出來曬太陽的老木課桌與一箱舊作業簿。15:58 秋雪去放水壺時，驚見其中一張舊課桌的木板裂縫裡竟長出一縷柔亮烏黑的人偶長髮！阿魯立刻衝去舊國小部後門走廊窗邊狂汪，冬月隔窗拍到鎖在玻璃展示櫃裡的復古人偶，其長髮竟穿過櫃底細縫往外延伸向課桌。16:13 好奇心爆發的夏風拿隨身迷你文具剪刀笑著「喀嚓」剪斷一小束桌縫黑髮，課桌抽屜裡一本泛黃的『神木國小・作業簿』瞬間自動翻開並憑空多出一頁鉛筆日記：『十月十二日 晴｜今天又剪掉一束了。太好了，換我戴紫色帽子去河堤打鼓，小琳先幫我留在玻璃櫃裡休息一下喔。』夏風看完突然摘下紫色404棒球帽恍惚愣住一秒，差點忘記這頂帽子是自己的（Lv.5 身分與記憶置換徵兆）。阿魯急得用前腳拚命勾扯脖子上的便當包巾狂叫，春花按住領巾神色轉為認真，代為翻譯阿魯的毒舌警告：「笨蛋別再亂剪了！每剪一束，名字跟記憶就會被換過去一點！」16:36 夕陽西下眾人準備收拾時回頭一看，舊木課桌投在草地與磚牆上的長影竟浮現出綁著雙馬尾、戴著棒球帽的少女輪廓，而桌縫裡的黑髮又悄悄長長了一截，為發現篇留下強烈懸念。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/38cd5ff43e37.webp",
+              "assets/hyaku/05f0a3357475.webp",
+              "assets/hyaku/d7cee8e76030.webp",
+              "assets/hyaku/807d2093c1a6.webp",
+              "assets/hyaku/04a3b2488ee9.webp",
+              "assets/hyaku/589a1b7a261a.webp",
+              "assets/hyaku/d994d885c1b8.webp",
+              "assets/hyaku/6bfeb330d2cd.webp",
+              "assets/hyaku/716d8c4afbb3.webp",
+              "assets/hyaku/86ce8654e053.webp",
+              "assets/hyaku/d9a98243d240.webp",
+              "assets/hyaku/52fab8b542bd.webp",
+              "assets/hyaku/d7da8b1fb71e.webp",
+              "assets/hyaku/584f39938eef.webp",
+              "assets/hyaku/7ff443905c16.webp"
+            ],
+            "page_count": 15,
+            "photos": [
+              {
+                "id": "xf_riverbank_weekend_arrival_selfie",
+                "src": "assets/hyaku/9341366af4c9.webp"
+              },
+              {
+                "id": "ch_alu_picnic_mat_snacks",
+                "src": "assets/hyaku/d23359c7d237.webp"
+              },
+              {
+                "id": "dy_old_desks_pavilion_candid",
+                "src": "assets/hyaku/0d45928dd39a.webp"
+              },
+              {
+                "id": "qx_riverbank_singing_jam",
+                "src": "assets/hyaku/242c2ebb20f6.webp"
+              },
+              {
+                "id": "qx_desk_crack_hair_anomaly",
+                "src": "assets/hyaku/9685e7a4cb5d.webp"
+              },
+              {
+                "id": "xf_leaning_desk_shock_candid",
+                "src": "assets/hyaku/e49de29c17a7.webp"
+              },
+              {
+                "id": "ch_alu_barking_at_corridor",
+                "src": "assets/hyaku/3625563eb064.webp"
+              },
+              {
+                "id": "dy_display_case_doll_anomaly",
+                "src": "assets/hyaku/1ee23de3973d.webp"
+              },
+              {
+                "id": "xf_scissors_ready_selfie",
+                "src": "assets/hyaku/7b9164aec58b.webp"
+              },
+              {
+                "id": "qx_hair_cut_close_up",
+                "src": "assets/hyaku/0b894b49d170.webp"
+              },
+              {
+                "id": "qx_workbook_new_diary_anomaly",
+                "src": "assets/hyaku/128505eae2fb.webp"
+              },
+              {
+                "id": "ch_xf_blank_expression_candid",
+                "src": "assets/hyaku/75459e8b4a12.webp"
+              },
+              {
+                "id": "ch_alu_tugging_bento_cloth",
+                "src": "assets/hyaku/889026f5b52d.webp"
+              },
+              {
+                "id": "qx_riverbank_sunset_desk_shadow_anomaly",
+                "src": "assets/hyaku/003b51f41905.webp"
+              }
+            ],
+            "cover": "assets/hyaku/9341366af4c9.webp"
+          }
+        ],
+        "total_pages": 15
       },
       {
         "number": 17,
@@ -9163,10 +9262,108 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/9c07e1218ea1.webp"
+      },
+      {
+        "seq": 55,
+        "scene_id": "hyaku-016-discovery-01",
+        "story_number": 16,
+        "story_code": "SMH-016",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "週末下午四人換穿便服帶著阿魯在神木河堤草地吹風練歌野餐，意外在緊鄰舊國小部後門涼亭的老木課桌裂縫發現冒出柔亮烏黑人偶長髮，並隔窗拍到鎖在展示櫃裡的人偶長髮穿縫延伸而來。夏風拿隨身迷你文具剪刀剪斷一小束後，舊作業簿自動翻頁浮現指名要與「小琳（夏風）」交換紫色404帽與位置的鉛筆日記，夏風隨即出現短暫忘記自己帽子的 Lv.5 記憶置換徵兆；阿魯急得差點抓鬆便當包巾狂叫，透過春花嚴肅警告絕不能再亂剪，夕陽下空課桌更投出戴棒球帽雙馬尾少女的奇異長影，留下強烈懸念。",
+        "time_relation": "接續前篇 hyaku-015-ending-01（週三傍晚 16:59 在神木河堤草地結案015後，秋雪翻開神秘事件簿於左頁解鎖016《娃娃的頭髮長進課桌》，書縫葉子往017空白右頁投出課桌裂縫長出長髮的影子，眾人先收好事件簿拍完合照去吃鍋燒意麵）。本篇為幾天後的週末週六下午至傍晚 15:40–16:39，四人換穿輕鬆便服帶著脖繫格紋便當包巾的阿魯，相約在神木河堤草地吹風練歌野餐。期間穿插秋雪隨口提到巷口超商霜淇淋換新口味的極短無關副本（stay_on_topic，一閃而過）。河堤草地緊鄰神木學園舊國小部紅磚圍牆與後門涼亭，涼亭邊剛好暫放幾張從舊國小部清出來曬太陽的老木課桌與一箱舊作業簿。15:58 秋雪去放水壺時，驚見其中一張舊課桌的木板裂縫裡竟長出一縷柔亮烏黑的人偶長髮！阿魯立刻衝去舊國小部後門走廊窗邊狂汪，冬月隔窗拍到鎖在玻璃展示櫃裡的復古人偶，其長髮竟穿過櫃底細縫往外延伸向課桌。16:13 好奇心爆發的夏風拿隨身迷你文具剪刀笑著「喀嚓」剪斷一小束桌縫黑髮，課桌抽屜裡一本泛黃的『神木國小・作業簿』瞬間自動翻開並憑空多出一頁鉛筆日記：『十月十二日 晴｜今天又剪掉一束了。太好了，換我戴紫色帽子去河堤打鼓，小琳先幫我留在玻璃櫃裡休息一下喔。』夏風看完突然摘下紫色404棒球帽恍惚愣住一秒，差點忘記這頂帽子是自己的（Lv.5 身分與記憶置換徵兆）。阿魯急得用前腳拚命勾扯脖子上的便當包巾狂叫，春花按住領巾神色轉為認真，代為翻譯阿魯的毒舌警告：「笨蛋別再亂剪了！每剪一束，名字跟記憶就會被換過去一點！」16:36 夕陽西下眾人準備收拾時回頭一看，舊木課桌投在草地與磚牆上的長影竟浮現出綁著雙馬尾、戴著棒球帽的少女輪廓，而桌縫裡的黑髮又悄悄長長了一截，為發現篇留下強烈懸念。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/38cd5ff43e37.webp",
+          "assets/hyaku/05f0a3357475.webp",
+          "assets/hyaku/d7cee8e76030.webp",
+          "assets/hyaku/807d2093c1a6.webp",
+          "assets/hyaku/04a3b2488ee9.webp",
+          "assets/hyaku/589a1b7a261a.webp",
+          "assets/hyaku/d994d885c1b8.webp",
+          "assets/hyaku/6bfeb330d2cd.webp",
+          "assets/hyaku/716d8c4afbb3.webp",
+          "assets/hyaku/86ce8654e053.webp",
+          "assets/hyaku/d9a98243d240.webp",
+          "assets/hyaku/52fab8b542bd.webp",
+          "assets/hyaku/d7da8b1fb71e.webp",
+          "assets/hyaku/584f39938eef.webp",
+          "assets/hyaku/7ff443905c16.webp"
+        ],
+        "page_count": 15,
+        "photos": [
+          {
+            "id": "xf_riverbank_weekend_arrival_selfie",
+            "src": "assets/hyaku/9341366af4c9.webp"
+          },
+          {
+            "id": "ch_alu_picnic_mat_snacks",
+            "src": "assets/hyaku/d23359c7d237.webp"
+          },
+          {
+            "id": "dy_old_desks_pavilion_candid",
+            "src": "assets/hyaku/0d45928dd39a.webp"
+          },
+          {
+            "id": "qx_riverbank_singing_jam",
+            "src": "assets/hyaku/242c2ebb20f6.webp"
+          },
+          {
+            "id": "qx_desk_crack_hair_anomaly",
+            "src": "assets/hyaku/9685e7a4cb5d.webp"
+          },
+          {
+            "id": "xf_leaning_desk_shock_candid",
+            "src": "assets/hyaku/e49de29c17a7.webp"
+          },
+          {
+            "id": "ch_alu_barking_at_corridor",
+            "src": "assets/hyaku/3625563eb064.webp"
+          },
+          {
+            "id": "dy_display_case_doll_anomaly",
+            "src": "assets/hyaku/1ee23de3973d.webp"
+          },
+          {
+            "id": "xf_scissors_ready_selfie",
+            "src": "assets/hyaku/7b9164aec58b.webp"
+          },
+          {
+            "id": "qx_hair_cut_close_up",
+            "src": "assets/hyaku/0b894b49d170.webp"
+          },
+          {
+            "id": "qx_workbook_new_diary_anomaly",
+            "src": "assets/hyaku/128505eae2fb.webp"
+          },
+          {
+            "id": "ch_xf_blank_expression_candid",
+            "src": "assets/hyaku/75459e8b4a12.webp"
+          },
+          {
+            "id": "ch_alu_tugging_bento_cloth",
+            "src": "assets/hyaku/889026f5b52d.webp"
+          },
+          {
+            "id": "qx_riverbank_sunset_desk_shadow_anomaly",
+            "src": "assets/hyaku/003b51f41905.webp"
+          }
+        ],
+        "cover": "assets/hyaku/9341366af4c9.webp"
       }
     ],
-    "published_count": 15,
-    "total_chapter_count": 54,
+    "published_count": 16,
+    "total_chapter_count": 55,
     "total_story_count": 100
   },
   "gallery": {
