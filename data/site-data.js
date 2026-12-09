@@ -4475,9 +4475,108 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/9341366af4c9.webp"
+          },
+          {
+            "seq": 56,
+            "scene_id": "hyaku-016-investigation-01",
+            "story_number": 16,
+            "story_code": "SMH-016",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "接續前篇 hyaku-016-discovery-01（週六傍晚 16:42 四人與阿魯離開神木河堤去買超商鐵觀音霜淇淋，並約好隔天再回舊國小部看看）。本篇為隔天週日下午 14:15–15:24，四人換穿新的週日輕鬆便服，帶著脖繫暖米白淺咖格紋便當包巾的阿魯重返神木河堤草地與緊鄰的神木學園舊國小部後門涼亭。期間穿插秋雪在筆袋裡摸出一顆不知哪來的青蘋果軟糖的極短無關副本（stay_on_topic，一閃而過）。抵達涼亭後，冬月先發現老木課桌裂縫裡的人偶長髮過了一夜竟長得更長，還自己綁成了和夏風一模一樣的黑色髮圈雙馬尾！接著秋雪發現昨天剪下留在桌上的髮束不見了，紙箱裡另一本舊『神木國小・作業簿』自動翻開並多出一頁鉛筆日記：『十月十三日 晴｜雙馬尾綁好了。再差一點點，大家就會只記得我才是小琳了喔。』冬月隔著走廊玻璃窗一看，鎖著大銅鎖的展示櫃內人偶竟也綁起雙馬尾、膝上擺著縮小版紫色404棒球帽與小鼓棒，名牌字跡更隱約變成『洪佳琳』。14:52 Lv.5 身分與記憶置換危機爆發：夏風紫色404帽上的字跡微微淡化，地面竄出大量烏黑亮麗的人偶髮絲纏上她的鞋帶並編織進她的影子，往走廊窗邊拉去；夏風眼神再度恍惚，差點以為自己該回玻璃櫃裡坐著。危急之際，春花冷靜主動解開阿魯脖子上的格紋便當包巾！封印暫解的短腿熊貓眼柯基阿魯立刻擋在夏風與冬月身前，腳下綻放溫潤淡金色的強大靈力光環瞬間逼退並定住所有黑髮，同時對著展示櫃與 404 全員展開口無遮攔的大聲實話說教吐槽——連帶吐槽夏風平常打鼓愛搶半拍，反而把夏風氣得當場徹底清醒回神，順利化解置換危機！眾人連忙求春花快把便當包巾綁回阿魯脖子上。危機暫歇後，冬月回頭拍到展示櫃內的人偶轉向河堤草地、把小小的手輕貼在玻璃上凝望；老木課桌上的作業簿也悄悄浮現最後一行字：『那你們明天可以再來河堤打鼓給我聽嗎？』為結局篇的樂團共鳴收尾埋下溫暖又奇妙的伏筆。",
+            "time_relation": "接續前篇 hyaku-016-discovery-01（週六傍晚 16:42 四人與阿魯離開神木河堤去買超商鐵觀音霜淇淋，並約好隔天再回舊國小部看看）。本篇為隔天週日下午 14:15–15:24，四人換穿新的週日輕鬆便服，帶著脖繫暖米白淺咖格紋便當包巾的阿魯重返神木河堤草地與緊鄰的神木學園舊國小部後門涼亭。期間穿插秋雪在筆袋裡摸出一顆不知哪來的青蘋果軟糖的極短無關副本（stay_on_topic，一閃而過）。抵達涼亭後，冬月先發現老木課桌裂縫裡的人偶長髮過了一夜竟長得更長，還自己綁成了和夏風一模一樣的黑色髮圈雙馬尾！接著秋雪發現昨天剪下留在桌上的髮束不見了，紙箱裡另一本舊『神木國小・作業簿』自動翻開並多出一頁鉛筆日記：『十月十三日 晴｜雙馬尾綁好了。再差一點點，大家就會只記得我才是小琳了喔。』冬月隔著走廊玻璃窗一看，鎖著大銅鎖的展示櫃內人偶竟也綁起雙馬尾、膝上擺著縮小版紫色404棒球帽與小鼓棒，名牌字跡更隱約變成『洪佳琳』。14:52 Lv.5 身分與記憶置換危機爆發：夏風紫色404帽上的字跡微微淡化，地面竄出大量烏黑亮麗的人偶髮絲纏上她的鞋帶並編織進她的影子，往走廊窗邊拉去；夏風眼神再度恍惚，差點以為自己該回玻璃櫃裡坐著。危急之際，春花冷靜主動解開阿魯脖子上的格紋便當包巾！封印暫解的短腿熊貓眼柯基阿魯立刻擋在夏風與冬月身前，腳下綻放溫潤淡金色的強大靈力光環瞬間逼退並定住所有黑髮，同時對著展示櫃與 404 全員展開口無遮攔的大聲實話說教吐槽——連帶吐槽夏風平常打鼓愛搶半拍，反而把夏風氣得當場徹底清醒回神，順利化解置換危機！眾人連忙求春花快把便當包巾綁回阿魯脖子上。危機暫歇後，冬月回頭拍到展示櫃內的人偶轉向河堤草地、把小小的手輕貼在玻璃上凝望；老木課桌上的作業簿也悄悄浮現最後一行字：『那你們明天可以再來河堤打鼓給我聽嗎？』為結局篇的樂團共鳴收尾埋下溫暖又奇妙的伏筆。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/8dc8c2a0a2fb.webp",
+              "assets/hyaku/9c7eb027392c.webp",
+              "assets/hyaku/03571e70206f.webp",
+              "assets/hyaku/07a5876fc0f4.webp",
+              "assets/hyaku/0c825560e025.webp",
+              "assets/hyaku/70e658387907.webp",
+              "assets/hyaku/059d53892f3d.webp",
+              "assets/hyaku/63fa74dd7078.webp",
+              "assets/hyaku/cfdd5d0fc1f6.webp",
+              "assets/hyaku/44419a52081b.webp",
+              "assets/hyaku/def423bd8926.webp",
+              "assets/hyaku/c9793cbd9248.webp",
+              "assets/hyaku/0d9dc4b4c8d7.webp",
+              "assets/hyaku/92900f78a9eb.webp",
+              "assets/hyaku/048caae8681d.webp",
+              "assets/hyaku/ee67890a7183.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "xf_sunday_riverbank_cap_check",
+                "src": "assets/hyaku/6dad4efbfb7c.webp"
+              },
+              {
+                "id": "ch_alu_sunday_guard_pose",
+                "src": "assets/hyaku/03c7e495f4ad.webp"
+              },
+              {
+                "id": "dy_desk_hair_twintails_anomaly",
+                "src": "assets/hyaku/788cbed155f5.webp"
+              },
+              {
+                "id": "xf_qx_comparing_twintails_candid",
+                "src": "assets/hyaku/00ebd9453255.webp"
+              },
+              {
+                "id": "qx_second_workbook_diary_anomaly",
+                "src": "assets/hyaku/4fb8ec4aded6.webp"
+              },
+              {
+                "id": "dy_display_case_doll_twintails_anomaly",
+                "src": "assets/hyaku/18363de01f05.webp"
+              },
+              {
+                "id": "ch_xf_faded_cap_hair_ankle_anomaly",
+                "src": "assets/hyaku/3410bda20448.webp"
+              },
+              {
+                "id": "qx_hair_pulling_shadow_anomaly",
+                "src": "assets/hyaku/d633de3ceb07.webp"
+              },
+              {
+                "id": "qx_ch_untying_alu_cloth",
+                "src": "assets/hyaku/51fa83683d74.webp"
+              },
+              {
+                "id": "qx_alu_spiritual_wave_shield_anomaly",
+                "src": "assets/hyaku/562fd24e731f.webp"
+              },
+              {
+                "id": "dy_xf_arguing_with_alu_candid",
+                "src": "assets/hyaku/6c2e72387216.webp"
+              },
+              {
+                "id": "ch_alu_retied_pouting_selfie",
+                "src": "assets/hyaku/6f25a2d0678f.webp"
+              },
+              {
+                "id": "dy_doll_hand_on_glass_anomaly",
+                "src": "assets/hyaku/d2954428c221.webp"
+              },
+              {
+                "id": "qx_workbook_final_line_anomaly",
+                "src": "assets/hyaku/5635eec99b89.webp"
+              }
+            ],
+            "cover": "assets/hyaku/6dad4efbfb7c.webp"
           }
         ],
-        "total_pages": 15
+        "total_pages": 31
       },
       {
         "number": 17,
@@ -9360,10 +9459,109 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/9341366af4c9.webp"
+      },
+      {
+        "seq": 56,
+        "scene_id": "hyaku-016-investigation-01",
+        "story_number": 16,
+        "story_code": "SMH-016",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "接續前篇 hyaku-016-discovery-01（週六傍晚 16:42 四人與阿魯離開神木河堤去買超商鐵觀音霜淇淋，並約好隔天再回舊國小部看看）。本篇為隔天週日下午 14:15–15:24，四人換穿新的週日輕鬆便服，帶著脖繫暖米白淺咖格紋便當包巾的阿魯重返神木河堤草地與緊鄰的神木學園舊國小部後門涼亭。期間穿插秋雪在筆袋裡摸出一顆不知哪來的青蘋果軟糖的極短無關副本（stay_on_topic，一閃而過）。抵達涼亭後，冬月先發現老木課桌裂縫裡的人偶長髮過了一夜竟長得更長，還自己綁成了和夏風一模一樣的黑色髮圈雙馬尾！接著秋雪發現昨天剪下留在桌上的髮束不見了，紙箱裡另一本舊『神木國小・作業簿』自動翻開並多出一頁鉛筆日記：『十月十三日 晴｜雙馬尾綁好了。再差一點點，大家就會只記得我才是小琳了喔。』冬月隔著走廊玻璃窗一看，鎖著大銅鎖的展示櫃內人偶竟也綁起雙馬尾、膝上擺著縮小版紫色404棒球帽與小鼓棒，名牌字跡更隱約變成『洪佳琳』。14:52 Lv.5 身分與記憶置換危機爆發：夏風紫色404帽上的字跡微微淡化，地面竄出大量烏黑亮麗的人偶髮絲纏上她的鞋帶並編織進她的影子，往走廊窗邊拉去；夏風眼神再度恍惚，差點以為自己該回玻璃櫃裡坐著。危急之際，春花冷靜主動解開阿魯脖子上的格紋便當包巾！封印暫解的短腿熊貓眼柯基阿魯立刻擋在夏風與冬月身前，腳下綻放溫潤淡金色的強大靈力光環瞬間逼退並定住所有黑髮，同時對著展示櫃與 404 全員展開口無遮攔的大聲實話說教吐槽——連帶吐槽夏風平常打鼓愛搶半拍，反而把夏風氣得當場徹底清醒回神，順利化解置換危機！眾人連忙求春花快把便當包巾綁回阿魯脖子上。危機暫歇後，冬月回頭拍到展示櫃內的人偶轉向河堤草地、把小小的手輕貼在玻璃上凝望；老木課桌上的作業簿也悄悄浮現最後一行字：『那你們明天可以再來河堤打鼓給我聽嗎？』為結局篇的樂團共鳴收尾埋下溫暖又奇妙的伏筆。",
+        "time_relation": "接續前篇 hyaku-016-discovery-01（週六傍晚 16:42 四人與阿魯離開神木河堤去買超商鐵觀音霜淇淋，並約好隔天再回舊國小部看看）。本篇為隔天週日下午 14:15–15:24，四人換穿新的週日輕鬆便服，帶著脖繫暖米白淺咖格紋便當包巾的阿魯重返神木河堤草地與緊鄰的神木學園舊國小部後門涼亭。期間穿插秋雪在筆袋裡摸出一顆不知哪來的青蘋果軟糖的極短無關副本（stay_on_topic，一閃而過）。抵達涼亭後，冬月先發現老木課桌裂縫裡的人偶長髮過了一夜竟長得更長，還自己綁成了和夏風一模一樣的黑色髮圈雙馬尾！接著秋雪發現昨天剪下留在桌上的髮束不見了，紙箱裡另一本舊『神木國小・作業簿』自動翻開並多出一頁鉛筆日記：『十月十三日 晴｜雙馬尾綁好了。再差一點點，大家就會只記得我才是小琳了喔。』冬月隔著走廊玻璃窗一看，鎖著大銅鎖的展示櫃內人偶竟也綁起雙馬尾、膝上擺著縮小版紫色404棒球帽與小鼓棒，名牌字跡更隱約變成『洪佳琳』。14:52 Lv.5 身分與記憶置換危機爆發：夏風紫色404帽上的字跡微微淡化，地面竄出大量烏黑亮麗的人偶髮絲纏上她的鞋帶並編織進她的影子，往走廊窗邊拉去；夏風眼神再度恍惚，差點以為自己該回玻璃櫃裡坐著。危急之際，春花冷靜主動解開阿魯脖子上的格紋便當包巾！封印暫解的短腿熊貓眼柯基阿魯立刻擋在夏風與冬月身前，腳下綻放溫潤淡金色的強大靈力光環瞬間逼退並定住所有黑髮，同時對著展示櫃與 404 全員展開口無遮攔的大聲實話說教吐槽——連帶吐槽夏風平常打鼓愛搶半拍，反而把夏風氣得當場徹底清醒回神，順利化解置換危機！眾人連忙求春花快把便當包巾綁回阿魯脖子上。危機暫歇後，冬月回頭拍到展示櫃內的人偶轉向河堤草地、把小小的手輕貼在玻璃上凝望；老木課桌上的作業簿也悄悄浮現最後一行字：『那你們明天可以再來河堤打鼓給我聽嗎？』為結局篇的樂團共鳴收尾埋下溫暖又奇妙的伏筆。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/8dc8c2a0a2fb.webp",
+          "assets/hyaku/9c7eb027392c.webp",
+          "assets/hyaku/03571e70206f.webp",
+          "assets/hyaku/07a5876fc0f4.webp",
+          "assets/hyaku/0c825560e025.webp",
+          "assets/hyaku/70e658387907.webp",
+          "assets/hyaku/059d53892f3d.webp",
+          "assets/hyaku/63fa74dd7078.webp",
+          "assets/hyaku/cfdd5d0fc1f6.webp",
+          "assets/hyaku/44419a52081b.webp",
+          "assets/hyaku/def423bd8926.webp",
+          "assets/hyaku/c9793cbd9248.webp",
+          "assets/hyaku/0d9dc4b4c8d7.webp",
+          "assets/hyaku/92900f78a9eb.webp",
+          "assets/hyaku/048caae8681d.webp",
+          "assets/hyaku/ee67890a7183.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "xf_sunday_riverbank_cap_check",
+            "src": "assets/hyaku/6dad4efbfb7c.webp"
+          },
+          {
+            "id": "ch_alu_sunday_guard_pose",
+            "src": "assets/hyaku/03c7e495f4ad.webp"
+          },
+          {
+            "id": "dy_desk_hair_twintails_anomaly",
+            "src": "assets/hyaku/788cbed155f5.webp"
+          },
+          {
+            "id": "xf_qx_comparing_twintails_candid",
+            "src": "assets/hyaku/00ebd9453255.webp"
+          },
+          {
+            "id": "qx_second_workbook_diary_anomaly",
+            "src": "assets/hyaku/4fb8ec4aded6.webp"
+          },
+          {
+            "id": "dy_display_case_doll_twintails_anomaly",
+            "src": "assets/hyaku/18363de01f05.webp"
+          },
+          {
+            "id": "ch_xf_faded_cap_hair_ankle_anomaly",
+            "src": "assets/hyaku/3410bda20448.webp"
+          },
+          {
+            "id": "qx_hair_pulling_shadow_anomaly",
+            "src": "assets/hyaku/d633de3ceb07.webp"
+          },
+          {
+            "id": "qx_ch_untying_alu_cloth",
+            "src": "assets/hyaku/51fa83683d74.webp"
+          },
+          {
+            "id": "qx_alu_spiritual_wave_shield_anomaly",
+            "src": "assets/hyaku/562fd24e731f.webp"
+          },
+          {
+            "id": "dy_xf_arguing_with_alu_candid",
+            "src": "assets/hyaku/6c2e72387216.webp"
+          },
+          {
+            "id": "ch_alu_retied_pouting_selfie",
+            "src": "assets/hyaku/6f25a2d0678f.webp"
+          },
+          {
+            "id": "dy_doll_hand_on_glass_anomaly",
+            "src": "assets/hyaku/d2954428c221.webp"
+          },
+          {
+            "id": "qx_workbook_final_line_anomaly",
+            "src": "assets/hyaku/5635eec99b89.webp"
+          }
+        ],
+        "cover": "assets/hyaku/6dad4efbfb7c.webp"
       }
     ],
     "published_count": 16,
-    "total_chapter_count": 55,
+    "total_chapter_count": 56,
     "total_story_count": 100
   },
   "gallery": {
