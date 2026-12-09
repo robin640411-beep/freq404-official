@@ -4054,12 +4054,113 @@ window.FREQ404_DATA = {
         "summary": "一名實習教師的五官總因逆光、口罩或遮擋而看不清。404分別畫下對他的印象，拼起來竟是一張完整的校園平面圖。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/6873043e76d1.webp",
+        "chapters": [
+          {
+            "seq": 52,
+            "scene_id": "hyaku-015-discovery-01",
+            "story_number": 15,
+            "story_code": "SMH-015",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "連假結束返校第一天下午至傍晚（15:52–16:48），身穿神木高中平日制服的四人各自在校園走廊、樓梯轉角、圖書館與中庭穿堂偶遇新來的實習老師，卻每次都因離奇逆光、點名夾板與口罩、地圖冊與藤葉或玻璃門窗格倒影而完全看不清五官；期間自然穿插墾丁小貝殼、洋蔥餅與飲料甜度等日常副本，並輕輕帶入未來016（課桌裂縫黑絲與舊國小部娃娃傳聞）與017（圖書館缺結尾牛頭故事書）之無害前兆。放學後眾人齊聚神木河堤草地吹風練歌，春花帶著脖繫格紋便當包巾的阿魯赴約；四人各自憑印象默畫實習老師的臉，被阿魯拍紙狂汪毒舌說教（春花笑咪咪翻譯），冬月依言拼成2×2方陣後，竟嚴絲合縫拼出完整的神木高中校園平面圖，中央還憑空浮現四人都沒畫過的紅筆虛線走廊！傍晚夕陽下，眾人抬頭更驚見逆光無臉的實習老師站在河堤步道頂端朝她們揮手，草坡上的超長影子邊緣竟呈方正校舍與走廊幾何稜角，為調查篇埋下絕佳懸念。",
+            "time_relation": "接續前篇 hyaku-014-ending-01（週末連假四人與阿魯在屏東墾丁和平教會白影走路並結案，春花滑到高二群組聽說下週將來一位總看不清五官的新實習老師，秋雪隨即發現神秘事件簿左頁已浮現015《實習教師沒有臉》，書縫葉子更往空白右頁投出內含校園平面圖線條的無臉人頭影子）。本篇為連假結束後返校第一天（週一）下午放學前後至傍晚 15:52–16:48，四人穿著神木高中平日制服。15:52–16:08 四人各自在校園不同角落（高二走廊窗邊、樓梯轉角、圖書館書架區、中庭穿堂販賣機旁）偶遇這位新來的實習老師，卻每次都因不合常理的局部強烈逆光、點名夾板與口罩、厚重書脊與盆栽葉影、甚至玻璃門反射出的校舍窗格線條，完全看不清他的五官；期間自然穿插秋雪在制服口袋摸出墾丁小貝殼與夏風伴手禮洋蔥餅被同學分光的無關日常副本（brief_interruption），並輕輕帶入未來016《娃娃的頭髮長進課桌》（課桌裂縫露出一小縷黑絲與舊國小部娃娃傳聞）及017《不能講完的牛頭故事》（冬月在圖書館聽志工碎念缺結尾故事書）之無害前兆伏筆。16:18 放學後四人相約到「神木河堤草地」傍晚吹風練歌，春花帶著脖繫暖米白淺咖格紋便當包巾的阿魯赴約；眾人興致勃勃在野餐墊上各自默畫對實習老師臉部的印象，綁著包巾的阿魯對她們的抽象畫瘋狂汪汪毒舌吐槽兼說教，由春花笑咪咪翻譯。16:37 冬月將四張畫拼成2×2方陣，竟發現線條嚴絲合縫對接成一張完整的神木高中校園平面圖，四張紙交會處甚至浮現一條沒人記得畫過的紅筆虛線走廊！16:45 眾人抬頭望向金色夕陽下的河堤步道頂端，赫然看見那位逆光無臉的實習老師正站在遠處朝她們揮手，投射在草坡上的超長影子邊緣竟呈現方正的校舍與走廊幾何稜角，停在奇妙又充滿懸念的發現高潮。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/931a15154c66.webp",
+              "assets/hyaku/a14fff1ba69d.webp",
+              "assets/hyaku/f1b2aa29db93.webp",
+              "assets/hyaku/f319ba0e508b.webp",
+              "assets/hyaku/8b9d94fd4723.webp",
+              "assets/hyaku/6c04800e420f.webp",
+              "assets/hyaku/3775ec06997c.webp",
+              "assets/hyaku/37f730f04d6a.webp",
+              "assets/hyaku/9b74bda0ddf3.webp",
+              "assets/hyaku/535480d85edd.webp",
+              "assets/hyaku/ec363f2a199c.webp",
+              "assets/hyaku/15449e0e5c2b.webp",
+              "assets/hyaku/eec3b10ba510.webp",
+              "assets/hyaku/143335b64f62.webp",
+              "assets/hyaku/33a03940be8f.webp",
+              "assets/hyaku/97b83843488b.webp",
+              "assets/hyaku/a421d7623d87.webp"
+            ],
+            "page_count": 17,
+            "photos": [
+              {
+                "id": "ch_corridor_backlight_teacher_anomaly",
+                "src": "assets/hyaku/6873043e76d1.webp"
+              },
+              {
+                "id": "xf_uniform_shock_selfie",
+                "src": "assets/hyaku/d732ce38a12c.webp"
+              },
+              {
+                "id": "xf_stairwell_clipboard_teacher_anomaly",
+                "src": "assets/hyaku/590b8529d3f1.webp"
+              },
+              {
+                "id": "dy_library_books_teacher_anomaly",
+                "src": "assets/hyaku/b2a563939586.webp"
+              },
+              {
+                "id": "qx_desk_shell_and_hair_thread",
+                "src": "assets/hyaku/e9f6daa58c21.webp"
+              },
+              {
+                "id": "qx_window_glass_reflection_teacher_anomaly",
+                "src": "assets/hyaku/612625de92be.webp"
+              },
+              {
+                "id": "ch_riverbank_sunset_arrival_alu",
+                "src": "assets/hyaku/c148948914db.webp"
+              },
+              {
+                "id": "dy_riverbank_drawing_circle",
+                "src": "assets/hyaku/63afedbc4666.webp"
+              },
+              {
+                "id": "xf_sketch_closeup",
+                "src": "assets/hyaku/8fcad1cd0d82.webp"
+              },
+              {
+                "id": "qx_ch_sketches_pair",
+                "src": "assets/hyaku/3003433e41b2.webp"
+              },
+              {
+                "id": "dy_alu_scolding_sketches",
+                "src": "assets/hyaku/bc769111ffec.webp"
+              },
+              {
+                "id": "dy_four_sketches_campus_map_anomaly",
+                "src": "assets/hyaku/ac47e767dc26.webp"
+              },
+              {
+                "id": "ch_qx_xf_map_shock_reaction",
+                "src": "assets/hyaku/f44b28ee496e.webp"
+              },
+              {
+                "id": "qx_riverbank_sunset_shadow_silhouette_anomaly",
+                "src": "assets/hyaku/1da92fb0eec2.webp"
+              }
+            ],
+            "cover": "assets/hyaku/6873043e76d1.webp"
+          }
+        ],
+        "total_pages": 17
       },
       {
         "number": 16,
@@ -8558,10 +8659,110 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/4e5e6aca7564.webp"
+      },
+      {
+        "seq": 52,
+        "scene_id": "hyaku-015-discovery-01",
+        "story_number": 15,
+        "story_code": "SMH-015",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "連假結束返校第一天下午至傍晚（15:52–16:48），身穿神木高中平日制服的四人各自在校園走廊、樓梯轉角、圖書館與中庭穿堂偶遇新來的實習老師，卻每次都因離奇逆光、點名夾板與口罩、地圖冊與藤葉或玻璃門窗格倒影而完全看不清五官；期間自然穿插墾丁小貝殼、洋蔥餅與飲料甜度等日常副本，並輕輕帶入未來016（課桌裂縫黑絲與舊國小部娃娃傳聞）與017（圖書館缺結尾牛頭故事書）之無害前兆。放學後眾人齊聚神木河堤草地吹風練歌，春花帶著脖繫格紋便當包巾的阿魯赴約；四人各自憑印象默畫實習老師的臉，被阿魯拍紙狂汪毒舌說教（春花笑咪咪翻譯），冬月依言拼成2×2方陣後，竟嚴絲合縫拼出完整的神木高中校園平面圖，中央還憑空浮現四人都沒畫過的紅筆虛線走廊！傍晚夕陽下，眾人抬頭更驚見逆光無臉的實習老師站在河堤步道頂端朝她們揮手，草坡上的超長影子邊緣竟呈方正校舍與走廊幾何稜角，為調查篇埋下絕佳懸念。",
+        "time_relation": "接續前篇 hyaku-014-ending-01（週末連假四人與阿魯在屏東墾丁和平教會白影走路並結案，春花滑到高二群組聽說下週將來一位總看不清五官的新實習老師，秋雪隨即發現神秘事件簿左頁已浮現015《實習教師沒有臉》，書縫葉子更往空白右頁投出內含校園平面圖線條的無臉人頭影子）。本篇為連假結束後返校第一天（週一）下午放學前後至傍晚 15:52–16:48，四人穿著神木高中平日制服。15:52–16:08 四人各自在校園不同角落（高二走廊窗邊、樓梯轉角、圖書館書架區、中庭穿堂販賣機旁）偶遇這位新來的實習老師，卻每次都因不合常理的局部強烈逆光、點名夾板與口罩、厚重書脊與盆栽葉影、甚至玻璃門反射出的校舍窗格線條，完全看不清他的五官；期間自然穿插秋雪在制服口袋摸出墾丁小貝殼與夏風伴手禮洋蔥餅被同學分光的無關日常副本（brief_interruption），並輕輕帶入未來016《娃娃的頭髮長進課桌》（課桌裂縫露出一小縷黑絲與舊國小部娃娃傳聞）及017《不能講完的牛頭故事》（冬月在圖書館聽志工碎念缺結尾故事書）之無害前兆伏筆。16:18 放學後四人相約到「神木河堤草地」傍晚吹風練歌，春花帶著脖繫暖米白淺咖格紋便當包巾的阿魯赴約；眾人興致勃勃在野餐墊上各自默畫對實習老師臉部的印象，綁著包巾的阿魯對她們的抽象畫瘋狂汪汪毒舌吐槽兼說教，由春花笑咪咪翻譯。16:37 冬月將四張畫拼成2×2方陣，竟發現線條嚴絲合縫對接成一張完整的神木高中校園平面圖，四張紙交會處甚至浮現一條沒人記得畫過的紅筆虛線走廊！16:45 眾人抬頭望向金色夕陽下的河堤步道頂端，赫然看見那位逆光無臉的實習老師正站在遠處朝她們揮手，投射在草坡上的超長影子邊緣竟呈現方正的校舍與走廊幾何稜角，停在奇妙又充滿懸念的發現高潮。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/931a15154c66.webp",
+          "assets/hyaku/a14fff1ba69d.webp",
+          "assets/hyaku/f1b2aa29db93.webp",
+          "assets/hyaku/f319ba0e508b.webp",
+          "assets/hyaku/8b9d94fd4723.webp",
+          "assets/hyaku/6c04800e420f.webp",
+          "assets/hyaku/3775ec06997c.webp",
+          "assets/hyaku/37f730f04d6a.webp",
+          "assets/hyaku/9b74bda0ddf3.webp",
+          "assets/hyaku/535480d85edd.webp",
+          "assets/hyaku/ec363f2a199c.webp",
+          "assets/hyaku/15449e0e5c2b.webp",
+          "assets/hyaku/eec3b10ba510.webp",
+          "assets/hyaku/143335b64f62.webp",
+          "assets/hyaku/33a03940be8f.webp",
+          "assets/hyaku/97b83843488b.webp",
+          "assets/hyaku/a421d7623d87.webp"
+        ],
+        "page_count": 17,
+        "photos": [
+          {
+            "id": "ch_corridor_backlight_teacher_anomaly",
+            "src": "assets/hyaku/6873043e76d1.webp"
+          },
+          {
+            "id": "xf_uniform_shock_selfie",
+            "src": "assets/hyaku/d732ce38a12c.webp"
+          },
+          {
+            "id": "xf_stairwell_clipboard_teacher_anomaly",
+            "src": "assets/hyaku/590b8529d3f1.webp"
+          },
+          {
+            "id": "dy_library_books_teacher_anomaly",
+            "src": "assets/hyaku/b2a563939586.webp"
+          },
+          {
+            "id": "qx_desk_shell_and_hair_thread",
+            "src": "assets/hyaku/e9f6daa58c21.webp"
+          },
+          {
+            "id": "qx_window_glass_reflection_teacher_anomaly",
+            "src": "assets/hyaku/612625de92be.webp"
+          },
+          {
+            "id": "ch_riverbank_sunset_arrival_alu",
+            "src": "assets/hyaku/c148948914db.webp"
+          },
+          {
+            "id": "dy_riverbank_drawing_circle",
+            "src": "assets/hyaku/63afedbc4666.webp"
+          },
+          {
+            "id": "xf_sketch_closeup",
+            "src": "assets/hyaku/8fcad1cd0d82.webp"
+          },
+          {
+            "id": "qx_ch_sketches_pair",
+            "src": "assets/hyaku/3003433e41b2.webp"
+          },
+          {
+            "id": "dy_alu_scolding_sketches",
+            "src": "assets/hyaku/bc769111ffec.webp"
+          },
+          {
+            "id": "dy_four_sketches_campus_map_anomaly",
+            "src": "assets/hyaku/ac47e767dc26.webp"
+          },
+          {
+            "id": "ch_qx_xf_map_shock_reaction",
+            "src": "assets/hyaku/f44b28ee496e.webp"
+          },
+          {
+            "id": "qx_riverbank_sunset_shadow_silhouette_anomaly",
+            "src": "assets/hyaku/1da92fb0eec2.webp"
+          }
+        ],
+        "cover": "assets/hyaku/6873043e76d1.webp"
       }
     ],
-    "published_count": 14,
-    "total_chapter_count": 51,
+    "published_count": 15,
+    "total_chapter_count": 52,
     "total_story_count": 100
   },
   "gallery": {
