@@ -4682,12 +4682,109 @@ window.FREQ404_DATA = {
         "summary": "圖書館有一篇缺少結尾的恐怖故事。每位讀者看見的內容都不同，卻都認為下一段將寫出自己最不願承認的事情。",
         "source_motif": "牛頭怪談",
         "timeline": "現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/d0fc71d4137e.webp",
+        "chapters": [
+          {
+            "seq": 58,
+            "scene_id": "hyaku-017-discovery-01",
+            "story_number": 17,
+            "story_code": "SMH-017",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "SMH-017《不能講完的牛頭故事》發現篇（Lv.1）：週末四人換上出遊便服、帶著脖繫格紋便當包巾的阿魯搭車下山至彰化鹿港老街與天后宮一日遊。於紅磚麵茶店品嚐古早味麵茶與牛舌餅時，自然觸及外地人無人聽過「神木鎮／神木高中」且地圖查無結果的輕微暗線；隨後在紅磚巷弄的無人漂書小書架上，秋雪撿到一本蓋著「神木高中圖書館 館藏」章、最後一頁被撕去的泛黃小冊子《牛頭》。四人輪流拍下同一張殘缺書頁時，每張照片竟呈現完全不同的內文，且都剛好在快要揭露本人最不願承認的可愛糗事前斷在撕裂處（秋雪藏走音錄音檔、夏風偷吃甜不辣嫁禍橘貓、冬月對鏡練諧音梗、春花偷買小花柯基雨衣），小冊子更在陽光紅磚牆上投出一對彎曲牛角影子，阿魯則透過春花翻譯瘋狂毒舌吐槽說教。全篇共規劃 13 張 100% 寫實手機生活照（含 5 張核心異常照，並於 2 張旅遊照遠景自然埋入 018 底片相機與 019 少一個影子的微伏筆）、21 張本人貼圖與 92 則短訊（含調音器與襪子一高一低的 brief_interruption 副本），預估約 15 頁。",
+            "time_relation": "接續前篇 hyaku-016-ending-01（週一補假傍晚 17:45 在神木河堤完成不插電演出並解決 016、神秘事件簿解鎖 017《不能講完的牛頭故事》後，四人下河堤狂吃地瓜球／QQ蛋一路歪樓收尾）。本篇為幾天後的週末週六上午 10:12–11:25，四人趁著週末放假換上輕便出遊便服，帶著脖繫暖米白淺咖格紋便當包巾的阿魯，特地搭車下山展開外縣市一日小旅行——目的地是她們平常滑手機看過無數次的『彰化鹿港老街與天后宮』。抵達老街與天后宮打卡後，她們走進紅磚老屋古早味麵茶店吃麵茶冰與熱麵茶；老闆娘親切閒聊問她們哪裡來，聽到「神木鎮／神木高中」卻完全沒聽過，還笑著誤以為是阿里山或拉拉山，冬月順手滑手機地圖也查無神木鎮，四人自然笑著打圓場帶過（外縣市暗線輕量觸及）。期間穿插秋雪突然想起吉他調音器可能沒關、以及夏風發現自己左右腳襪子穿成一高一低的無關日常副本（brief_interruption）。10:42 四人拐進紅磚巷弄裡的無人『紅磚漂書小書架』納涼時，秋雪竟在架上摸到一本薄薄的泛黃訂書機小冊子《牛頭》，封底竟然蓋著『神木高中圖書館 館藏』的褪色紫印，且最後一頁被撕掉缺少結尾！更奇妙的是，秋雪、夏風、冬月、春花輪流翻看並拍下『同一頁』傳進群組比對時，每個人眼裡與照片裡看到的竟然是完全不同的內文，而且每一段都在即將爆出本人『最不願承認的糗事』前剛好斷在撕裂處（秋雪藏走音錄音檔、夏風偷吃甜不辣嫁禍橘貓、冬月對鏡練諧音梗、春花偷買小花柯基雨衣）。一旁的阿魯脖繫便當包巾狂汪吐槽兼說教（由春花笑咪咪翻譯），而攤開的小冊子竟在紅磚牆上投出一對彎曲牛角影子，留下趣味十足的發現篇懸念。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/331e4b7fd2c8.webp",
+              "assets/hyaku/4983cdd81b93.webp",
+              "assets/hyaku/e3f018a42032.webp",
+              "assets/hyaku/c567a8ed3bae.webp",
+              "assets/hyaku/34935ffab7ae.webp",
+              "assets/hyaku/36d052b41988.webp",
+              "assets/hyaku/d92704684e66.webp",
+              "assets/hyaku/681ad9599202.webp",
+              "assets/hyaku/1fad1b4645e7.webp",
+              "assets/hyaku/f2383c652573.webp",
+              "assets/hyaku/c3233e0ab13a.webp",
+              "assets/hyaku/be71dabeb48d.webp",
+              "assets/hyaku/2d8e04e871bd.webp",
+              "assets/hyaku/2ae7b179a966.webp",
+              "assets/hyaku/af1047494801.webp",
+              "assets/hyaku/e8269a3220f0.webp",
+              "assets/hyaku/09dee4b6913e.webp"
+            ],
+            "page_count": 17,
+            "photos": [
+              {
+                "id": "xf_lukang_old_street_arrival",
+                "src": "assets/hyaku/d0fc71d4137e.webp"
+              },
+              {
+                "id": "ch_tianhou_temple_incense_candid",
+                "src": "assets/hyaku/dc357e06dbce.webp"
+              },
+              {
+                "id": "dy_miancha_stall_menu_candid",
+                "src": "assets/hyaku/7024d2a42657.webp"
+              },
+              {
+                "id": "xf_miancha_ice_selfie",
+                "src": "assets/hyaku/fc168036e556.webp"
+              },
+              {
+                "id": "ch_alu_bento_cloth_scolding",
+                "src": "assets/hyaku/433dc78bc571.webp"
+              },
+              {
+                "id": "qx_red_brick_alley_book_corner",
+                "src": "assets/hyaku/8ea26f623788.webp"
+              },
+              {
+                "id": "qx_oxhead_booklet_cover_anomaly",
+                "src": "assets/hyaku/dcefe2e2d098.webp"
+              },
+              {
+                "id": "qx_booklet_page_melody_anomaly",
+                "src": "assets/hyaku/5454680f652b.webp"
+              },
+              {
+                "id": "xf_booklet_page_chicken_anomaly",
+                "src": "assets/hyaku/4ca7598114cb.webp"
+              },
+              {
+                "id": "qx_shocked_comparing_phones",
+                "src": "assets/hyaku/76c259ee636d.webp"
+              },
+              {
+                "id": "dy_booklet_page_puns_anomaly",
+                "src": "assets/hyaku/4be9599cf20b.webp"
+              },
+              {
+                "id": "ch_alu_staring_at_booklet_anomaly",
+                "src": "assets/hyaku/b0db14bb52e6.webp"
+              },
+              {
+                "id": "xf_lukang_ox_tongue_pastry_cliffhanger",
+                "src": "assets/hyaku/65a4d071d034.webp"
+              }
+            ],
+            "cover": "assets/hyaku/d0fc71d4137e.webp"
+          }
+        ],
+        "total_pages": 17
       },
       {
         "number": 18,
@@ -9748,10 +9845,106 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/d66a42fb7a66.webp"
+      },
+      {
+        "seq": 58,
+        "scene_id": "hyaku-017-discovery-01",
+        "story_number": 17,
+        "story_code": "SMH-017",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "SMH-017《不能講完的牛頭故事》發現篇（Lv.1）：週末四人換上出遊便服、帶著脖繫格紋便當包巾的阿魯搭車下山至彰化鹿港老街與天后宮一日遊。於紅磚麵茶店品嚐古早味麵茶與牛舌餅時，自然觸及外地人無人聽過「神木鎮／神木高中」且地圖查無結果的輕微暗線；隨後在紅磚巷弄的無人漂書小書架上，秋雪撿到一本蓋著「神木高中圖書館 館藏」章、最後一頁被撕去的泛黃小冊子《牛頭》。四人輪流拍下同一張殘缺書頁時，每張照片竟呈現完全不同的內文，且都剛好在快要揭露本人最不願承認的可愛糗事前斷在撕裂處（秋雪藏走音錄音檔、夏風偷吃甜不辣嫁禍橘貓、冬月對鏡練諧音梗、春花偷買小花柯基雨衣），小冊子更在陽光紅磚牆上投出一對彎曲牛角影子，阿魯則透過春花翻譯瘋狂毒舌吐槽說教。全篇共規劃 13 張 100% 寫實手機生活照（含 5 張核心異常照，並於 2 張旅遊照遠景自然埋入 018 底片相機與 019 少一個影子的微伏筆）、21 張本人貼圖與 92 則短訊（含調音器與襪子一高一低的 brief_interruption 副本），預估約 15 頁。",
+        "time_relation": "接續前篇 hyaku-016-ending-01（週一補假傍晚 17:45 在神木河堤完成不插電演出並解決 016、神秘事件簿解鎖 017《不能講完的牛頭故事》後，四人下河堤狂吃地瓜球／QQ蛋一路歪樓收尾）。本篇為幾天後的週末週六上午 10:12–11:25，四人趁著週末放假換上輕便出遊便服，帶著脖繫暖米白淺咖格紋便當包巾的阿魯，特地搭車下山展開外縣市一日小旅行——目的地是她們平常滑手機看過無數次的『彰化鹿港老街與天后宮』。抵達老街與天后宮打卡後，她們走進紅磚老屋古早味麵茶店吃麵茶冰與熱麵茶；老闆娘親切閒聊問她們哪裡來，聽到「神木鎮／神木高中」卻完全沒聽過，還笑著誤以為是阿里山或拉拉山，冬月順手滑手機地圖也查無神木鎮，四人自然笑著打圓場帶過（外縣市暗線輕量觸及）。期間穿插秋雪突然想起吉他調音器可能沒關、以及夏風發現自己左右腳襪子穿成一高一低的無關日常副本（brief_interruption）。10:42 四人拐進紅磚巷弄裡的無人『紅磚漂書小書架』納涼時，秋雪竟在架上摸到一本薄薄的泛黃訂書機小冊子《牛頭》，封底竟然蓋著『神木高中圖書館 館藏』的褪色紫印，且最後一頁被撕掉缺少結尾！更奇妙的是，秋雪、夏風、冬月、春花輪流翻看並拍下『同一頁』傳進群組比對時，每個人眼裡與照片裡看到的竟然是完全不同的內文，而且每一段都在即將爆出本人『最不願承認的糗事』前剛好斷在撕裂處（秋雪藏走音錄音檔、夏風偷吃甜不辣嫁禍橘貓、冬月對鏡練諧音梗、春花偷買小花柯基雨衣）。一旁的阿魯脖繫便當包巾狂汪吐槽兼說教（由春花笑咪咪翻譯），而攤開的小冊子竟在紅磚牆上投出一對彎曲牛角影子，留下趣味十足的發現篇懸念。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/331e4b7fd2c8.webp",
+          "assets/hyaku/4983cdd81b93.webp",
+          "assets/hyaku/e3f018a42032.webp",
+          "assets/hyaku/c567a8ed3bae.webp",
+          "assets/hyaku/34935ffab7ae.webp",
+          "assets/hyaku/36d052b41988.webp",
+          "assets/hyaku/d92704684e66.webp",
+          "assets/hyaku/681ad9599202.webp",
+          "assets/hyaku/1fad1b4645e7.webp",
+          "assets/hyaku/f2383c652573.webp",
+          "assets/hyaku/c3233e0ab13a.webp",
+          "assets/hyaku/be71dabeb48d.webp",
+          "assets/hyaku/2d8e04e871bd.webp",
+          "assets/hyaku/2ae7b179a966.webp",
+          "assets/hyaku/af1047494801.webp",
+          "assets/hyaku/e8269a3220f0.webp",
+          "assets/hyaku/09dee4b6913e.webp"
+        ],
+        "page_count": 17,
+        "photos": [
+          {
+            "id": "xf_lukang_old_street_arrival",
+            "src": "assets/hyaku/d0fc71d4137e.webp"
+          },
+          {
+            "id": "ch_tianhou_temple_incense_candid",
+            "src": "assets/hyaku/dc357e06dbce.webp"
+          },
+          {
+            "id": "dy_miancha_stall_menu_candid",
+            "src": "assets/hyaku/7024d2a42657.webp"
+          },
+          {
+            "id": "xf_miancha_ice_selfie",
+            "src": "assets/hyaku/fc168036e556.webp"
+          },
+          {
+            "id": "ch_alu_bento_cloth_scolding",
+            "src": "assets/hyaku/433dc78bc571.webp"
+          },
+          {
+            "id": "qx_red_brick_alley_book_corner",
+            "src": "assets/hyaku/8ea26f623788.webp"
+          },
+          {
+            "id": "qx_oxhead_booklet_cover_anomaly",
+            "src": "assets/hyaku/dcefe2e2d098.webp"
+          },
+          {
+            "id": "qx_booklet_page_melody_anomaly",
+            "src": "assets/hyaku/5454680f652b.webp"
+          },
+          {
+            "id": "xf_booklet_page_chicken_anomaly",
+            "src": "assets/hyaku/4ca7598114cb.webp"
+          },
+          {
+            "id": "qx_shocked_comparing_phones",
+            "src": "assets/hyaku/76c259ee636d.webp"
+          },
+          {
+            "id": "dy_booklet_page_puns_anomaly",
+            "src": "assets/hyaku/4be9599cf20b.webp"
+          },
+          {
+            "id": "ch_alu_staring_at_booklet_anomaly",
+            "src": "assets/hyaku/b0db14bb52e6.webp"
+          },
+          {
+            "id": "xf_lukang_ox_tongue_pastry_cliffhanger",
+            "src": "assets/hyaku/65a4d071d034.webp"
+          }
+        ],
+        "cover": "assets/hyaku/d0fc71d4137e.webp"
       }
     ],
-    "published_count": 16,
-    "total_chapter_count": 57,
+    "published_count": 17,
+    "total_chapter_count": 58,
     "total_story_count": 100
   },
   "gallery": {
