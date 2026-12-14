@@ -4682,7 +4682,7 @@ window.FREQ404_DATA = {
         "summary": "圖書館有一篇缺少結尾的恐怖故事。每位讀者看見的內容都不同，卻都認為下一段將寫出自己最不願承認的事情。",
         "source_motif": "牛頭怪談",
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/d0fc71d4137e.webp",
@@ -4877,9 +4877,104 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/7720e5205b2d.webp"
+          },
+          {
+            "seq": 60,
+            "scene_id": "hyaku-017-ending-01",
+            "story_number": 17,
+            "story_code": "SMH-017",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "承接 017 調查篇同日午後 12:52–14:25 鹿港老街行程，四人在紅磚麵茶冰茶坊吃冰喝冬瓜茶（自然輕觸外地阿姨沒聽過神木鎮的暗線），拿出《牛頭》後發現牛角書影委屈垂落、紙邊浮現撒嬌字跡。阿魯因便當包巾勾到椅角鬆脫而封印暫解，當場毒舌開罵點破真相——牛頭靈根本不是詛咒，只是太寂寞、怕故事講完被塞回角落沒人聊小糗事才一直撕結局。四人與阿魯合寫溫暖搞笑的結局補在『其實牛頭——』後方，小冊子奇蹟癒合吸收文字並恢復正常。眾人隨後逛鹿港天后宮並拍下五人（含阿魯）旅行大合照，等車時秋雪發現神秘事件簿以經典構圖正式解鎖 018《只拍得到缺席者的相機》（左頁 018 條目、書縫乾燥葉子、右頁僅印 019 與復古相機葉影），圓滿結案 017。全程 13 張 100% 寫實手機隨拍（含 3 張異常照與 018／019 背景微伏筆）及 19 張本人貼圖，並保留一閃而過的無關短句（stay_on_topic）。",
+            "time_relation": "緊接前篇 hyaku-017-investigation-01（週六中午 12:46 四人結束柑仔店十元戳戳樂比廢大賽，春花願賭服輸請客買冰冬瓜茶配綠豆糕）。本篇為同日午後 12:52–14:25，四人維持同一套週末出遊便服、帶著脖繫格紋便當包巾的阿魯，先在鹿港紅磚老茶坊喝冰冬瓜茶、吃古早味麵茶冰，親切的麵茶店阿姨閒聊問她們從哪裡來，同樣完全沒聽過『神木鎮／神木高中』，還熱情多舀一匙麵茶請客（輕量觸及外縣市暗線）。吃冰時秋雪想起帆布包裡夾著『其實牛頭——』撕角的《牛頭》小冊子，一攤開卻見牛角書影垂頭喪氣、撕裂邊緣竟浮現顫抖小字『……不要收起來嘛……再多看一頁嘛……』。阿魯湊近嗅聞時不小心把便當包巾勾在木椅角鬆脫，封印暫解，四人當場清清楚楚聽見阿魯毒舌開罵破案：原來這本《牛頭》根本不是恐怖詛咒，裡頭的牛頭只是太寂寞、超愛聽人類聊無傷大雅的小糗事，怕故事講完就會被收進書架陰暗角落再也沒人陪，才總在最後撕掉結局吊胃口！眾人連忙請春花把包巾綁回去後，秋雪提議大家用店裡便條紙合寫一個荒謬又溫暖的結局補在『其實牛頭——』後面。寫下『（完）』的瞬間，小冊子紙頁竟溫柔吸收了她們手寫的溫馨結局，牛角影子化作小巧彎弧散去、恢復成完全普通的舊書。隨後四人漫步至鹿港天后宮參拜並拍下四人與阿魯的大合照，秋雪決定週一把不再孤單的小冊子帶回神木高中圖書館歸位；等轉車空檔，秋雪打開帆布包時發現神秘事件簿悄悄翻開新頁，左頁正式顯現 018《只拍得到缺席者的相機》標題與內容，書縫乾燥葉子向右頁空白處（僅右上角印 019）投出復古相機剪影，圓滿結案 017。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/3349c6dfc5db.webp",
+              "assets/hyaku/23fe81b00fb9.webp",
+              "assets/hyaku/94d5f5bda7cc.webp",
+              "assets/hyaku/92ac0ac9a14f.webp",
+              "assets/hyaku/b4c982d90ccd.webp",
+              "assets/hyaku/1bcadf430ee0.webp",
+              "assets/hyaku/5a4ce8d9a4be.webp",
+              "assets/hyaku/ac0d9ba7b2c9.webp",
+              "assets/hyaku/557e26a5aa57.webp",
+              "assets/hyaku/2d00aacf5d40.webp",
+              "assets/hyaku/1a335bbcd036.webp",
+              "assets/hyaku/39c2f26c4b21.webp",
+              "assets/hyaku/462972d8be19.webp",
+              "assets/hyaku/e34bd347ef1e.webp",
+              "assets/hyaku/3567cc4e86aa.webp",
+              "assets/hyaku/7a87740cad7d.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "xf_winter_melon_tea_miancha_table",
+                "src": "assets/hyaku/1494bb673062.webp"
+              },
+              {
+                "id": "ch_miancha_tasting_candid",
+                "src": "assets/hyaku/2b24e49a80df.webp"
+              },
+              {
+                "id": "qx_booklet_table_sulking_anomaly",
+                "src": "assets/hyaku/52e63985e7dd.webp"
+              },
+              {
+                "id": "dy_alu_scarf_loose_lecture",
+                "src": "assets/hyaku/43945e9aa129.webp"
+              },
+              {
+                "id": "ch_alu_scarf_retied_pout",
+                "src": "assets/hyaku/a3354951e7d4.webp"
+              },
+              {
+                "id": "qx_writing_ending_memo_closeup",
+                "src": "assets/hyaku/62ee596a4f5d.webp"
+              },
+              {
+                "id": "dy_booklet_happy_ending_anomaly",
+                "src": "assets/hyaku/300b1faa776e.webp"
+              },
+              {
+                "id": "xf_booklet_normal_resolved",
+                "src": "assets/hyaku/7b38b1bb09b4.webp"
+              },
+              {
+                "id": "ch_tianhou_temple_plaza_walk",
+                "src": "assets/hyaku/d725f037daa8.webp"
+              },
+              {
+                "id": "qx_booklet_peaceful_keep",
+                "src": "assets/hyaku/b0517d61a3ba.webp"
+              },
+              {
+                "id": "xf_four_girls_alu_tianhou_group_selfie",
+                "src": "assets/hyaku/c406910780a0.webp"
+              },
+              {
+                "id": "dy_lukang_bus_stop_waiting",
+                "src": "assets/hyaku/5f111a90eaa6.webp"
+              },
+              {
+                "id": "qx_casebook_018_unlock_anomaly",
+                "src": "assets/hyaku/3d2480e7c522.webp"
+              }
+            ],
+            "cover": "assets/hyaku/1494bb673062.webp"
           }
         ],
-        "total_pages": 33
+        "total_pages": 49
       },
       {
         "number": 18,
@@ -4890,8 +4985,8 @@ window.FREQ404_DATA = {
         "summary": "攝影社找到一台舊相機，拍攝班級合照時，在場的人全部消失。照片只留下當天缺席的學生，而且他們正坐在同一間教室裡。",
         "source_motif": null,
         "timeline": "過去→現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -10131,10 +10226,105 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/7720e5205b2d.webp"
+      },
+      {
+        "seq": 60,
+        "scene_id": "hyaku-017-ending-01",
+        "story_number": 17,
+        "story_code": "SMH-017",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "承接 017 調查篇同日午後 12:52–14:25 鹿港老街行程，四人在紅磚麵茶冰茶坊吃冰喝冬瓜茶（自然輕觸外地阿姨沒聽過神木鎮的暗線），拿出《牛頭》後發現牛角書影委屈垂落、紙邊浮現撒嬌字跡。阿魯因便當包巾勾到椅角鬆脫而封印暫解，當場毒舌開罵點破真相——牛頭靈根本不是詛咒，只是太寂寞、怕故事講完被塞回角落沒人聊小糗事才一直撕結局。四人與阿魯合寫溫暖搞笑的結局補在『其實牛頭——』後方，小冊子奇蹟癒合吸收文字並恢復正常。眾人隨後逛鹿港天后宮並拍下五人（含阿魯）旅行大合照，等車時秋雪發現神秘事件簿以經典構圖正式解鎖 018《只拍得到缺席者的相機》（左頁 018 條目、書縫乾燥葉子、右頁僅印 019 與復古相機葉影），圓滿結案 017。全程 13 張 100% 寫實手機隨拍（含 3 張異常照與 018／019 背景微伏筆）及 19 張本人貼圖，並保留一閃而過的無關短句（stay_on_topic）。",
+        "time_relation": "緊接前篇 hyaku-017-investigation-01（週六中午 12:46 四人結束柑仔店十元戳戳樂比廢大賽，春花願賭服輸請客買冰冬瓜茶配綠豆糕）。本篇為同日午後 12:52–14:25，四人維持同一套週末出遊便服、帶著脖繫格紋便當包巾的阿魯，先在鹿港紅磚老茶坊喝冰冬瓜茶、吃古早味麵茶冰，親切的麵茶店阿姨閒聊問她們從哪裡來，同樣完全沒聽過『神木鎮／神木高中』，還熱情多舀一匙麵茶請客（輕量觸及外縣市暗線）。吃冰時秋雪想起帆布包裡夾著『其實牛頭——』撕角的《牛頭》小冊子，一攤開卻見牛角書影垂頭喪氣、撕裂邊緣竟浮現顫抖小字『……不要收起來嘛……再多看一頁嘛……』。阿魯湊近嗅聞時不小心把便當包巾勾在木椅角鬆脫，封印暫解，四人當場清清楚楚聽見阿魯毒舌開罵破案：原來這本《牛頭》根本不是恐怖詛咒，裡頭的牛頭只是太寂寞、超愛聽人類聊無傷大雅的小糗事，怕故事講完就會被收進書架陰暗角落再也沒人陪，才總在最後撕掉結局吊胃口！眾人連忙請春花把包巾綁回去後，秋雪提議大家用店裡便條紙合寫一個荒謬又溫暖的結局補在『其實牛頭——』後面。寫下『（完）』的瞬間，小冊子紙頁竟溫柔吸收了她們手寫的溫馨結局，牛角影子化作小巧彎弧散去、恢復成完全普通的舊書。隨後四人漫步至鹿港天后宮參拜並拍下四人與阿魯的大合照，秋雪決定週一把不再孤單的小冊子帶回神木高中圖書館歸位；等轉車空檔，秋雪打開帆布包時發現神秘事件簿悄悄翻開新頁，左頁正式顯現 018《只拍得到缺席者的相機》標題與內容，書縫乾燥葉子向右頁空白處（僅右上角印 019）投出復古相機剪影，圓滿結案 017。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/3349c6dfc5db.webp",
+          "assets/hyaku/23fe81b00fb9.webp",
+          "assets/hyaku/94d5f5bda7cc.webp",
+          "assets/hyaku/92ac0ac9a14f.webp",
+          "assets/hyaku/b4c982d90ccd.webp",
+          "assets/hyaku/1bcadf430ee0.webp",
+          "assets/hyaku/5a4ce8d9a4be.webp",
+          "assets/hyaku/ac0d9ba7b2c9.webp",
+          "assets/hyaku/557e26a5aa57.webp",
+          "assets/hyaku/2d00aacf5d40.webp",
+          "assets/hyaku/1a335bbcd036.webp",
+          "assets/hyaku/39c2f26c4b21.webp",
+          "assets/hyaku/462972d8be19.webp",
+          "assets/hyaku/e34bd347ef1e.webp",
+          "assets/hyaku/3567cc4e86aa.webp",
+          "assets/hyaku/7a87740cad7d.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "xf_winter_melon_tea_miancha_table",
+            "src": "assets/hyaku/1494bb673062.webp"
+          },
+          {
+            "id": "ch_miancha_tasting_candid",
+            "src": "assets/hyaku/2b24e49a80df.webp"
+          },
+          {
+            "id": "qx_booklet_table_sulking_anomaly",
+            "src": "assets/hyaku/52e63985e7dd.webp"
+          },
+          {
+            "id": "dy_alu_scarf_loose_lecture",
+            "src": "assets/hyaku/43945e9aa129.webp"
+          },
+          {
+            "id": "ch_alu_scarf_retied_pout",
+            "src": "assets/hyaku/a3354951e7d4.webp"
+          },
+          {
+            "id": "qx_writing_ending_memo_closeup",
+            "src": "assets/hyaku/62ee596a4f5d.webp"
+          },
+          {
+            "id": "dy_booklet_happy_ending_anomaly",
+            "src": "assets/hyaku/300b1faa776e.webp"
+          },
+          {
+            "id": "xf_booklet_normal_resolved",
+            "src": "assets/hyaku/7b38b1bb09b4.webp"
+          },
+          {
+            "id": "ch_tianhou_temple_plaza_walk",
+            "src": "assets/hyaku/d725f037daa8.webp"
+          },
+          {
+            "id": "qx_booklet_peaceful_keep",
+            "src": "assets/hyaku/b0517d61a3ba.webp"
+          },
+          {
+            "id": "xf_four_girls_alu_tianhou_group_selfie",
+            "src": "assets/hyaku/c406910780a0.webp"
+          },
+          {
+            "id": "dy_lukang_bus_stop_waiting",
+            "src": "assets/hyaku/5f111a90eaa6.webp"
+          },
+          {
+            "id": "qx_casebook_018_unlock_anomaly",
+            "src": "assets/hyaku/3d2480e7c522.webp"
+          }
+        ],
+        "cover": "assets/hyaku/1494bb673062.webp"
       }
     ],
     "published_count": 17,
-    "total_chapter_count": 59,
+    "total_chapter_count": 60,
     "total_story_count": 100
   },
   "gallery": {
