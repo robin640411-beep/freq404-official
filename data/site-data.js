@@ -4782,9 +4782,104 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/d0fc71d4137e.webp"
+          },
+          {
+            "seq": 59,
+            "scene_id": "hyaku-017-investigation-01",
+            "story_number": 17,
+            "story_code": "SMH-017",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "承接 017 發現篇（週六 11:32–12:46 彰化鹿港老街同日便服行程、阿魯繫便當包巾同行），四人買完肉包與新襪子後於摸乳巷實測《牛頭》雙機同拍與阿魯閱讀實驗，發現書頁能同時分人改寫糗事、連阿魯都被爆照鏡子確認屁股最圓；接著於桂花巷藝術村發現封底新浮現的『鹿港・舊書攤』線索，循線拜訪紅磚巷弄老二手書店，自然觸及外地人無人知曉神木鎮／神木高中的輕量暗線，並在拉長的牛角書影指引下於『地方奇談剪報』中找到吻合撕痕卻仍斷在『其實牛頭——』的半張撕角紙片。尾段由夏風在隔壁復古柑仔店發起的『十元戳戳樂比廢大賽』完全接管群聊（side_thread_takeover），一路歪樓到拿兩公分迷你梳替阿魯梳毛收尾。全篇含 13 張 100% 寫實生活照（5 張含可見異常、2 張背景微埋 018／019 伏筆）、20 張本人貼圖與 93 則訊息，事件尚未解決且不解鎖 018。",
+            "time_relation": "緊接前篇 hyaku-017-discovery-01（週六上午 11:27 四人收好蓋有『神木高中圖書館 館藏』紫印的殘缺《牛頭》小冊子，正要去巷口買鹿港肉包、幫夏風買新襪子並逛摸乳巷）。本篇為同日 11:32–12:46，四人維持同一套週末出遊便服、帶著脖繫格紋便當包巾的阿魯，先買了熱騰騰鹿港肉包與夏風的浮誇新襪子後走進『摸乳巷』，順手對《牛頭》做雙手機同拍實驗與『讓阿魯當讀者』實驗，驚見兩支手機竟在同一秒拍出截然不同的糗事，連阿魯都被小冊子爆出『對鏡子確認自己屁股最圓』而氣到瘋狂說教（由春花笑咪咪翻譯）。隨後四人漫步至『桂花巷藝術村』納涼，秋雪對著陽光檢視撕裂處時，意外在封底內側發現原本沒有的新線索——褪色『鹿港・舊書攤』小章與鉛筆字『缺頁遺落於舊書堆』。眾人循線找到紅磚巷弄裡的老二手書店，親切的老闆端詳『神木高中圖書館』紫印卻完全沒聽過神木鎮或神木高中，還笑著猜是不是阿里山或溪頭（外縣市暗線自然輕觸）；更妙的是，小冊子在檯燈下投出的牛角書影竟拉長指向一疊『地方奇談剪報』，秋雪果然在裡面翻出與撕裂處吻合的半張泛黃撕角紙片（印著『其實牛頭——』，仍缺最末結尾）。正當四人走出舊書店要討論下一步時，夏風被隔壁復古柑仔店的『十元戳戳樂』徹底吸走注意力，無關支線『比誰抽到最廢古早味小玩具大賽』迅速引起全員接話並完全接管群聊（side_thread_takeover），一路歪樓到用兩公分迷你塑膠梳幫阿魯梳毛收尾，原事件尚未解決。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/84493edfee1c.webp",
+              "assets/hyaku/d86a56c01424.webp",
+              "assets/hyaku/48e2e7b515d0.webp",
+              "assets/hyaku/3b23fe5454be.webp",
+              "assets/hyaku/b5c10200387b.webp",
+              "assets/hyaku/21d08af7be36.webp",
+              "assets/hyaku/7b379c3b2b2f.webp",
+              "assets/hyaku/659f6acd3800.webp",
+              "assets/hyaku/5afba3a46c50.webp",
+              "assets/hyaku/d87e7d4c5f8b.webp",
+              "assets/hyaku/cfbcef2ca2a3.webp",
+              "assets/hyaku/0f1c84cae2ab.webp",
+              "assets/hyaku/1de8f693d1b4.webp",
+              "assets/hyaku/877c769cc3f8.webp",
+              "assets/hyaku/879e4ab7c5b1.webp",
+              "assets/hyaku/01f498526f5a.webp"
+            ],
+            "page_count": 16,
+            "photos": [
+              {
+                "id": "xf_lukang_pork_bun_and_socks",
+                "src": "assets/hyaku/7720e5205b2d.webp"
+              },
+              {
+                "id": "ch_moru_lane_narrow_walk",
+                "src": "assets/hyaku/717af32e7262.webp"
+              },
+              {
+                "id": "dy_dual_phone_test_anomaly",
+                "src": "assets/hyaku/ae1a6695ba4d.webp"
+              },
+              {
+                "id": "ch_alu_page_beauty_contest_anomaly",
+                "src": "assets/hyaku/95e1809c4375.webp"
+              },
+              {
+                "id": "qx_osmanthus_alley_village_stroll",
+                "src": "assets/hyaku/33cba7dcfc2a.webp"
+              },
+              {
+                "id": "qx_booklet_tear_clue_closeup_anomaly",
+                "src": "assets/hyaku/e76719720264.webp"
+              },
+              {
+                "id": "xf_old_bookstore_entrance",
+                "src": "assets/hyaku/0141ebb2c762.webp"
+              },
+              {
+                "id": "ch_bookstore_owner_stamp_chat",
+                "src": "assets/hyaku/9fa0c068be64.webp"
+              },
+              {
+                "id": "dy_bookstore_horn_shadow_anomaly",
+                "src": "assets/hyaku/6fee8b37aab4.webp"
+              },
+              {
+                "id": "qx_torn_page_corner_clue_anomaly",
+                "src": "assets/hyaku/e45d8f45e92e.webp"
+              },
+              {
+                "id": "xf_retro_candy_shop_poke_box",
+                "src": "assets/hyaku/fc2c4c92aaba.webp"
+              },
+              {
+                "id": "dy_poke_box_tiny_dino_deadpan",
+                "src": "assets/hyaku/4ccbdb56b379.webp"
+              },
+              {
+                "id": "ch_alu_tiny_comb_finale",
+                "src": "assets/hyaku/bf3852736ae9.webp"
+              }
+            ],
+            "cover": "assets/hyaku/7720e5205b2d.webp"
           }
         ],
-        "total_pages": 17
+        "total_pages": 33
       },
       {
         "number": 18,
@@ -9941,10 +10036,105 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/d0fc71d4137e.webp"
+      },
+      {
+        "seq": 59,
+        "scene_id": "hyaku-017-investigation-01",
+        "story_number": 17,
+        "story_code": "SMH-017",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "承接 017 發現篇（週六 11:32–12:46 彰化鹿港老街同日便服行程、阿魯繫便當包巾同行），四人買完肉包與新襪子後於摸乳巷實測《牛頭》雙機同拍與阿魯閱讀實驗，發現書頁能同時分人改寫糗事、連阿魯都被爆照鏡子確認屁股最圓；接著於桂花巷藝術村發現封底新浮現的『鹿港・舊書攤』線索，循線拜訪紅磚巷弄老二手書店，自然觸及外地人無人知曉神木鎮／神木高中的輕量暗線，並在拉長的牛角書影指引下於『地方奇談剪報』中找到吻合撕痕卻仍斷在『其實牛頭——』的半張撕角紙片。尾段由夏風在隔壁復古柑仔店發起的『十元戳戳樂比廢大賽』完全接管群聊（side_thread_takeover），一路歪樓到拿兩公分迷你梳替阿魯梳毛收尾。全篇含 13 張 100% 寫實生活照（5 張含可見異常、2 張背景微埋 018／019 伏筆）、20 張本人貼圖與 93 則訊息，事件尚未解決且不解鎖 018。",
+        "time_relation": "緊接前篇 hyaku-017-discovery-01（週六上午 11:27 四人收好蓋有『神木高中圖書館 館藏』紫印的殘缺《牛頭》小冊子，正要去巷口買鹿港肉包、幫夏風買新襪子並逛摸乳巷）。本篇為同日 11:32–12:46，四人維持同一套週末出遊便服、帶著脖繫格紋便當包巾的阿魯，先買了熱騰騰鹿港肉包與夏風的浮誇新襪子後走進『摸乳巷』，順手對《牛頭》做雙手機同拍實驗與『讓阿魯當讀者』實驗，驚見兩支手機竟在同一秒拍出截然不同的糗事，連阿魯都被小冊子爆出『對鏡子確認自己屁股最圓』而氣到瘋狂說教（由春花笑咪咪翻譯）。隨後四人漫步至『桂花巷藝術村』納涼，秋雪對著陽光檢視撕裂處時，意外在封底內側發現原本沒有的新線索——褪色『鹿港・舊書攤』小章與鉛筆字『缺頁遺落於舊書堆』。眾人循線找到紅磚巷弄裡的老二手書店，親切的老闆端詳『神木高中圖書館』紫印卻完全沒聽過神木鎮或神木高中，還笑著猜是不是阿里山或溪頭（外縣市暗線自然輕觸）；更妙的是，小冊子在檯燈下投出的牛角書影竟拉長指向一疊『地方奇談剪報』，秋雪果然在裡面翻出與撕裂處吻合的半張泛黃撕角紙片（印著『其實牛頭——』，仍缺最末結尾）。正當四人走出舊書店要討論下一步時，夏風被隔壁復古柑仔店的『十元戳戳樂』徹底吸走注意力，無關支線『比誰抽到最廢古早味小玩具大賽』迅速引起全員接話並完全接管群聊（side_thread_takeover），一路歪樓到用兩公分迷你塑膠梳幫阿魯梳毛收尾，原事件尚未解決。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/84493edfee1c.webp",
+          "assets/hyaku/d86a56c01424.webp",
+          "assets/hyaku/48e2e7b515d0.webp",
+          "assets/hyaku/3b23fe5454be.webp",
+          "assets/hyaku/b5c10200387b.webp",
+          "assets/hyaku/21d08af7be36.webp",
+          "assets/hyaku/7b379c3b2b2f.webp",
+          "assets/hyaku/659f6acd3800.webp",
+          "assets/hyaku/5afba3a46c50.webp",
+          "assets/hyaku/d87e7d4c5f8b.webp",
+          "assets/hyaku/cfbcef2ca2a3.webp",
+          "assets/hyaku/0f1c84cae2ab.webp",
+          "assets/hyaku/1de8f693d1b4.webp",
+          "assets/hyaku/877c769cc3f8.webp",
+          "assets/hyaku/879e4ab7c5b1.webp",
+          "assets/hyaku/01f498526f5a.webp"
+        ],
+        "page_count": 16,
+        "photos": [
+          {
+            "id": "xf_lukang_pork_bun_and_socks",
+            "src": "assets/hyaku/7720e5205b2d.webp"
+          },
+          {
+            "id": "ch_moru_lane_narrow_walk",
+            "src": "assets/hyaku/717af32e7262.webp"
+          },
+          {
+            "id": "dy_dual_phone_test_anomaly",
+            "src": "assets/hyaku/ae1a6695ba4d.webp"
+          },
+          {
+            "id": "ch_alu_page_beauty_contest_anomaly",
+            "src": "assets/hyaku/95e1809c4375.webp"
+          },
+          {
+            "id": "qx_osmanthus_alley_village_stroll",
+            "src": "assets/hyaku/33cba7dcfc2a.webp"
+          },
+          {
+            "id": "qx_booklet_tear_clue_closeup_anomaly",
+            "src": "assets/hyaku/e76719720264.webp"
+          },
+          {
+            "id": "xf_old_bookstore_entrance",
+            "src": "assets/hyaku/0141ebb2c762.webp"
+          },
+          {
+            "id": "ch_bookstore_owner_stamp_chat",
+            "src": "assets/hyaku/9fa0c068be64.webp"
+          },
+          {
+            "id": "dy_bookstore_horn_shadow_anomaly",
+            "src": "assets/hyaku/6fee8b37aab4.webp"
+          },
+          {
+            "id": "qx_torn_page_corner_clue_anomaly",
+            "src": "assets/hyaku/e45d8f45e92e.webp"
+          },
+          {
+            "id": "xf_retro_candy_shop_poke_box",
+            "src": "assets/hyaku/fc2c4c92aaba.webp"
+          },
+          {
+            "id": "dy_poke_box_tiny_dino_deadpan",
+            "src": "assets/hyaku/4ccbdb56b379.webp"
+          },
+          {
+            "id": "ch_alu_tiny_comb_finale",
+            "src": "assets/hyaku/bf3852736ae9.webp"
+          }
+        ],
+        "cover": "assets/hyaku/7720e5205b2d.webp"
       }
     ],
     "published_count": 17,
-    "total_chapter_count": 58,
+    "total_chapter_count": 59,
     "total_story_count": 100
   },
   "gallery": {
