@@ -4985,12 +4985,107 @@ window.FREQ404_DATA = {
         "summary": "攝影社找到一台舊相機，拍攝班級合照時，在場的人全部消失。照片只留下當天缺席的學生，而且他們正坐在同一間教室裡。",
         "source_motif": null,
         "timeline": "過去→現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/9bd85e1a4019.webp",
+        "chapters": [
+          {
+            "seq": 61,
+            "scene_id": "hyaku-018-discovery-01",
+            "story_number": 18,
+            "story_code": "SMH-018",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "SMH-018《只拍得到缺席者的相機》發現篇第一段（Lv.4）：週日下午四人換穿便服帶著阿魯與便攜不插電樂器在神木車站舊月台廣場聚會，春花拿出向攝影社同學借來的古董 35mm 底片相機試拍，意外觸發特殊相機畫風干擾（復古底片雙重曝光相片風），拍出在場成員消失、改由缺席買紅豆餅的夏風與陌生缺席學生現身教室的奇妙異常照；老相機更在沒裝底片與無人按快門下自行閃光過片並捲起突發怪風（Lv.4 物理干擾初現），阿魯立刻挺身擋在前方低吼警告。收起相機後，夏風咬到阿伯誤裝的菜脯米紅豆餅引發全群紅豆餅盲盒大戰（side_thread_takeover），徹底忘記老相機並開開心心約去買珍珠鮮奶收尾。共規劃 13 張生活照（10 張寫實隨拍含 019/020 背景微伏筆＋3 張復古底片雙重曝光異常照）與 19 張高頻本人貼圖。",
+            "time_relation": "承接前篇 hyaku-017-ending-01（週六午後四人在彰化鹿港解決 017《不能講完的牛頭故事》並於候車亭見證事件簿解鎖 018《只拍得到缺席者的相機》，隨後搭車返回神木鎮）。本篇為隔天週日下午 15:05–16:08，四人換穿全新的週末假日便服、帶著脖繫格紋便當包巾的阿魯，相約在神木車站前廣場／舊月台廣場吹風聊天，順便帶了便攜不插電樂器（秋雪木吉他、夏風木箱鼓），冬月也順手把昨天答應的備用耳機矽膠套拿給秋雪。春花拿出剛從攝影社熟識同學那裡借來研究的一台古董銀黑 35mm 機械底片相機——聽說上週攝影社拍班級合照時，在場全班都沒入鏡，照片卻只留下當天請假缺席的學生坐在教室裡。四人好奇在舊月台試拍，沒想到老相機快門一響竟連帶干擾了手機相機，讓異常照片直接變成充滿溫潤顆粒與橘紅漏光的「35mm 復古底片雙重曝光相片風」：原本在場的人全部消失，畫面反而疊映出剛去買紅豆餅而缺席的夏風趴在教室睡覺、以及空教室裡的陌生缺席學生剪影！更驚人的是老相機在未裝底片且無人按快門下竟自行過片閃光、捲起一陣失控怪風吹散落葉（Lv.4 物理干擾初現），阿魯立刻警戒護在眾人前方低吼警告。春花把老相機收進帆布袋後，夏風突然咬到站前攤子誤拿的「菜脯米紅豆餅」，引發全群對神木車站紅豆餅隱藏口味與甜鹹派大戰的熱烈歪樓（side_thread_takeover），把發燙的老相機徹底晾在一旁，一路聊著去買珍珠鮮奶配餅收尾。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/d05d87c6c764.webp",
+              "assets/hyaku/1e8ef88cfcbf.webp",
+              "assets/hyaku/1e49514a8d41.webp",
+              "assets/hyaku/d0b6ba5e0828.webp",
+              "assets/hyaku/e5483eeca8a2.webp",
+              "assets/hyaku/ab04a67b38d6.webp",
+              "assets/hyaku/24ddd244902e.webp",
+              "assets/hyaku/e2648fd43515.webp",
+              "assets/hyaku/61caab224183.webp",
+              "assets/hyaku/c792c8483517.webp",
+              "assets/hyaku/0b5657696925.webp",
+              "assets/hyaku/2e7b44a6f71e.webp",
+              "assets/hyaku/e84eb809eba2.webp",
+              "assets/hyaku/1121b31ca0bd.webp",
+              "assets/hyaku/29fb80348b22.webp"
+            ],
+            "page_count": 15,
+            "photos": [
+              {
+                "id": "xf_station_plaza_arrival",
+                "src": "assets/hyaku/9bd85e1a4019.webp"
+              },
+              {
+                "id": "qx_earbud_tip_handover",
+                "src": "assets/hyaku/39bdcb8511fd.webp"
+              },
+              {
+                "id": "ch_vintage_camera_closeup",
+                "src": "assets/hyaku/cd2e67860995.webp"
+              },
+              {
+                "id": "dy_ch_xf_camera_inspect",
+                "src": "assets/hyaku/7689df3d6f3c.webp"
+              },
+              {
+                "id": "ch_anomaly_double_exposure_bench",
+                "src": "assets/hyaku/d14666a746df.webp"
+              },
+              {
+                "id": "xf_shocked_selfie_wheel_pie",
+                "src": "assets/hyaku/7d01d2de68dd.webp"
+              },
+              {
+                "id": "qx_camera_film_counter_closeup",
+                "src": "assets/hyaku/990a517ebf77.webp"
+              },
+              {
+                "id": "ch_anomaly_four_girls_vanished_classroom",
+                "src": "assets/hyaku/cbc79d4873ef.webp"
+              },
+              {
+                "id": "dy_anomaly_wind_lens_reflection",
+                "src": "assets/hyaku/f492a9553766.webp"
+              },
+              {
+                "id": "qx_alu_guard_glare",
+                "src": "assets/hyaku/e8d8412787c0.webp"
+              },
+              {
+                "id": "xf_radish_wheel_pie_bite",
+                "src": "assets/hyaku/623d625ffe3b.webp"
+              },
+              {
+                "id": "qx_taro_pearl_wheel_pie",
+                "src": "assets/hyaku/7efa8503e9cf.webp"
+              },
+              {
+                "id": "ch_alu_begging_wheel_pie_group",
+                "src": "assets/hyaku/58df98ed4098.webp"
+              }
+            ],
+            "cover": "assets/hyaku/9bd85e1a4019.webp"
+          }
+        ],
+        "total_pages": 15
       },
       {
         "number": 19,
@@ -10321,10 +10416,104 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/1494bb673062.webp"
+      },
+      {
+        "seq": 61,
+        "scene_id": "hyaku-018-discovery-01",
+        "story_number": 18,
+        "story_code": "SMH-018",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "SMH-018《只拍得到缺席者的相機》發現篇第一段（Lv.4）：週日下午四人換穿便服帶著阿魯與便攜不插電樂器在神木車站舊月台廣場聚會，春花拿出向攝影社同學借來的古董 35mm 底片相機試拍，意外觸發特殊相機畫風干擾（復古底片雙重曝光相片風），拍出在場成員消失、改由缺席買紅豆餅的夏風與陌生缺席學生現身教室的奇妙異常照；老相機更在沒裝底片與無人按快門下自行閃光過片並捲起突發怪風（Lv.4 物理干擾初現），阿魯立刻挺身擋在前方低吼警告。收起相機後，夏風咬到阿伯誤裝的菜脯米紅豆餅引發全群紅豆餅盲盒大戰（side_thread_takeover），徹底忘記老相機並開開心心約去買珍珠鮮奶收尾。共規劃 13 張生活照（10 張寫實隨拍含 019/020 背景微伏筆＋3 張復古底片雙重曝光異常照）與 19 張高頻本人貼圖。",
+        "time_relation": "承接前篇 hyaku-017-ending-01（週六午後四人在彰化鹿港解決 017《不能講完的牛頭故事》並於候車亭見證事件簿解鎖 018《只拍得到缺席者的相機》，隨後搭車返回神木鎮）。本篇為隔天週日下午 15:05–16:08，四人換穿全新的週末假日便服、帶著脖繫格紋便當包巾的阿魯，相約在神木車站前廣場／舊月台廣場吹風聊天，順便帶了便攜不插電樂器（秋雪木吉他、夏風木箱鼓），冬月也順手把昨天答應的備用耳機矽膠套拿給秋雪。春花拿出剛從攝影社熟識同學那裡借來研究的一台古董銀黑 35mm 機械底片相機——聽說上週攝影社拍班級合照時，在場全班都沒入鏡，照片卻只留下當天請假缺席的學生坐在教室裡。四人好奇在舊月台試拍，沒想到老相機快門一響竟連帶干擾了手機相機，讓異常照片直接變成充滿溫潤顆粒與橘紅漏光的「35mm 復古底片雙重曝光相片風」：原本在場的人全部消失，畫面反而疊映出剛去買紅豆餅而缺席的夏風趴在教室睡覺、以及空教室裡的陌生缺席學生剪影！更驚人的是老相機在未裝底片且無人按快門下竟自行過片閃光、捲起一陣失控怪風吹散落葉（Lv.4 物理干擾初現），阿魯立刻警戒護在眾人前方低吼警告。春花把老相機收進帆布袋後，夏風突然咬到站前攤子誤拿的「菜脯米紅豆餅」，引發全群對神木車站紅豆餅隱藏口味與甜鹹派大戰的熱烈歪樓（side_thread_takeover），把發燙的老相機徹底晾在一旁，一路聊著去買珍珠鮮奶配餅收尾。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/d05d87c6c764.webp",
+          "assets/hyaku/1e8ef88cfcbf.webp",
+          "assets/hyaku/1e49514a8d41.webp",
+          "assets/hyaku/d0b6ba5e0828.webp",
+          "assets/hyaku/e5483eeca8a2.webp",
+          "assets/hyaku/ab04a67b38d6.webp",
+          "assets/hyaku/24ddd244902e.webp",
+          "assets/hyaku/e2648fd43515.webp",
+          "assets/hyaku/61caab224183.webp",
+          "assets/hyaku/c792c8483517.webp",
+          "assets/hyaku/0b5657696925.webp",
+          "assets/hyaku/2e7b44a6f71e.webp",
+          "assets/hyaku/e84eb809eba2.webp",
+          "assets/hyaku/1121b31ca0bd.webp",
+          "assets/hyaku/29fb80348b22.webp"
+        ],
+        "page_count": 15,
+        "photos": [
+          {
+            "id": "xf_station_plaza_arrival",
+            "src": "assets/hyaku/9bd85e1a4019.webp"
+          },
+          {
+            "id": "qx_earbud_tip_handover",
+            "src": "assets/hyaku/39bdcb8511fd.webp"
+          },
+          {
+            "id": "ch_vintage_camera_closeup",
+            "src": "assets/hyaku/cd2e67860995.webp"
+          },
+          {
+            "id": "dy_ch_xf_camera_inspect",
+            "src": "assets/hyaku/7689df3d6f3c.webp"
+          },
+          {
+            "id": "ch_anomaly_double_exposure_bench",
+            "src": "assets/hyaku/d14666a746df.webp"
+          },
+          {
+            "id": "xf_shocked_selfie_wheel_pie",
+            "src": "assets/hyaku/7d01d2de68dd.webp"
+          },
+          {
+            "id": "qx_camera_film_counter_closeup",
+            "src": "assets/hyaku/990a517ebf77.webp"
+          },
+          {
+            "id": "ch_anomaly_four_girls_vanished_classroom",
+            "src": "assets/hyaku/cbc79d4873ef.webp"
+          },
+          {
+            "id": "dy_anomaly_wind_lens_reflection",
+            "src": "assets/hyaku/f492a9553766.webp"
+          },
+          {
+            "id": "qx_alu_guard_glare",
+            "src": "assets/hyaku/e8d8412787c0.webp"
+          },
+          {
+            "id": "xf_radish_wheel_pie_bite",
+            "src": "assets/hyaku/623d625ffe3b.webp"
+          },
+          {
+            "id": "qx_taro_pearl_wheel_pie",
+            "src": "assets/hyaku/7efa8503e9cf.webp"
+          },
+          {
+            "id": "ch_alu_begging_wheel_pie_group",
+            "src": "assets/hyaku/58df98ed4098.webp"
+          }
+        ],
+        "cover": "assets/hyaku/9bd85e1a4019.webp"
       }
     ],
-    "published_count": 17,
-    "total_chapter_count": 60,
+    "published_count": 18,
+    "total_chapter_count": 61,
     "total_story_count": 100
   },
   "gallery": {
