@@ -5083,9 +5083,97 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/9bd85e1a4019.webp"
+          },
+          {
+            "seq": 62,
+            "scene_id": "hyaku-018-investigation-01",
+            "story_number": 18,
+            "story_code": "SMH-018",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "SMH-018《只拍得到缺席者的相機》調查篇初稿完成：承接發現篇週日午後便服穿搭與阿魯同行，四人買完珍珠鮮奶後在「光影老相館」騎樓發現老相機背蓋內的『神木高二乙・補拍缺席組』手寫紙條與櫥窗舊合照的兩個缺席空位；經柱子後實驗（穿插冬月斷髮圈與烤地瓜日常副本）及夕陽舊月台空椅測試，拍出坐滿歷屆缺席學生並舉牌『只差最後一張合照』的 35mm 復古底片雙重曝光異常照。隨後老相機失控連拍捲起 Lv.4 向內吸力旋風，阿魯急著催促春花解開便當包巾準備護短擋災，停在銜接結局篇的高潮懸念。全篇規劃 12 張生活照（9 張寫實隨拍含 019/020 背景微伏筆＋3 張復古底片雙重曝光異常照）、78 則短對話與 16 張本人貼圖，事件尚未解決，不解鎖 019。",
+            "time_relation": "承接前篇 hyaku-018-discovery-01（週日下午 15:05–16:09 四人與阿魯在神木車站舊月台遭遇古董 35mm 底片相機異常並因紅豆餅口味歪樓，隨後去對面買珍珠鮮奶）。本篇為同日週日傍晚 16:18–17:15，四人維持完全相同的週末便服穿搭、手拿珍珠鮮奶並帶著阿魯，在神木車站前老街「光影老相館」騎樓與神木車站舊月台展開進一步測試與調查。春花包包裡沒裝底片的老相機自行過片跳到 01，眾人在底片室背蓋內側發現泛黃手寫小紙條『神木高二乙・補拍缺席組（車站前老相館沖洗）』，接著在老相館櫥窗驚見一張右後方留有兩個缺席空位的舊班級合照！她們先讓夏風躲在紅磚柱後當『缺席者』做控制實驗，拍出雙重曝光教室裡夏風與兩名陌生缺席學生同框的 35mm 復古異常照；期間穿插冬月髮圈斷掉與巷口炭火烤地瓜香味的短暫日常副本（brief_interruption）。隨後四人回到夕陽染紅的舊月台對著『完全沒人的空長椅』按下快門，異常照竟一口氣浮現整間坐滿歷屆缺席學生的教室，兩名缺席學生高舉『只差最後一張合照』小黑板！緊接著老相機失控連拍捲起強烈向內吸力旋風（Lv.4 物理干擾升級），阿魯立刻衝上前咬扒脖子上的格紋便當包巾催促春花解開封印，故事停在春花伸手準備解開便當包巾、阿魯即將大顯身手護短擋災的高潮懸念。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/dac859030781.webp",
+              "assets/hyaku/31e4b9c8776a.webp",
+              "assets/hyaku/189e6dcd69de.webp",
+              "assets/hyaku/aa81b6058a15.webp",
+              "assets/hyaku/5c1c7d6bbf9d.webp",
+              "assets/hyaku/0c43cf66e7b9.webp",
+              "assets/hyaku/027ff3b74f02.webp",
+              "assets/hyaku/3d371c51ae2e.webp",
+              "assets/hyaku/8b3615fe1fa6.webp",
+              "assets/hyaku/80ad22ef2385.webp",
+              "assets/hyaku/e6cce221494c.webp",
+              "assets/hyaku/1a294ad87f7e.webp",
+              "assets/hyaku/583dfc39a36d.webp"
+            ],
+            "page_count": 13,
+            "photos": [
+              {
+                "id": "xf_boba_milk_toast",
+                "src": "assets/hyaku/49cc57d8b00f.webp"
+              },
+              {
+                "id": "qx_camera_back_serial_clue",
+                "src": "assets/hyaku/91dca509085e.webp"
+              },
+              {
+                "id": "ch_old_photo_studio_window",
+                "src": "assets/hyaku/3ac452036338.webp"
+              },
+              {
+                "id": "dy_window_old_class_photo_closeup",
+                "src": "assets/hyaku/3e141a2054ef.webp"
+              },
+              {
+                "id": "ch_anomaly_pillar_test_double_exposure",
+                "src": "assets/hyaku/ddcb68a678ed.webp"
+              },
+              {
+                "id": "xf_hiding_pillar_reaction_selfie",
+                "src": "assets/hyaku/7d8e0efbb4ef.webp"
+              },
+              {
+                "id": "qx_dy_broken_hairtie_candid",
+                "src": "assets/hyaku/8883782ce276.webp"
+              },
+              {
+                "id": "dy_platform_sunset_wide",
+                "src": "assets/hyaku/df46697e52e1.webp"
+              },
+              {
+                "id": "qx_anomaly_empty_platform_full_classroom",
+                "src": "assets/hyaku/9ff17f247f93.webp"
+              },
+              {
+                "id": "ch_qx_dy_xf_shocked_group",
+                "src": "assets/hyaku/b2d06d8557eb.webp"
+              },
+              {
+                "id": "xf_anomaly_runaway_shutter_vortex",
+                "src": "assets/hyaku/8deb5c72779d.webp"
+              },
+              {
+                "id": "qx_alu_biting_bento_cloth_cliffhanger",
+                "src": "assets/hyaku/598465e7d48d.webp"
+              }
+            ],
+            "cover": "assets/hyaku/49cc57d8b00f.webp"
           }
         ],
-        "total_pages": 15
+        "total_pages": 28
       },
       {
         "number": 19,
@@ -10510,10 +10598,98 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/9bd85e1a4019.webp"
+      },
+      {
+        "seq": 62,
+        "scene_id": "hyaku-018-investigation-01",
+        "story_number": 18,
+        "story_code": "SMH-018",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "SMH-018《只拍得到缺席者的相機》調查篇初稿完成：承接發現篇週日午後便服穿搭與阿魯同行，四人買完珍珠鮮奶後在「光影老相館」騎樓發現老相機背蓋內的『神木高二乙・補拍缺席組』手寫紙條與櫥窗舊合照的兩個缺席空位；經柱子後實驗（穿插冬月斷髮圈與烤地瓜日常副本）及夕陽舊月台空椅測試，拍出坐滿歷屆缺席學生並舉牌『只差最後一張合照』的 35mm 復古底片雙重曝光異常照。隨後老相機失控連拍捲起 Lv.4 向內吸力旋風，阿魯急著催促春花解開便當包巾準備護短擋災，停在銜接結局篇的高潮懸念。全篇規劃 12 張生活照（9 張寫實隨拍含 019/020 背景微伏筆＋3 張復古底片雙重曝光異常照）、78 則短對話與 16 張本人貼圖，事件尚未解決，不解鎖 019。",
+        "time_relation": "承接前篇 hyaku-018-discovery-01（週日下午 15:05–16:09 四人與阿魯在神木車站舊月台遭遇古董 35mm 底片相機異常並因紅豆餅口味歪樓，隨後去對面買珍珠鮮奶）。本篇為同日週日傍晚 16:18–17:15，四人維持完全相同的週末便服穿搭、手拿珍珠鮮奶並帶著阿魯，在神木車站前老街「光影老相館」騎樓與神木車站舊月台展開進一步測試與調查。春花包包裡沒裝底片的老相機自行過片跳到 01，眾人在底片室背蓋內側發現泛黃手寫小紙條『神木高二乙・補拍缺席組（車站前老相館沖洗）』，接著在老相館櫥窗驚見一張右後方留有兩個缺席空位的舊班級合照！她們先讓夏風躲在紅磚柱後當『缺席者』做控制實驗，拍出雙重曝光教室裡夏風與兩名陌生缺席學生同框的 35mm 復古異常照；期間穿插冬月髮圈斷掉與巷口炭火烤地瓜香味的短暫日常副本（brief_interruption）。隨後四人回到夕陽染紅的舊月台對著『完全沒人的空長椅』按下快門，異常照竟一口氣浮現整間坐滿歷屆缺席學生的教室，兩名缺席學生高舉『只差最後一張合照』小黑板！緊接著老相機失控連拍捲起強烈向內吸力旋風（Lv.4 物理干擾升級），阿魯立刻衝上前咬扒脖子上的格紋便當包巾催促春花解開封印，故事停在春花伸手準備解開便當包巾、阿魯即將大顯身手護短擋災的高潮懸念。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/dac859030781.webp",
+          "assets/hyaku/31e4b9c8776a.webp",
+          "assets/hyaku/189e6dcd69de.webp",
+          "assets/hyaku/aa81b6058a15.webp",
+          "assets/hyaku/5c1c7d6bbf9d.webp",
+          "assets/hyaku/0c43cf66e7b9.webp",
+          "assets/hyaku/027ff3b74f02.webp",
+          "assets/hyaku/3d371c51ae2e.webp",
+          "assets/hyaku/8b3615fe1fa6.webp",
+          "assets/hyaku/80ad22ef2385.webp",
+          "assets/hyaku/e6cce221494c.webp",
+          "assets/hyaku/1a294ad87f7e.webp",
+          "assets/hyaku/583dfc39a36d.webp"
+        ],
+        "page_count": 13,
+        "photos": [
+          {
+            "id": "xf_boba_milk_toast",
+            "src": "assets/hyaku/49cc57d8b00f.webp"
+          },
+          {
+            "id": "qx_camera_back_serial_clue",
+            "src": "assets/hyaku/91dca509085e.webp"
+          },
+          {
+            "id": "ch_old_photo_studio_window",
+            "src": "assets/hyaku/3ac452036338.webp"
+          },
+          {
+            "id": "dy_window_old_class_photo_closeup",
+            "src": "assets/hyaku/3e141a2054ef.webp"
+          },
+          {
+            "id": "ch_anomaly_pillar_test_double_exposure",
+            "src": "assets/hyaku/ddcb68a678ed.webp"
+          },
+          {
+            "id": "xf_hiding_pillar_reaction_selfie",
+            "src": "assets/hyaku/7d8e0efbb4ef.webp"
+          },
+          {
+            "id": "qx_dy_broken_hairtie_candid",
+            "src": "assets/hyaku/8883782ce276.webp"
+          },
+          {
+            "id": "dy_platform_sunset_wide",
+            "src": "assets/hyaku/df46697e52e1.webp"
+          },
+          {
+            "id": "qx_anomaly_empty_platform_full_classroom",
+            "src": "assets/hyaku/9ff17f247f93.webp"
+          },
+          {
+            "id": "ch_qx_dy_xf_shocked_group",
+            "src": "assets/hyaku/b2d06d8557eb.webp"
+          },
+          {
+            "id": "xf_anomaly_runaway_shutter_vortex",
+            "src": "assets/hyaku/8deb5c72779d.webp"
+          },
+          {
+            "id": "qx_alu_biting_bento_cloth_cliffhanger",
+            "src": "assets/hyaku/598465e7d48d.webp"
+          }
+        ],
+        "cover": "assets/hyaku/49cc57d8b00f.webp"
       }
     ],
     "published_count": 18,
-    "total_chapter_count": 61,
+    "total_chapter_count": 62,
     "total_story_count": 100
   },
   "gallery": {
