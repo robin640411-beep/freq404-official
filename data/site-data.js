@@ -4985,7 +4985,7 @@ window.FREQ404_DATA = {
         "summary": "攝影社找到一台舊相機，拍攝班級合照時，在場的人全部消失。照片只留下當天缺席的學生，而且他們正坐在同一間教室裡。",
         "source_motif": null,
         "timeline": "過去→現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/9bd85e1a4019.webp",
@@ -5171,9 +5171,98 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/49cc57d8b00f.webp"
+          },
+          {
+            "seq": 63,
+            "scene_id": "hyaku-018-ending-01",
+            "story_number": 18,
+            "story_code": "SMH-018",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "SMH-018《只拍得到缺席者的相機》結局篇（part 1）：承接調查篇神木車站舊月台黃昏 Lv.4 旋風懸念，春花果斷解開阿魯的格紋便當包巾，阿魯散發淡金靈力穩住旋風並大聲實話毒舌說教（事後三人急忙拜託春花把包巾綁回去），揭開老相機只是執著於幫缺席組拍完底片第 36 張合照；期間自然穿插烤地瓜收攤、手機電量與撥片形枯葉副本（brief_interruption）。四人隨即設定十秒自拍並帶著阿魯躲到鏡頭外充當「榮譽缺席組」，成功拍出溫暖的 35mm 復古底片雙重曝光最終合照圓滿結案，買完炭火烤地瓜拍下正常寫實大合照後，神秘事件簿正式以經典構圖解鎖 019《體育館裡的影子少一個》（並在日常照遠景自然埋入 019／020 微伏筆）。",
+            "time_relation": "緊接前篇 hyaku-018-investigation-01（週日傍晚 17:15，神木車站舊月台，古董 35mm 相機失控連拍並捲起向內吸力旋風，春花雙手已握住阿魯脖子上的格紋便當包巾活結準備解開封印）。本篇為同日週日黃昏至初夜 17:16–18:08，四人維持完全相同的週末便服穿搭與髮型，在神木車站舊月台與站前老街完成結案：春花果斷解開格紋便當包巾，阿魯封印暫解並散發溫潤淡金靈力一口氣穩住 Lv.4 吸力旋風與漫天飛散的樂譜紙，同時現場全員立刻清清楚楚聽見阿魯口無遮攔的毒舌吐槽與長篇說教——原來這台老相機並不是要抓人，只是執著於幫當年缺席班級合照的『林、周』兩名學生補完底片第 36 張『最後一張合照』才失控過載！阿魯唸完相機立刻順勢把四人練團節拍、珍奶甜度與廉價髮圈全數毒舌掃射一遍，逼得秋雪、冬月、夏風連忙拜託春花快點把便當包巾綁回去。重新封印阿魯後，期間自然穿插烤地瓜阿嬤快收攤、冬月手機剩 14% 電量、秋雪撿到吉他撥片形狀枯葉等日常短暫副本（brief_interruption）。接著秋雪靈機一動，利用相機『只拍得到缺席者』的特性，設定十秒自拍倒數後四人帶著阿魯一起躲到舊月台柱後與長椅側邊充當『榮譽缺席組』，成功拍出 35mm 復古底片雙重曝光的『最後一張補拍合照』——畫面中歷屆缺席學生與『林、周』開懷微笑，404 與阿魯也同框比耶，小黑板變成『補拍完成！謝謝大家』。老相機隨即自動迴片歸零、恢復成普通安靜的舊相機。眾人趕在收攤前買到熱呼呼的炭火烤地瓜慶祝，並在站前舊月台拍下 100% 寫實正常畫質的四人與阿魯大合照確認異常完全解除。準備回家前，秋雪打開包包發現神秘事件簿悄悄翻開新頁，左頁正式顯現 019《體育館裡的影子少一個》標題與內容，書縫乾燥葉子向右頁空白處（僅右上角印 020）投出少一個影子的奇妙葉影，圓滿結案 018。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/1911ec9894cd.webp",
+              "assets/hyaku/f0cd16e4c386.webp",
+              "assets/hyaku/bc57bf994816.webp",
+              "assets/hyaku/f606e693707b.webp",
+              "assets/hyaku/19bb39c8f7e5.webp",
+              "assets/hyaku/e51604d474e4.webp",
+              "assets/hyaku/78bfedbfbc60.webp",
+              "assets/hyaku/d50b40baef04.webp",
+              "assets/hyaku/6dcb92a20fc5.webp",
+              "assets/hyaku/178f980c8364.webp",
+              "assets/hyaku/ddf93a9cde8b.webp",
+              "assets/hyaku/9c0a7c37f73e.webp",
+              "assets/hyaku/1807cf647240.webp",
+              "assets/hyaku/47bc29d54cbe.webp"
+            ],
+            "page_count": 14,
+            "photos": [
+              {
+                "id": "qx_alu_unseal_golden_aura",
+                "src": "assets/hyaku/de6643c86fb3.webp"
+              },
+              {
+                "id": "dy_alu_lecturing_camera_wind_calm",
+                "src": "assets/hyaku/beb5cd8dd848.webp"
+              },
+              {
+                "id": "ch_xf_qx_dy_begging_retie_cloth",
+                "src": "assets/hyaku/c02df29841ca.webp"
+              },
+              {
+                "id": "qx_alu_retied_sulking_closeup",
+                "src": "assets/hyaku/d5055064bf8f.webp"
+              },
+              {
+                "id": "xf_sweet_potato_cart_dusk",
+                "src": "assets/hyaku/99eccccd3b96.webp"
+              },
+              {
+                "id": "ch_four_girls_hiding_behind_bench_setup",
+                "src": "assets/hyaku/db5828fa2f31.webp"
+              },
+              {
+                "id": "qx_anomaly_final_frame36_group_photo",
+                "src": "assets/hyaku/63eb7082e79f.webp"
+              },
+              {
+                "id": "dy_camera_counter_zero_peaceful",
+                "src": "assets/hyaku/300523195c7f.webp"
+              },
+              {
+                "id": "xf_roasted_sweet_potatoes_celebration",
+                "src": "assets/hyaku/42420f2df395.webp"
+              },
+              {
+                "id": "ch_404_alu_station_plaza_night_group",
+                "src": "assets/hyaku/ab0d91b38ffc.webp"
+              },
+              {
+                "id": "qx_casebook_glowing_in_bag",
+                "src": "assets/hyaku/574684cb2911.webp"
+              },
+              {
+                "id": "qx_casebook_reveal_019",
+                "src": "assets/hyaku/0058c71bddbb.webp"
+              }
+            ],
+            "cover": "assets/hyaku/de6643c86fb3.webp"
           }
         ],
-        "total_pages": 28
+        "total_pages": 42
       },
       {
         "number": 19,
@@ -5184,8 +5273,8 @@ window.FREQ404_DATA = {
         "summary": "體育課集合時，地上的影子總比人數少一個。沒影子的同學每天不同，而那個被留下的影子會在夜間繼續練習白天的動作。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -10686,10 +10775,99 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/49cc57d8b00f.webp"
+      },
+      {
+        "seq": 63,
+        "scene_id": "hyaku-018-ending-01",
+        "story_number": 18,
+        "story_code": "SMH-018",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "SMH-018《只拍得到缺席者的相機》結局篇（part 1）：承接調查篇神木車站舊月台黃昏 Lv.4 旋風懸念，春花果斷解開阿魯的格紋便當包巾，阿魯散發淡金靈力穩住旋風並大聲實話毒舌說教（事後三人急忙拜託春花把包巾綁回去），揭開老相機只是執著於幫缺席組拍完底片第 36 張合照；期間自然穿插烤地瓜收攤、手機電量與撥片形枯葉副本（brief_interruption）。四人隨即設定十秒自拍並帶著阿魯躲到鏡頭外充當「榮譽缺席組」，成功拍出溫暖的 35mm 復古底片雙重曝光最終合照圓滿結案，買完炭火烤地瓜拍下正常寫實大合照後，神秘事件簿正式以經典構圖解鎖 019《體育館裡的影子少一個》（並在日常照遠景自然埋入 019／020 微伏筆）。",
+        "time_relation": "緊接前篇 hyaku-018-investigation-01（週日傍晚 17:15，神木車站舊月台，古董 35mm 相機失控連拍並捲起向內吸力旋風，春花雙手已握住阿魯脖子上的格紋便當包巾活結準備解開封印）。本篇為同日週日黃昏至初夜 17:16–18:08，四人維持完全相同的週末便服穿搭與髮型，在神木車站舊月台與站前老街完成結案：春花果斷解開格紋便當包巾，阿魯封印暫解並散發溫潤淡金靈力一口氣穩住 Lv.4 吸力旋風與漫天飛散的樂譜紙，同時現場全員立刻清清楚楚聽見阿魯口無遮攔的毒舌吐槽與長篇說教——原來這台老相機並不是要抓人，只是執著於幫當年缺席班級合照的『林、周』兩名學生補完底片第 36 張『最後一張合照』才失控過載！阿魯唸完相機立刻順勢把四人練團節拍、珍奶甜度與廉價髮圈全數毒舌掃射一遍，逼得秋雪、冬月、夏風連忙拜託春花快點把便當包巾綁回去。重新封印阿魯後，期間自然穿插烤地瓜阿嬤快收攤、冬月手機剩 14% 電量、秋雪撿到吉他撥片形狀枯葉等日常短暫副本（brief_interruption）。接著秋雪靈機一動，利用相機『只拍得到缺席者』的特性，設定十秒自拍倒數後四人帶著阿魯一起躲到舊月台柱後與長椅側邊充當『榮譽缺席組』，成功拍出 35mm 復古底片雙重曝光的『最後一張補拍合照』——畫面中歷屆缺席學生與『林、周』開懷微笑，404 與阿魯也同框比耶，小黑板變成『補拍完成！謝謝大家』。老相機隨即自動迴片歸零、恢復成普通安靜的舊相機。眾人趕在收攤前買到熱呼呼的炭火烤地瓜慶祝，並在站前舊月台拍下 100% 寫實正常畫質的四人與阿魯大合照確認異常完全解除。準備回家前，秋雪打開包包發現神秘事件簿悄悄翻開新頁，左頁正式顯現 019《體育館裡的影子少一個》標題與內容，書縫乾燥葉子向右頁空白處（僅右上角印 020）投出少一個影子的奇妙葉影，圓滿結案 018。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/1911ec9894cd.webp",
+          "assets/hyaku/f0cd16e4c386.webp",
+          "assets/hyaku/bc57bf994816.webp",
+          "assets/hyaku/f606e693707b.webp",
+          "assets/hyaku/19bb39c8f7e5.webp",
+          "assets/hyaku/e51604d474e4.webp",
+          "assets/hyaku/78bfedbfbc60.webp",
+          "assets/hyaku/d50b40baef04.webp",
+          "assets/hyaku/6dcb92a20fc5.webp",
+          "assets/hyaku/178f980c8364.webp",
+          "assets/hyaku/ddf93a9cde8b.webp",
+          "assets/hyaku/9c0a7c37f73e.webp",
+          "assets/hyaku/1807cf647240.webp",
+          "assets/hyaku/47bc29d54cbe.webp"
+        ],
+        "page_count": 14,
+        "photos": [
+          {
+            "id": "qx_alu_unseal_golden_aura",
+            "src": "assets/hyaku/de6643c86fb3.webp"
+          },
+          {
+            "id": "dy_alu_lecturing_camera_wind_calm",
+            "src": "assets/hyaku/beb5cd8dd848.webp"
+          },
+          {
+            "id": "ch_xf_qx_dy_begging_retie_cloth",
+            "src": "assets/hyaku/c02df29841ca.webp"
+          },
+          {
+            "id": "qx_alu_retied_sulking_closeup",
+            "src": "assets/hyaku/d5055064bf8f.webp"
+          },
+          {
+            "id": "xf_sweet_potato_cart_dusk",
+            "src": "assets/hyaku/99eccccd3b96.webp"
+          },
+          {
+            "id": "ch_four_girls_hiding_behind_bench_setup",
+            "src": "assets/hyaku/db5828fa2f31.webp"
+          },
+          {
+            "id": "qx_anomaly_final_frame36_group_photo",
+            "src": "assets/hyaku/63eb7082e79f.webp"
+          },
+          {
+            "id": "dy_camera_counter_zero_peaceful",
+            "src": "assets/hyaku/300523195c7f.webp"
+          },
+          {
+            "id": "xf_roasted_sweet_potatoes_celebration",
+            "src": "assets/hyaku/42420f2df395.webp"
+          },
+          {
+            "id": "ch_404_alu_station_plaza_night_group",
+            "src": "assets/hyaku/ab0d91b38ffc.webp"
+          },
+          {
+            "id": "qx_casebook_glowing_in_bag",
+            "src": "assets/hyaku/574684cb2911.webp"
+          },
+          {
+            "id": "qx_casebook_reveal_019",
+            "src": "assets/hyaku/0058c71bddbb.webp"
+          }
+        ],
+        "cover": "assets/hyaku/de6643c86fb3.webp"
       }
     ],
     "published_count": 18,
-    "total_chapter_count": 62,
+    "total_chapter_count": 63,
     "total_story_count": 100
   },
   "gallery": {
