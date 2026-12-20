@@ -5276,18 +5276,18 @@ window.FREQ404_DATA = {
         "status": "in_progress",
         "is_visible": true,
         "is_published": true,
-        "cover": "assets/hyaku/ff648f845e8d.webp",
+        "cover": "assets/hyaku/f4609c2b6e59.webp",
         "chapters": [
           {
             "seq": 64,
-            "scene_id": "hyaku-019-discovery-01",
+            "scene_id": "hyaku-019-discovery-01-wf-v2",
             "story_number": 19,
             "story_code": "SMH-019",
             "stage": "discovery",
             "part": 1,
             "stage_label": "發現篇①",
-            "summary": "SMH-019《體育館裡的影子少一個》發現篇（Lv.4）：週六午後四人換穿全新週末便服並變換髮型與帽飾（夏風改戴焦糖貝雷帽），攜帶正式樂器與繫著格紋便當包巾的阿魯搭車下山至桃園中原文創園區參加週末文創市集野台／舊體育倉庫展演點演出。報到時自然觸及外地志工平板地圖查無「神木鎮／神木高中」的輕量暗線，並穿插冬月鞋帶斷裂硬綁大兔耳結、蜜桃烏龍手搖飲與貓咪防水貼紙、備用撥片與未開獎發票等短暫日常副本（brief_interruption）。彩排拍紀念長影子照時，意外發現強光下唯獨夏風腳下完全沒有影子，經俯拍自拍與戶外大字防重疊測試確認屬實；順著阿魯嫌棄眼神看回舊倉庫角落，赫然拍到戴貝雷帽綁雙馬尾的無主影子正自己揮棒練鼓過門。夏風上前呼喊時，無主影子竟揮出無形力量震飛金屬摺疊譜架與滿地樂譜（Lv.4 物理干擾初現），阿魯立刻壓低重心擋在夏風身前嚴肅警戒，透過春花警告眾人先退後。全篇 14 張 100% 寫實手機生活照（含 6 張異常照，並於 2 張日常照遠景自然埋入 020 乾燥舊制服與 021 便條紙硬幣微伏筆）、19 張本人貼圖、106 則短對話共 16 頁，事件尚未解決且不解鎖 020。",
-            "time_relation": "承接 hyaku-018-ending-01（週日傍晚事件簿解鎖 019 後）。本篇為隔週週六午後 14:15–15:28，四人換穿全新週末便服並變換髮型、帽飾，攜帶正式樂器（電吉他、白電貝斯、便攜電鋼琴、精簡鼓組與小鼓袋）與脖繫格紋便當包巾的阿魯，搭火車下山至桃園中原文創園區參加小型週末文創市集野台／倉庫展演點演出。週一學校體育課原本數影子都正常，沒想到一走進園區改造自舊體育倉儲的木地板展演倉彩排時，夏風的影子居然憑空消失了！接著還發現那道戴貝雷帽、綁雙馬尾的『落單影子』正躲在角落自己瘋狂練鼓，甚至在夏風想叫回它時突然揮出無形鼓棒震飛譜架捲起強風（Lv.4 物理干擾初現）。期間自然觸及外地志工查無『神木鎮／神木高中』的輕量暗線，並穿插冬月鞋帶斷掉綁成超大兔耳結、桃子烏龍手搖飲與貓咪防水貼紙攤等短暫日常副本（brief_interruption）。全篇共 14 張 100% 寫實手機生活照（含 6 張核心異常照，並於 2 張日常照遠景自然埋入 020 乾燥舊制服與 021 硬幣占卜紙微伏筆）、24 張本人貼圖，停在阿魯擋在夏風身前嚴肅警戒、事件未解決且不解鎖 020 的高潮懸念。",
+            "summary": "承接前篇 hyaku-018-ending-01（週日傍晚 18:08 神木車站舊月台，神秘事件簿正式顯現 019《體育館裡的影子少一個》，眾人約定隔天留意體育課影子並提醒夏風別再把烤地瓜紙袋塞進鼓袋）。本篇時間為隔週六下午至初暮 14:28–16:45，四人穿著全新週末便服、攜帶正式樂器（事前排定之有供電戶外展演點）與脖繫格紋便當包巾的阿魯，搭車下山來到『桃園中原文創園區』戶外紅磚廣場進行微型展演。她們先輕鬆聊起這週體育課點完名明明沒異常、夏風也乖乖清乾淨鼓袋，順便大逛文創市集吃雞蛋仔；登記演出時觸發輕量外縣市暗線——手機地圖查無『神木鎮』、工作人員誤把來源寫成『拉拉山?』。期間自然穿插過期超商集點貼紙、冬月把鬧鐘設在下午四點、夏風襪子捲成一團等無關短暫副本（brief_interruption）。15:32 彩排集合時，019 異常突然在陽光廣場爆發：現場三人加阿魯的集合照竟然少了夏風的影子；15:38 重排低頭檢查鞋款與影子時，夏風的影子回來了，卻輪到秋雪的影子憑空消失！16:08 眾人在空無一人的紅磚倉庫側廊地板發現那個『被留下的孤單影子』正獨自做著體育課開合跳伸展；16:14 綁著便當包巾的阿魯突然繃緊身子警覺警告，緊接著 16:36 黃昏點燈時，該無主影子竟產生 Lv.4 物理干擾，撞歪鈸架並扯緊導線、掀飛宣傳單！四人退後半步戒備，春花手按住阿魯便當包巾活結，停在充滿懸念與好奇心的發現篇收尾。",
+            "time_relation": "承接前篇 hyaku-018-ending-01（週日傍晚 18:08 神木車站舊月台，神秘事件簿正式顯現 019《體育館裡的影子少一個》，眾人約定隔天留意體育課影子並提醒夏風別再把烤地瓜紙袋塞進鼓袋）。本篇時間為隔週六下午至初暮 14:28–16:45，四人穿著全新週末便服、攜帶正式樂器（事前排定之有供電戶外展演點）與脖繫格紋便當包巾的阿魯，搭車下山來到『桃園中原文創園區』戶外紅磚廣場進行微型展演。她們先輕鬆聊起這週體育課點完名明明沒異常、夏風也乖乖清乾淨鼓袋，順便大逛文創市集吃雞蛋仔；登記演出時觸發輕量外縣市暗線——手機地圖查無『神木鎮』、工作人員誤把來源寫成『拉拉山?』。期間自然穿插過期超商集點貼紙、冬月把鬧鐘設在下午四點、夏風襪子捲成一團等無關短暫副本（brief_interruption）。15:32 彩排集合時，019 異常突然在陽光廣場爆發：現場三人加阿魯的集合照竟然少了夏風的影子；15:38 重排低頭檢查鞋款與影子時，夏風的影子回來了，卻輪到秋雪的影子憑空消失！16:08 眾人在空無一人的紅磚倉庫側廊地板發現那個『被留下的孤單影子』正獨自做著體育課開合跳伸展；16:14 綁著便當包巾的阿魯突然繃緊身子警覺警告，緊接著 16:36 黃昏點燈時，該無主影子竟產生 Lv.4 物理干擾，撞歪鈸架並扯緊導線、掀飛宣傳單！四人退後半步戒備，春花手按住阿魯便當包巾活結，停在充滿懸念與好奇心的發現篇收尾。",
             "participants": {
               "on_site": [
                 "qx",
@@ -5299,86 +5299,85 @@ window.FREQ404_DATA = {
             },
             "open_threads": [],
             "pages": [
-              "assets/hyaku/14cfb4adb208.webp",
-              "assets/hyaku/1b1881357079.webp",
-              "assets/hyaku/466dc337b0d7.webp",
-              "assets/hyaku/8aa088a4fa03.webp",
-              "assets/hyaku/d57d30390313.webp",
-              "assets/hyaku/2554455ef084.webp",
-              "assets/hyaku/7f36d7342dba.webp",
-              "assets/hyaku/c3c69267c744.webp",
-              "assets/hyaku/fa6258c2cd06.webp",
-              "assets/hyaku/64e46e6da6d5.webp",
-              "assets/hyaku/56439ebea49a.webp",
-              "assets/hyaku/a6c24ab71bb2.webp",
-              "assets/hyaku/9e2747c60139.webp",
-              "assets/hyaku/bc6af6fda5fb.webp",
-              "assets/hyaku/b006786d17c7.webp",
-              "assets/hyaku/48107826e8cd.webp"
+              "assets/hyaku/34ecd9bd9d2c.webp",
+              "assets/hyaku/7cfb7da8c5cc.webp",
+              "assets/hyaku/5e921d3952d8.webp",
+              "assets/hyaku/fb04e409004b.webp",
+              "assets/hyaku/2909a369edc0.webp",
+              "assets/hyaku/16b319e467b4.webp",
+              "assets/hyaku/a5cfac04a816.webp",
+              "assets/hyaku/9e71fd062560.webp",
+              "assets/hyaku/21ce376b3e4a.webp",
+              "assets/hyaku/81bb8c7662b3.webp",
+              "assets/hyaku/9e6bed4e53fd.webp",
+              "assets/hyaku/c7a195082883.webp",
+              "assets/hyaku/73f1f052805d.webp",
+              "assets/hyaku/06c797a85d73.webp",
+              "assets/hyaku/7f3837f024fc.webp"
             ],
-            "page_count": 16,
+            "page_count": 15,
             "photos": [
               {
-                "id": "xf_taoyuan_arrival_selfie",
-                "src": "assets/hyaku/ff648f845e8d.webp"
+                "id": "ch_taoyuan_arrival_plaza_wide",
+                "src": "assets/hyaku/f4609c2b6e59.webp"
               },
               {
-                "id": "qx_park_market_wide",
-                "src": "assets/hyaku/ba4f639668d1.webp"
+                "id": "xf_plaza_selfie_full_squad",
+                "src": "assets/hyaku/a26630449054.webp"
               },
               {
-                "id": "ch_checkin_staff_map_candid",
-                "src": "assets/hyaku/a3291160f989.webp"
+                "id": "qx_market_waffle_drink_break",
+                "src": "assets/hyaku/6eaa9ac4f06e.webp"
               },
               {
-                "id": "xf_peach_oolong_drink_side",
-                "src": "assets/hyaku/581e6eff94e5.webp"
+                "id": "dy_google_maps_shenmu_not_found",
+                "src": "assets/hyaku/7137d5df3cd9.webp"
               },
               {
-                "id": "dy_warehouse_interior_setup",
-                "src": "assets/hyaku/5f18826b60f9.webp"
+                "id": "ch_gig_whiteboard_lalashan_typo",
+                "src": "assets/hyaku/9eaa0b2eb736.webp"
               },
               {
-                "id": "dy_warehouse_three_shadows_anomaly",
-                "src": "assets/hyaku/815eaabba668.webp"
+                "id": "qx_side_thread_expired_stickers",
+                "src": "assets/hyaku/ddba0d7137a3.webp"
               },
               {
-                "id": "xf_missing_shadow_selfie_anomaly",
-                "src": "assets/hyaku/93438d3fa5e3.webp"
+                "id": "dy_stage_soundcheck_instruments_full",
+                "src": "assets/hyaku/3f9cfa49f36e.webp"
               },
               {
-                "id": "ch_spread_apart_missing_shadow_anomaly",
-                "src": "assets/hyaku/3f26b942dd8e.webp"
+                "id": "ch_anomaly_shadow_missing_xf",
+                "src": "assets/hyaku/4fbb664d199d.webp"
               },
               {
-                "id": "qx_alu_staring_scolding_candid",
-                "src": "assets/hyaku/87840659f01d.webp"
+                "id": "xf_anomaly_shoes_check_qx_missing",
+                "src": "assets/hyaku/be3d7ae1b10e.webp"
               },
               {
-                "id": "qx_rogue_shadow_practicing_anomaly",
-                "src": "assets/hyaku/643bf582682a.webp"
+                "id": "qx_selfie_shocked_checking_shadow",
+                "src": "assets/hyaku/ec7caab9ef9d.webp"
               },
               {
-                "id": "dy_shadow_drum_motion_blur_anomaly",
-                "src": "assets/hyaku/9930886eaa81.webp"
+                "id": "dy_anomaly_lone_shadow_practicing",
+                "src": "assets/hyaku/9aa0f7651310.webp"
               },
               {
-                "id": "xf_waving_nervous_selfie",
-                "src": "assets/hyaku/db4fc4601ebe.webp"
+                "id": "qx_alu_warning_ears_alert",
+                "src": "assets/hyaku/91d7a3120cc2.webp"
               },
               {
-                "id": "dy_stand_knocked_over_anomaly",
-                "src": "assets/hyaku/fcc2199d84dd.webp"
+                "id": "xf_anomaly_shadow_pushing_cymbal_stand",
+                "src": "assets/hyaku/b365ca1fd2b2.webp"
               },
               {
-                "id": "ch_alu_guarding_serious_cliffhanger",
-                "src": "assets/hyaku/37503ffae377.webp"
+                "id": "qx_404_stepping_back_dusk_cliffhanger",
+                "src": "assets/hyaku/7a229c2bc3db.webp"
               }
             ],
-            "cover": "assets/hyaku/ff648f845e8d.webp"
+            "cover": "assets/hyaku/f4609c2b6e59.webp"
           }
         ],
-        "total_pages": 16
+        "total_pages": 15
       },
       {
         "number": 20,
@@ -10967,14 +10966,14 @@ window.FREQ404_DATA = {
       },
       {
         "seq": 64,
-        "scene_id": "hyaku-019-discovery-01",
+        "scene_id": "hyaku-019-discovery-01-wf-v2",
         "story_number": 19,
         "story_code": "SMH-019",
         "stage": "discovery",
         "part": 1,
         "stage_label": "發現篇①",
-        "summary": "SMH-019《體育館裡的影子少一個》發現篇（Lv.4）：週六午後四人換穿全新週末便服並變換髮型與帽飾（夏風改戴焦糖貝雷帽），攜帶正式樂器與繫著格紋便當包巾的阿魯搭車下山至桃園中原文創園區參加週末文創市集野台／舊體育倉庫展演點演出。報到時自然觸及外地志工平板地圖查無「神木鎮／神木高中」的輕量暗線，並穿插冬月鞋帶斷裂硬綁大兔耳結、蜜桃烏龍手搖飲與貓咪防水貼紙、備用撥片與未開獎發票等短暫日常副本（brief_interruption）。彩排拍紀念長影子照時，意外發現強光下唯獨夏風腳下完全沒有影子，經俯拍自拍與戶外大字防重疊測試確認屬實；順著阿魯嫌棄眼神看回舊倉庫角落，赫然拍到戴貝雷帽綁雙馬尾的無主影子正自己揮棒練鼓過門。夏風上前呼喊時，無主影子竟揮出無形力量震飛金屬摺疊譜架與滿地樂譜（Lv.4 物理干擾初現），阿魯立刻壓低重心擋在夏風身前嚴肅警戒，透過春花警告眾人先退後。全篇 14 張 100% 寫實手機生活照（含 6 張異常照，並於 2 張日常照遠景自然埋入 020 乾燥舊制服與 021 便條紙硬幣微伏筆）、19 張本人貼圖、106 則短對話共 16 頁，事件尚未解決且不解鎖 020。",
-        "time_relation": "承接 hyaku-018-ending-01（週日傍晚事件簿解鎖 019 後）。本篇為隔週週六午後 14:15–15:28，四人換穿全新週末便服並變換髮型、帽飾，攜帶正式樂器（電吉他、白電貝斯、便攜電鋼琴、精簡鼓組與小鼓袋）與脖繫格紋便當包巾的阿魯，搭火車下山至桃園中原文創園區參加小型週末文創市集野台／倉庫展演點演出。週一學校體育課原本數影子都正常，沒想到一走進園區改造自舊體育倉儲的木地板展演倉彩排時，夏風的影子居然憑空消失了！接著還發現那道戴貝雷帽、綁雙馬尾的『落單影子』正躲在角落自己瘋狂練鼓，甚至在夏風想叫回它時突然揮出無形鼓棒震飛譜架捲起強風（Lv.4 物理干擾初現）。期間自然觸及外地志工查無『神木鎮／神木高中』的輕量暗線，並穿插冬月鞋帶斷掉綁成超大兔耳結、桃子烏龍手搖飲與貓咪防水貼紙攤等短暫日常副本（brief_interruption）。全篇共 14 張 100% 寫實手機生活照（含 6 張核心異常照，並於 2 張日常照遠景自然埋入 020 乾燥舊制服與 021 硬幣占卜紙微伏筆）、24 張本人貼圖，停在阿魯擋在夏風身前嚴肅警戒、事件未解決且不解鎖 020 的高潮懸念。",
+        "summary": "承接前篇 hyaku-018-ending-01（週日傍晚 18:08 神木車站舊月台，神秘事件簿正式顯現 019《體育館裡的影子少一個》，眾人約定隔天留意體育課影子並提醒夏風別再把烤地瓜紙袋塞進鼓袋）。本篇時間為隔週六下午至初暮 14:28–16:45，四人穿著全新週末便服、攜帶正式樂器（事前排定之有供電戶外展演點）與脖繫格紋便當包巾的阿魯，搭車下山來到『桃園中原文創園區』戶外紅磚廣場進行微型展演。她們先輕鬆聊起這週體育課點完名明明沒異常、夏風也乖乖清乾淨鼓袋，順便大逛文創市集吃雞蛋仔；登記演出時觸發輕量外縣市暗線——手機地圖查無『神木鎮』、工作人員誤把來源寫成『拉拉山?』。期間自然穿插過期超商集點貼紙、冬月把鬧鐘設在下午四點、夏風襪子捲成一團等無關短暫副本（brief_interruption）。15:32 彩排集合時，019 異常突然在陽光廣場爆發：現場三人加阿魯的集合照竟然少了夏風的影子；15:38 重排低頭檢查鞋款與影子時，夏風的影子回來了，卻輪到秋雪的影子憑空消失！16:08 眾人在空無一人的紅磚倉庫側廊地板發現那個『被留下的孤單影子』正獨自做著體育課開合跳伸展；16:14 綁著便當包巾的阿魯突然繃緊身子警覺警告，緊接著 16:36 黃昏點燈時，該無主影子竟產生 Lv.4 物理干擾，撞歪鈸架並扯緊導線、掀飛宣傳單！四人退後半步戒備，春花手按住阿魯便當包巾活結，停在充滿懸念與好奇心的發現篇收尾。",
+        "time_relation": "承接前篇 hyaku-018-ending-01（週日傍晚 18:08 神木車站舊月台，神秘事件簿正式顯現 019《體育館裡的影子少一個》，眾人約定隔天留意體育課影子並提醒夏風別再把烤地瓜紙袋塞進鼓袋）。本篇時間為隔週六下午至初暮 14:28–16:45，四人穿著全新週末便服、攜帶正式樂器（事前排定之有供電戶外展演點）與脖繫格紋便當包巾的阿魯，搭車下山來到『桃園中原文創園區』戶外紅磚廣場進行微型展演。她們先輕鬆聊起這週體育課點完名明明沒異常、夏風也乖乖清乾淨鼓袋，順便大逛文創市集吃雞蛋仔；登記演出時觸發輕量外縣市暗線——手機地圖查無『神木鎮』、工作人員誤把來源寫成『拉拉山?』。期間自然穿插過期超商集點貼紙、冬月把鬧鐘設在下午四點、夏風襪子捲成一團等無關短暫副本（brief_interruption）。15:32 彩排集合時，019 異常突然在陽光廣場爆發：現場三人加阿魯的集合照竟然少了夏風的影子；15:38 重排低頭檢查鞋款與影子時，夏風的影子回來了，卻輪到秋雪的影子憑空消失！16:08 眾人在空無一人的紅磚倉庫側廊地板發現那個『被留下的孤單影子』正獨自做著體育課開合跳伸展；16:14 綁著便當包巾的阿魯突然繃緊身子警覺警告，緊接著 16:36 黃昏點燈時，該無主影子竟產生 Lv.4 物理干擾，撞歪鈸架並扯緊導線、掀飛宣傳單！四人退後半步戒備，春花手按住阿魯便當包巾活結，停在充滿懸念與好奇心的發現篇收尾。",
         "participants": {
           "on_site": [
             "qx",
@@ -10986,83 +10985,82 @@ window.FREQ404_DATA = {
         },
         "open_threads": [],
         "pages": [
-          "assets/hyaku/14cfb4adb208.webp",
-          "assets/hyaku/1b1881357079.webp",
-          "assets/hyaku/466dc337b0d7.webp",
-          "assets/hyaku/8aa088a4fa03.webp",
-          "assets/hyaku/d57d30390313.webp",
-          "assets/hyaku/2554455ef084.webp",
-          "assets/hyaku/7f36d7342dba.webp",
-          "assets/hyaku/c3c69267c744.webp",
-          "assets/hyaku/fa6258c2cd06.webp",
-          "assets/hyaku/64e46e6da6d5.webp",
-          "assets/hyaku/56439ebea49a.webp",
-          "assets/hyaku/a6c24ab71bb2.webp",
-          "assets/hyaku/9e2747c60139.webp",
-          "assets/hyaku/bc6af6fda5fb.webp",
-          "assets/hyaku/b006786d17c7.webp",
-          "assets/hyaku/48107826e8cd.webp"
+          "assets/hyaku/34ecd9bd9d2c.webp",
+          "assets/hyaku/7cfb7da8c5cc.webp",
+          "assets/hyaku/5e921d3952d8.webp",
+          "assets/hyaku/fb04e409004b.webp",
+          "assets/hyaku/2909a369edc0.webp",
+          "assets/hyaku/16b319e467b4.webp",
+          "assets/hyaku/a5cfac04a816.webp",
+          "assets/hyaku/9e71fd062560.webp",
+          "assets/hyaku/21ce376b3e4a.webp",
+          "assets/hyaku/81bb8c7662b3.webp",
+          "assets/hyaku/9e6bed4e53fd.webp",
+          "assets/hyaku/c7a195082883.webp",
+          "assets/hyaku/73f1f052805d.webp",
+          "assets/hyaku/06c797a85d73.webp",
+          "assets/hyaku/7f3837f024fc.webp"
         ],
-        "page_count": 16,
+        "page_count": 15,
         "photos": [
           {
-            "id": "xf_taoyuan_arrival_selfie",
-            "src": "assets/hyaku/ff648f845e8d.webp"
+            "id": "ch_taoyuan_arrival_plaza_wide",
+            "src": "assets/hyaku/f4609c2b6e59.webp"
           },
           {
-            "id": "qx_park_market_wide",
-            "src": "assets/hyaku/ba4f639668d1.webp"
+            "id": "xf_plaza_selfie_full_squad",
+            "src": "assets/hyaku/a26630449054.webp"
           },
           {
-            "id": "ch_checkin_staff_map_candid",
-            "src": "assets/hyaku/a3291160f989.webp"
+            "id": "qx_market_waffle_drink_break",
+            "src": "assets/hyaku/6eaa9ac4f06e.webp"
           },
           {
-            "id": "xf_peach_oolong_drink_side",
-            "src": "assets/hyaku/581e6eff94e5.webp"
+            "id": "dy_google_maps_shenmu_not_found",
+            "src": "assets/hyaku/7137d5df3cd9.webp"
           },
           {
-            "id": "dy_warehouse_interior_setup",
-            "src": "assets/hyaku/5f18826b60f9.webp"
+            "id": "ch_gig_whiteboard_lalashan_typo",
+            "src": "assets/hyaku/9eaa0b2eb736.webp"
           },
           {
-            "id": "dy_warehouse_three_shadows_anomaly",
-            "src": "assets/hyaku/815eaabba668.webp"
+            "id": "qx_side_thread_expired_stickers",
+            "src": "assets/hyaku/ddba0d7137a3.webp"
           },
           {
-            "id": "xf_missing_shadow_selfie_anomaly",
-            "src": "assets/hyaku/93438d3fa5e3.webp"
+            "id": "dy_stage_soundcheck_instruments_full",
+            "src": "assets/hyaku/3f9cfa49f36e.webp"
           },
           {
-            "id": "ch_spread_apart_missing_shadow_anomaly",
-            "src": "assets/hyaku/3f26b942dd8e.webp"
+            "id": "ch_anomaly_shadow_missing_xf",
+            "src": "assets/hyaku/4fbb664d199d.webp"
           },
           {
-            "id": "qx_alu_staring_scolding_candid",
-            "src": "assets/hyaku/87840659f01d.webp"
+            "id": "xf_anomaly_shoes_check_qx_missing",
+            "src": "assets/hyaku/be3d7ae1b10e.webp"
           },
           {
-            "id": "qx_rogue_shadow_practicing_anomaly",
-            "src": "assets/hyaku/643bf582682a.webp"
+            "id": "qx_selfie_shocked_checking_shadow",
+            "src": "assets/hyaku/ec7caab9ef9d.webp"
           },
           {
-            "id": "dy_shadow_drum_motion_blur_anomaly",
-            "src": "assets/hyaku/9930886eaa81.webp"
+            "id": "dy_anomaly_lone_shadow_practicing",
+            "src": "assets/hyaku/9aa0f7651310.webp"
           },
           {
-            "id": "xf_waving_nervous_selfie",
-            "src": "assets/hyaku/db4fc4601ebe.webp"
+            "id": "qx_alu_warning_ears_alert",
+            "src": "assets/hyaku/91d7a3120cc2.webp"
           },
           {
-            "id": "dy_stand_knocked_over_anomaly",
-            "src": "assets/hyaku/fcc2199d84dd.webp"
+            "id": "xf_anomaly_shadow_pushing_cymbal_stand",
+            "src": "assets/hyaku/b365ca1fd2b2.webp"
           },
           {
-            "id": "ch_alu_guarding_serious_cliffhanger",
-            "src": "assets/hyaku/37503ffae377.webp"
+            "id": "qx_404_stepping_back_dusk_cliffhanger",
+            "src": "assets/hyaku/7a229c2bc3db.webp"
           }
         ],
-        "cover": "assets/hyaku/ff648f845e8d.webp"
+        "cover": "assets/hyaku/f4609c2b6e59.webp"
       }
     ],
     "published_count": 19,
