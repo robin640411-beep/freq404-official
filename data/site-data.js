@@ -5375,9 +5375,109 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/f4609c2b6e59.webp"
+          },
+          {
+            "seq": 65,
+            "scene_id": "hyaku-019-investigation-01",
+            "story_number": 19,
+            "story_code": "SMH-019",
+            "stage": "investigation",
+            "part": 1,
+            "stage_label": "調查篇①",
+            "summary": "SMH-019《體育館裡的影子少一個》調查篇第一段（16:47–17:48）：無縫承接 hyaku-019-discovery-01-wf-v2 桃園中原文創園區紅磚廣場初暮，維持全套週六便服、髮型、鞋襪、正式器材與脖繫格紋便當包巾的阿魯。無主影子在阿魯威嚇後轉為原地做體育課深蹲並滾動鼓棒，傳單旁更出現體育館場線白粉與打拍子獨立手影；傍晚廣場點燈重測時，沒影子的輪替轉移到高挑的冬月身上，園區工作人員送上「拉拉山神木高中(?)」紀念明信片自然輕觸外縣市暗線。入夜藍調時刻紅磚高牆映出冬月低馬尾與眼鏡輪廓的巨型無主黑影大練體操與空氣貝斯，自然埋入榮格「陰影」與阿德勒「課題分離」4 則高中生短訊提問；隨後 Lv.4 物理干擾升級，黑影衝上舞台拖歪秋雪電吉他袋並掀飛譜頁，阿魯衝上紅磚線暫時穩住對峙。後半由夏風發現販賣機「驚喜熱飲」盲盒抽到熱玉米濃湯，以及收攤熱壓吐司攤「鳳梨起司火腿／滿爆香菜花生」精準擊沉秋雪與春花引爆 side_thread_takeover，眾人坐到長椅熱聊罐底最後三顆玉米粒至尾聲（共 14 張 100% 寫實生活照含 5 張異常照、23 張本人貼圖、背景自然埋入 020/021 遠景微伏筆；事件尚未解決、不解鎖 020）。",
+            "time_relation": "緊接前篇 hyaku-019-discovery-01-wf-v2（週六初暮 16:46 桃園中原文創園區紅磚廣場，無主影子剛撞歪戶外微型小舞台鈸架並掀飛傳單，三人退開半步、阿魯擋在最前面警戒、春花手按住阿魯格紋便當包巾活結）。本篇為同日週六傍晚至入夜 16:47–17:48，四人維持完全相同的週末便服穿搭、髮型、鞋襪、正式樂器與脖繫格紋便當包巾（尚未解開）的阿魯。16:48 阿魯威嚇汪一聲後，無主影子竟沒再砸鈸架，反而停在小舞台邊做起體育課深蹲暖身、還在傳單旁水泥地留下白色體育館場線粉與打拍子的獨立小手影；17:01 暮色投射燈亮起後，四人重測影子竟發現輪替又換人——夏風與秋雪的影子都在，這次輪到高挑的冬月整個人完全沒有影子！17:08 園區工作人員路過關心並遞上紀念明信片與便利貼，自然觸發輕量外縣市暗線（學校名錄查不到「神木高中」，被可愛地寫成「拉拉山神木高中(?)」）。17:15 入夜藍調時刻，紅磚倉庫敞開拱門旁牆面驚見帶著冬月低馬尾與眼鏡輪廓的巨型無主黑影一邊做體操伸展、一邊彈空氣貝斯，自然帶出高中生視角的哲學與心理學輕量提問（榮格「陰影」與阿德勒「課題分離」，僅四則短氣泡不說教不給答案）。17:21 Lv.4 物理干擾再度升級——無主影子衝上地毯把秋雪的黑色電吉他袋拖歪並扯緊背帶、掀飛譜頁！阿魯挺身守在紅磚線邊緣暫時撐住對峙線，春花先安撫眾人退到紅磚線後觀察。17:30 趁著安全對峙等待時，原本想去買熱飲的夏風意外發現後方走廊販賣機的「隨機驚喜熱飲」盲盒按鈕，竟按出一罐熱玉米濃湯；緊接著旁邊收攤前熱壓吐司攤的「鳳梨起司火腿」與「滿爆香菜花生」直接精準擊沉秋雪與春花！無關日常副本徹底接管後半段對話（side_thread_takeover），四人坐到長椅上熱烈吐槽奇葩吐司並集體研究罐底死活倒不出來的最後三顆玉米粒，原來的影子危機完全被暫時晾在遠處舞台上（事件尚未解決，不解鎖 020，留待結局篇入夜後春花解開阿魯便當包巾收尾）。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/b8c9631443a4.webp",
+              "assets/hyaku/9f96184cf828.webp",
+              "assets/hyaku/da8dad65c440.webp",
+              "assets/hyaku/1ac9a795d06d.webp",
+              "assets/hyaku/44c3bfa93e64.webp",
+              "assets/hyaku/b0cce9fb8ab0.webp",
+              "assets/hyaku/5dce2ce07f64.webp",
+              "assets/hyaku/c166652c30ec.webp",
+              "assets/hyaku/ceb71ff99512.webp",
+              "assets/hyaku/28431d60469d.webp",
+              "assets/hyaku/dc754fcb74a1.webp",
+              "assets/hyaku/6caf132cac03.webp",
+              "assets/hyaku/6f0f1305e9d6.webp",
+              "assets/hyaku/2d10a3d71dd7.webp",
+              "assets/hyaku/8c2a6e925254.webp",
+              "assets/hyaku/ee112e5effb6.webp",
+              "assets/hyaku/37a35ff387ca.webp"
+            ],
+            "page_count": 17,
+            "photos": [
+              {
+                "id": "dy_cymbal_rescued_shadow_squats",
+                "src": "assets/hyaku/9d1d07860762.webp"
+              },
+              {
+                "id": "ch_stage_flyer_chalk_footprint_clue",
+                "src": "assets/hyaku/3479965e27b3.webp"
+              },
+              {
+                "id": "ch_dusk_lights_shadow_missing_dy",
+                "src": "assets/hyaku/1307b6b0ce57.webp"
+              },
+              {
+                "id": "xf_dy_reaction_checking_back_selfie",
+                "src": "assets/hyaku/1f288c3f7722.webp"
+              },
+              {
+                "id": "ch_park_postcard_staff_note",
+                "src": "assets/hyaku/2802ae9861be.webp"
+              },
+              {
+                "id": "dy_anomaly_shadow_wall_tall_stretching",
+                "src": "assets/hyaku/573a89492361.webp"
+              },
+              {
+                "id": "qx_anomaly_shadow_tugging_guitar_case",
+                "src": "assets/hyaku/7ef934faf66a.webp"
+              },
+              {
+                "id": "ch_alu_protective_stance_closeup",
+                "src": "assets/hyaku/5cd24c6c40ad.webp"
+              },
+              {
+                "id": "xf_404_standoff_behind_brick_line",
+                "src": "assets/hyaku/71c5a4a76956.webp"
+              },
+              {
+                "id": "xf_vending_machine_mystery_button",
+                "src": "assets/hyaku/4d7c96fcae19.webp"
+              },
+              {
+                "id": "xf_mystery_can_corn_soup_selfie",
+                "src": "assets/hyaku/a5e9250858cf.webp"
+              },
+              {
+                "id": "dy_qx_ch_cursed_menu_reaction",
+                "src": "assets/hyaku/461cc3b997da.webp"
+              },
+              {
+                "id": "qx_bench_hot_drinks_corn_struggle",
+                "src": "assets/hyaku/23cfd3f8ba91.webp"
+              },
+              {
+                "id": "xf_corn_can_bottom_macro",
+                "src": "assets/hyaku/a1b60d15998f.webp"
+              }
+            ],
+            "cover": "assets/hyaku/9d1d07860762.webp"
           }
         ],
-        "total_pages": 15
+        "total_pages": 32
       },
       {
         "number": 20,
@@ -11061,10 +11161,110 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/f4609c2b6e59.webp"
+      },
+      {
+        "seq": 65,
+        "scene_id": "hyaku-019-investigation-01",
+        "story_number": 19,
+        "story_code": "SMH-019",
+        "stage": "investigation",
+        "part": 1,
+        "stage_label": "調查篇①",
+        "summary": "SMH-019《體育館裡的影子少一個》調查篇第一段（16:47–17:48）：無縫承接 hyaku-019-discovery-01-wf-v2 桃園中原文創園區紅磚廣場初暮，維持全套週六便服、髮型、鞋襪、正式器材與脖繫格紋便當包巾的阿魯。無主影子在阿魯威嚇後轉為原地做體育課深蹲並滾動鼓棒，傳單旁更出現體育館場線白粉與打拍子獨立手影；傍晚廣場點燈重測時，沒影子的輪替轉移到高挑的冬月身上，園區工作人員送上「拉拉山神木高中(?)」紀念明信片自然輕觸外縣市暗線。入夜藍調時刻紅磚高牆映出冬月低馬尾與眼鏡輪廓的巨型無主黑影大練體操與空氣貝斯，自然埋入榮格「陰影」與阿德勒「課題分離」4 則高中生短訊提問；隨後 Lv.4 物理干擾升級，黑影衝上舞台拖歪秋雪電吉他袋並掀飛譜頁，阿魯衝上紅磚線暫時穩住對峙。後半由夏風發現販賣機「驚喜熱飲」盲盒抽到熱玉米濃湯，以及收攤熱壓吐司攤「鳳梨起司火腿／滿爆香菜花生」精準擊沉秋雪與春花引爆 side_thread_takeover，眾人坐到長椅熱聊罐底最後三顆玉米粒至尾聲（共 14 張 100% 寫實生活照含 5 張異常照、23 張本人貼圖、背景自然埋入 020/021 遠景微伏筆；事件尚未解決、不解鎖 020）。",
+        "time_relation": "緊接前篇 hyaku-019-discovery-01-wf-v2（週六初暮 16:46 桃園中原文創園區紅磚廣場，無主影子剛撞歪戶外微型小舞台鈸架並掀飛傳單，三人退開半步、阿魯擋在最前面警戒、春花手按住阿魯格紋便當包巾活結）。本篇為同日週六傍晚至入夜 16:47–17:48，四人維持完全相同的週末便服穿搭、髮型、鞋襪、正式樂器與脖繫格紋便當包巾（尚未解開）的阿魯。16:48 阿魯威嚇汪一聲後，無主影子竟沒再砸鈸架，反而停在小舞台邊做起體育課深蹲暖身、還在傳單旁水泥地留下白色體育館場線粉與打拍子的獨立小手影；17:01 暮色投射燈亮起後，四人重測影子竟發現輪替又換人——夏風與秋雪的影子都在，這次輪到高挑的冬月整個人完全沒有影子！17:08 園區工作人員路過關心並遞上紀念明信片與便利貼，自然觸發輕量外縣市暗線（學校名錄查不到「神木高中」，被可愛地寫成「拉拉山神木高中(?)」）。17:15 入夜藍調時刻，紅磚倉庫敞開拱門旁牆面驚見帶著冬月低馬尾與眼鏡輪廓的巨型無主黑影一邊做體操伸展、一邊彈空氣貝斯，自然帶出高中生視角的哲學與心理學輕量提問（榮格「陰影」與阿德勒「課題分離」，僅四則短氣泡不說教不給答案）。17:21 Lv.4 物理干擾再度升級——無主影子衝上地毯把秋雪的黑色電吉他袋拖歪並扯緊背帶、掀飛譜頁！阿魯挺身守在紅磚線邊緣暫時撐住對峙線，春花先安撫眾人退到紅磚線後觀察。17:30 趁著安全對峙等待時，原本想去買熱飲的夏風意外發現後方走廊販賣機的「隨機驚喜熱飲」盲盒按鈕，竟按出一罐熱玉米濃湯；緊接著旁邊收攤前熱壓吐司攤的「鳳梨起司火腿」與「滿爆香菜花生」直接精準擊沉秋雪與春花！無關日常副本徹底接管後半段對話（side_thread_takeover），四人坐到長椅上熱烈吐槽奇葩吐司並集體研究罐底死活倒不出來的最後三顆玉米粒，原來的影子危機完全被暫時晾在遠處舞台上（事件尚未解決，不解鎖 020，留待結局篇入夜後春花解開阿魯便當包巾收尾）。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/b8c9631443a4.webp",
+          "assets/hyaku/9f96184cf828.webp",
+          "assets/hyaku/da8dad65c440.webp",
+          "assets/hyaku/1ac9a795d06d.webp",
+          "assets/hyaku/44c3bfa93e64.webp",
+          "assets/hyaku/b0cce9fb8ab0.webp",
+          "assets/hyaku/5dce2ce07f64.webp",
+          "assets/hyaku/c166652c30ec.webp",
+          "assets/hyaku/ceb71ff99512.webp",
+          "assets/hyaku/28431d60469d.webp",
+          "assets/hyaku/dc754fcb74a1.webp",
+          "assets/hyaku/6caf132cac03.webp",
+          "assets/hyaku/6f0f1305e9d6.webp",
+          "assets/hyaku/2d10a3d71dd7.webp",
+          "assets/hyaku/8c2a6e925254.webp",
+          "assets/hyaku/ee112e5effb6.webp",
+          "assets/hyaku/37a35ff387ca.webp"
+        ],
+        "page_count": 17,
+        "photos": [
+          {
+            "id": "dy_cymbal_rescued_shadow_squats",
+            "src": "assets/hyaku/9d1d07860762.webp"
+          },
+          {
+            "id": "ch_stage_flyer_chalk_footprint_clue",
+            "src": "assets/hyaku/3479965e27b3.webp"
+          },
+          {
+            "id": "ch_dusk_lights_shadow_missing_dy",
+            "src": "assets/hyaku/1307b6b0ce57.webp"
+          },
+          {
+            "id": "xf_dy_reaction_checking_back_selfie",
+            "src": "assets/hyaku/1f288c3f7722.webp"
+          },
+          {
+            "id": "ch_park_postcard_staff_note",
+            "src": "assets/hyaku/2802ae9861be.webp"
+          },
+          {
+            "id": "dy_anomaly_shadow_wall_tall_stretching",
+            "src": "assets/hyaku/573a89492361.webp"
+          },
+          {
+            "id": "qx_anomaly_shadow_tugging_guitar_case",
+            "src": "assets/hyaku/7ef934faf66a.webp"
+          },
+          {
+            "id": "ch_alu_protective_stance_closeup",
+            "src": "assets/hyaku/5cd24c6c40ad.webp"
+          },
+          {
+            "id": "xf_404_standoff_behind_brick_line",
+            "src": "assets/hyaku/71c5a4a76956.webp"
+          },
+          {
+            "id": "xf_vending_machine_mystery_button",
+            "src": "assets/hyaku/4d7c96fcae19.webp"
+          },
+          {
+            "id": "xf_mystery_can_corn_soup_selfie",
+            "src": "assets/hyaku/a5e9250858cf.webp"
+          },
+          {
+            "id": "dy_qx_ch_cursed_menu_reaction",
+            "src": "assets/hyaku/461cc3b997da.webp"
+          },
+          {
+            "id": "qx_bench_hot_drinks_corn_struggle",
+            "src": "assets/hyaku/23cfd3f8ba91.webp"
+          },
+          {
+            "id": "xf_corn_can_bottom_macro",
+            "src": "assets/hyaku/a1b60d15998f.webp"
+          }
+        ],
+        "cover": "assets/hyaku/9d1d07860762.webp"
       }
     ],
     "published_count": 19,
-    "total_chapter_count": 64,
+    "total_chapter_count": 65,
     "total_story_count": 100
   },
   "gallery": {
