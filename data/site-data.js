@@ -5273,7 +5273,7 @@ window.FREQ404_DATA = {
         "summary": "體育課集合時，地上的影子總比人數少一個。沒影子的同學每天不同，而那個被留下的影子會在夜間繼續練習白天的動作。",
         "source_motif": null,
         "timeline": "現在",
-        "status": "in_progress",
+        "status": "resolved",
         "is_visible": true,
         "is_published": true,
         "cover": "assets/hyaku/f4609c2b6e59.webp",
@@ -5475,9 +5475,113 @@ window.FREQ404_DATA = {
               }
             ],
             "cover": "assets/hyaku/9d1d07860762.webp"
+          },
+          {
+            "seq": 66,
+            "scene_id": "hyaku-019-ending-01",
+            "story_number": 19,
+            "story_code": "SMH-019",
+            "stage": "ending",
+            "part": 1,
+            "stage_label": "結局篇①",
+            "summary": "承接 hyaku-019-investigation-01（週六 17:48 桃園中原文創園區），本篇（17:49–18:38）完成 SMH-019《體育館裡的影子少一個》Lv.4 結局篇（resolved=true，ending_mode=alu_unseal_rescue）。秋雪按出驚喜熱飲熱可可後，隨夜幕全黑，無主黑影物理失控升級推倒鈸架、揚起體育館白線粉並跨過紅磚線拉扯冬月貝斯袋；危急時春花主動解開阿魯脖子上的格紋便當包巾，阿魯散發溫潤淡金靈力光暈一步擋災並大聲毒舌說教，點破影子只是當年體育課沒等到「收操解散」口令而把 404 集合試音當成加練，並順口實話掃射全員惹得三人連忙拜託春花重新綁回包巾。四人隨即正式向黑影喊出「原地解散」，黑影禮貌鞠躬後歸位回冬月腳下。隨後自然輕觸「神秘參與」與「存在主義」兩則開放提問、從熱心查公車的吐司攤老闆再度觸及輕量外縣市暗線，並在事件解決後由秋雪拍下嚴格經典構圖的神秘事件簿解鎖 020《雨天借出的制服》（右頁僅印 021 並投出制服衣架雨傘葉影）。結尾依抽籤結果（side_thread_takeover）於園區出口被「台灣街景小物」迷你三角錐與紅塑膠圓凳扭蛋機徹底歪樓接管，全篇 15 張 100% 寫實手機隨拍（含 6 張異常／靈力照）、22 張本人貼圖、預計 17 頁且全無過長氣泡、缺字或斷裂顏文字。",
+            "time_relation": "緊接前篇 hyaku-019-investigation-01（週六傍晚 17:48，桃園中原文創園區藍調入夜，春花剛去幫大家留最後一份不要香菜不要鳳梨的花生起司熱壓吐司、秋雪去按販賣機『驚喜熱飲』、沒影子的人目前仍是冬月、無主黑影暫被繫著便當包巾的阿魯擋在紅磚線對面小舞台邊）。本篇為同日週六入夜 17:49–18:38，四人維持完全相同的週末便服穿搭、髮型、鞋襪與正式樂器。17:49 秋雪一按盲盒按鈕竟直接抽中熱可可，惹得抽到玉米濃湯的夏風當場大喊不公平；就在此刻夜幕完全降臨，無主黑影在燈火下物理干擾升級為 Lv.4 全面失控——推倒鈸架、扯飛樂譜與吉他導線、揚起體育館白線粉，甚至越過紅磚線把冬月白色貝斯袋背帶硬拉向舞台（冬月腳下依然完全無影）。17:57 危急時刻，春花微笑把吐司袋交給秋雪，主動解開阿魯脖子上的格紋便當包巾！封印暫解的阿魯散發溫潤淡金靈力光暈一步擋災，瞬間平息狂風並攔住黑影；同時全場清清楚楚聽見阿魯大聲實話毒舌說教——原來這道被留下的影子並無惡意，只是當年某堂體育課沒聽到『收操、原地解散』口令，才把今天 404 的集合試音當成體育課點名、夜間硬要借影子加練且不准她們提前收拾。阿魯罵完乖乖盤腿低頭挨訓的黑影後，順口把四人練團拍子、和弦、硬扛責任與跟玉米粒吵架全數實話吐槽一遍，嚇得秋雪、冬月、夏風連忙拜託春花快把便當包巾綁回去。18:06 四人理解這場可愛誤會後，正式對黑影完成體育課收操致意並大聲喊出『辛苦了、原地解散！』，黑影禮貌鞠躬後柔和流回冬月腳邊，18:09 重拍確認全員與阿魯影子 100% 歸位，SMH-019 圓滿解決（resolved=true）。隨後自然輕觸『神秘參與』與『存在主義』兩個高中生視角開放提問（四則短氣泡不說教不給標準答案），眾人安心收拾正式樂器、分吃熱騰騰的花生起司吐司與熱可可，並從熱心幫忙查公車的吐司攤老闆口中再度輕量觸及外縣市暗線（查不到神木鎮，以為要轉車去拉拉山神木區）。18:24 秋雪收紀念明信片時發現神秘事件簿悄悄翻開，正式解鎖 020《雨天借出的制服》（嚴格經典構圖：左頁 020 標題與手寫內容、書縫乾燥葉子、右頁僅右上角印 021 空白並投出制服衣架與雨傘的奇妙葉影）。18:31 走到園區入口等車前，夏風被街角奇葩『台灣街景小物』扭蛋機（超擬真迷你三角錐與紅色塑膠圓凳）徹底吸走魂，無關日常副本全面接管結尾（side_thread_takeover），四人開開心心把迷你小三角錐戴到滿臉無語的阿魯頭上並熱烈討論辦桌紅凳與藍色圓凳，將先前的影子與 020 新頁徹底晾在一旁。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/4c4e2d59faf4.webp",
+              "assets/hyaku/1e59dc903efb.webp",
+              "assets/hyaku/10b8d0e1826d.webp",
+              "assets/hyaku/062a816633bf.webp",
+              "assets/hyaku/10282ff6f7e1.webp",
+              "assets/hyaku/c683904db0f8.webp",
+              "assets/hyaku/59bda0a01007.webp",
+              "assets/hyaku/2eb954c7ba25.webp",
+              "assets/hyaku/da15aa475dfa.webp",
+              "assets/hyaku/2bd82ccfc539.webp",
+              "assets/hyaku/f07e98501350.webp",
+              "assets/hyaku/9a63d0bfc6b6.webp",
+              "assets/hyaku/c80184f1d256.webp",
+              "assets/hyaku/6485764ba9a5.webp",
+              "assets/hyaku/2c8a5a30d542.webp",
+              "assets/hyaku/5493b0fd11ef.webp",
+              "assets/hyaku/6cc3c6dadb2e.webp"
+            ],
+            "page_count": 17,
+            "photos": [
+              {
+                "id": "qx_lucky_hot_cocoa_can_selfie",
+                "src": "assets/hyaku/8875962c36c9.webp"
+              },
+              {
+                "id": "dy_anomaly_night_shadow_storm_stage",
+                "src": "assets/hyaku/d31c51b22569.webp"
+              },
+              {
+                "id": "xf_anomaly_shadow_crossing_brick_line",
+                "src": "assets/hyaku/24ad7dbee268.webp"
+              },
+              {
+                "id": "qx_alu_unseal_golden_barrier",
+                "src": "assets/hyaku/77a4cb18905e.webp"
+              },
+              {
+                "id": "dy_anomaly_alu_lecturing_sheepish_shadow",
+                "src": "assets/hyaku/da0b435a64e3.webp"
+              },
+              {
+                "id": "ch_three_girls_begging_retie_cloth",
+                "src": "assets/hyaku/1f481fc0e873.webp"
+              },
+              {
+                "id": "qx_alu_retied_sulking_pout",
+                "src": "assets/hyaku/042bf660044d.webp"
+              },
+              {
+                "id": "ch_anomaly_404_dismissal_salute_shadow_bow",
+                "src": "assets/hyaku/e578ca81ab50.webp"
+              },
+              {
+                "id": "xf_dy_shadow_returned_all_clear",
+                "src": "assets/hyaku/8815ca5b62f2.webp"
+              },
+              {
+                "id": "qx_packing_gear_peaceful_night_plaza",
+                "src": "assets/hyaku/4bae1951b2d3.webp"
+              },
+              {
+                "id": "ch_peanut_toast_cocoa_night_cheers",
+                "src": "assets/hyaku/eff3e8fb6f6f.webp"
+              },
+              {
+                "id": "dy_qx_casebook_open_on_bench",
+                "src": "assets/hyaku/e0912724b7ce.webp"
+              },
+              {
+                "id": "qx_casebook_reveal_020",
+                "src": "assets/hyaku/b842534b17b2.webp"
+              },
+              {
+                "id": "xf_gacha_mini_cone_stool_machine",
+                "src": "assets/hyaku/9cac0b68186c.webp"
+              },
+              {
+                "id": "ch_alu_mini_traffic_cone_hat_bus_stop",
+                "src": "assets/hyaku/08009b1ac8ae.webp"
+              }
+            ],
+            "cover": "assets/hyaku/8875962c36c9.webp"
           }
         ],
-        "total_pages": 32
+        "total_pages": 49
       },
       {
         "number": 20,
@@ -5488,8 +5592,8 @@ window.FREQ404_DATA = {
         "summary": "保健室有一套永遠乾燥的備用制服。穿上它的人會被老師叫成另一個名字，並被催促參加一場數十年前的畢業典禮。",
         "source_motif": null,
         "timeline": "過去→現在",
-        "status": "unrevealed",
-        "is_visible": false,
+        "status": "unlocked",
+        "is_visible": true,
         "is_published": false,
         "cover": "",
         "chapters": [],
@@ -11261,10 +11365,114 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/9d1d07860762.webp"
+      },
+      {
+        "seq": 66,
+        "scene_id": "hyaku-019-ending-01",
+        "story_number": 19,
+        "story_code": "SMH-019",
+        "stage": "ending",
+        "part": 1,
+        "stage_label": "結局篇①",
+        "summary": "承接 hyaku-019-investigation-01（週六 17:48 桃園中原文創園區），本篇（17:49–18:38）完成 SMH-019《體育館裡的影子少一個》Lv.4 結局篇（resolved=true，ending_mode=alu_unseal_rescue）。秋雪按出驚喜熱飲熱可可後，隨夜幕全黑，無主黑影物理失控升級推倒鈸架、揚起體育館白線粉並跨過紅磚線拉扯冬月貝斯袋；危急時春花主動解開阿魯脖子上的格紋便當包巾，阿魯散發溫潤淡金靈力光暈一步擋災並大聲毒舌說教，點破影子只是當年體育課沒等到「收操解散」口令而把 404 集合試音當成加練，並順口實話掃射全員惹得三人連忙拜託春花重新綁回包巾。四人隨即正式向黑影喊出「原地解散」，黑影禮貌鞠躬後歸位回冬月腳下。隨後自然輕觸「神秘參與」與「存在主義」兩則開放提問、從熱心查公車的吐司攤老闆再度觸及輕量外縣市暗線，並在事件解決後由秋雪拍下嚴格經典構圖的神秘事件簿解鎖 020《雨天借出的制服》（右頁僅印 021 並投出制服衣架雨傘葉影）。結尾依抽籤結果（side_thread_takeover）於園區出口被「台灣街景小物」迷你三角錐與紅塑膠圓凳扭蛋機徹底歪樓接管，全篇 15 張 100% 寫實手機隨拍（含 6 張異常／靈力照）、22 張本人貼圖、預計 17 頁且全無過長氣泡、缺字或斷裂顏文字。",
+        "time_relation": "緊接前篇 hyaku-019-investigation-01（週六傍晚 17:48，桃園中原文創園區藍調入夜，春花剛去幫大家留最後一份不要香菜不要鳳梨的花生起司熱壓吐司、秋雪去按販賣機『驚喜熱飲』、沒影子的人目前仍是冬月、無主黑影暫被繫著便當包巾的阿魯擋在紅磚線對面小舞台邊）。本篇為同日週六入夜 17:49–18:38，四人維持完全相同的週末便服穿搭、髮型、鞋襪與正式樂器。17:49 秋雪一按盲盒按鈕竟直接抽中熱可可，惹得抽到玉米濃湯的夏風當場大喊不公平；就在此刻夜幕完全降臨，無主黑影在燈火下物理干擾升級為 Lv.4 全面失控——推倒鈸架、扯飛樂譜與吉他導線、揚起體育館白線粉，甚至越過紅磚線把冬月白色貝斯袋背帶硬拉向舞台（冬月腳下依然完全無影）。17:57 危急時刻，春花微笑把吐司袋交給秋雪，主動解開阿魯脖子上的格紋便當包巾！封印暫解的阿魯散發溫潤淡金靈力光暈一步擋災，瞬間平息狂風並攔住黑影；同時全場清清楚楚聽見阿魯大聲實話毒舌說教——原來這道被留下的影子並無惡意，只是當年某堂體育課沒聽到『收操、原地解散』口令，才把今天 404 的集合試音當成體育課點名、夜間硬要借影子加練且不准她們提前收拾。阿魯罵完乖乖盤腿低頭挨訓的黑影後，順口把四人練團拍子、和弦、硬扛責任與跟玉米粒吵架全數實話吐槽一遍，嚇得秋雪、冬月、夏風連忙拜託春花快把便當包巾綁回去。18:06 四人理解這場可愛誤會後，正式對黑影完成體育課收操致意並大聲喊出『辛苦了、原地解散！』，黑影禮貌鞠躬後柔和流回冬月腳邊，18:09 重拍確認全員與阿魯影子 100% 歸位，SMH-019 圓滿解決（resolved=true）。隨後自然輕觸『神秘參與』與『存在主義』兩個高中生視角開放提問（四則短氣泡不說教不給標準答案），眾人安心收拾正式樂器、分吃熱騰騰的花生起司吐司與熱可可，並從熱心幫忙查公車的吐司攤老闆口中再度輕量觸及外縣市暗線（查不到神木鎮，以為要轉車去拉拉山神木區）。18:24 秋雪收紀念明信片時發現神秘事件簿悄悄翻開，正式解鎖 020《雨天借出的制服》（嚴格經典構圖：左頁 020 標題與手寫內容、書縫乾燥葉子、右頁僅右上角印 021 空白並投出制服衣架與雨傘的奇妙葉影）。18:31 走到園區入口等車前，夏風被街角奇葩『台灣街景小物』扭蛋機（超擬真迷你三角錐與紅色塑膠圓凳）徹底吸走魂，無關日常副本全面接管結尾（side_thread_takeover），四人開開心心把迷你小三角錐戴到滿臉無語的阿魯頭上並熱烈討論辦桌紅凳與藍色圓凳，將先前的影子與 020 新頁徹底晾在一旁。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/4c4e2d59faf4.webp",
+          "assets/hyaku/1e59dc903efb.webp",
+          "assets/hyaku/10b8d0e1826d.webp",
+          "assets/hyaku/062a816633bf.webp",
+          "assets/hyaku/10282ff6f7e1.webp",
+          "assets/hyaku/c683904db0f8.webp",
+          "assets/hyaku/59bda0a01007.webp",
+          "assets/hyaku/2eb954c7ba25.webp",
+          "assets/hyaku/da15aa475dfa.webp",
+          "assets/hyaku/2bd82ccfc539.webp",
+          "assets/hyaku/f07e98501350.webp",
+          "assets/hyaku/9a63d0bfc6b6.webp",
+          "assets/hyaku/c80184f1d256.webp",
+          "assets/hyaku/6485764ba9a5.webp",
+          "assets/hyaku/2c8a5a30d542.webp",
+          "assets/hyaku/5493b0fd11ef.webp",
+          "assets/hyaku/6cc3c6dadb2e.webp"
+        ],
+        "page_count": 17,
+        "photos": [
+          {
+            "id": "qx_lucky_hot_cocoa_can_selfie",
+            "src": "assets/hyaku/8875962c36c9.webp"
+          },
+          {
+            "id": "dy_anomaly_night_shadow_storm_stage",
+            "src": "assets/hyaku/d31c51b22569.webp"
+          },
+          {
+            "id": "xf_anomaly_shadow_crossing_brick_line",
+            "src": "assets/hyaku/24ad7dbee268.webp"
+          },
+          {
+            "id": "qx_alu_unseal_golden_barrier",
+            "src": "assets/hyaku/77a4cb18905e.webp"
+          },
+          {
+            "id": "dy_anomaly_alu_lecturing_sheepish_shadow",
+            "src": "assets/hyaku/da0b435a64e3.webp"
+          },
+          {
+            "id": "ch_three_girls_begging_retie_cloth",
+            "src": "assets/hyaku/1f481fc0e873.webp"
+          },
+          {
+            "id": "qx_alu_retied_sulking_pout",
+            "src": "assets/hyaku/042bf660044d.webp"
+          },
+          {
+            "id": "ch_anomaly_404_dismissal_salute_shadow_bow",
+            "src": "assets/hyaku/e578ca81ab50.webp"
+          },
+          {
+            "id": "xf_dy_shadow_returned_all_clear",
+            "src": "assets/hyaku/8815ca5b62f2.webp"
+          },
+          {
+            "id": "qx_packing_gear_peaceful_night_plaza",
+            "src": "assets/hyaku/4bae1951b2d3.webp"
+          },
+          {
+            "id": "ch_peanut_toast_cocoa_night_cheers",
+            "src": "assets/hyaku/eff3e8fb6f6f.webp"
+          },
+          {
+            "id": "dy_qx_casebook_open_on_bench",
+            "src": "assets/hyaku/e0912724b7ce.webp"
+          },
+          {
+            "id": "qx_casebook_reveal_020",
+            "src": "assets/hyaku/b842534b17b2.webp"
+          },
+          {
+            "id": "xf_gacha_mini_cone_stool_machine",
+            "src": "assets/hyaku/9cac0b68186c.webp"
+          },
+          {
+            "id": "ch_alu_mini_traffic_cone_hat_bus_stop",
+            "src": "assets/hyaku/08009b1ac8ae.webp"
+          }
+        ],
+        "cover": "assets/hyaku/8875962c36c9.webp"
       }
     ],
     "published_count": 19,
-    "total_chapter_count": 65,
+    "total_chapter_count": 66,
     "total_story_count": 100
   },
   "gallery": {
