@@ -5592,12 +5592,114 @@ window.FREQ404_DATA = {
         "summary": "保健室有一套永遠乾燥的備用制服。穿上它的人會被老師叫成另一個名字，並被催促參加一場數十年前的畢業典禮。",
         "source_motif": null,
         "timeline": "過去→現在",
-        "status": "unlocked",
+        "status": "in_progress",
         "is_visible": true,
-        "is_published": false,
-        "cover": "",
-        "chapters": [],
-        "total_pages": 0
+        "is_published": true,
+        "cover": "assets/hyaku/e9690bd8c25f.webp",
+        "chapters": [
+          {
+            "seq": 67,
+            "scene_id": "hyaku-020-discovery-01",
+            "story_number": 20,
+            "story_code": "SMH-020",
+            "stage": "discovery",
+            "part": 1,
+            "stage_label": "發現篇①",
+            "summary": "完成 SMH-020《雨天借出的制服》發現篇第一段場景 JSON 初稿（Lv.1 假日神木鎮日常，鎮上「木音堂樂器行與二樓練團室」，全員換穿全新雨天便服與髮型並承接前篇桃園扭蛋連貫）。夏風雨天傘開花淋濕後陰錯陽差換上除濕機旁永遠乾燥的保健室備用老制服，胸口浮現「720114 周美玲」老繡字、滴水不沾、隔音玻璃倒影顯現數十年前的 75 級畢業典禮禮堂，並被神秘老老師直呼周美玲催促預演、硬塞大紅「畢業生 周美玲」胸花與 75 年紫色油印程序表。劇中自然輕觸「心理投射」與「個體化」四則高中生開放提問，中途安排阿魯便當包巾意外勾鬆引發全場毒舌實話掃射與緊急重新封印；尾聲下樓後依抽籤結果（side_thread_takeover）被櫃檯 35 元彩色卡祖笛徹底歪樓接管。全篇規劃 14 張 100% 寫實手機生活照（含 5 張核心異常照與 2 處 021/022 遠景微伏筆）、25 張已核對本人貼圖與 109 則短訊（每則文字氣泡均不超過 2 行、無斷裂顏文字），預估排版 18 頁，尚未結案、不解鎖 021。",
+            "time_relation": "承接前篇 hyaku-019-ending-01（週六晚間 18:38 桃園中原文創園區出口，四人解決 019《體育館裡的影子少一個》並見證神秘事件簿正式顯現 020《雨天借出的制服》——夏風當場發誓下雨天淋濕也絕不借制服；最後在街角扭蛋機被台灣街景小物徹底歪樓，秋雪掛了迷你橘白三角錐、夏風抽到迷你紅塑膠圓凳，冬月趕在公車來前六分鐘衝去想抽藍色辦桌凳）。本篇為隔天週日下午 13:42–14:46，神木鎮下起傾盆山雨，四人換穿全新的雨天週末便服、攜帶正式樂器（事前預約之鎮上練團室）與脖繫格紋便當包巾的阿魯，相約鎮上的『木音堂樂器行・二樓練團室』練團。13:42 秋雪、冬月與春花帶著阿魯先抵達躲雨，冬月淡定亮出昨晚趕在公車前抽到的其實是『禁止停車』迷你立牌；13:48 遲到的夏風雨傘開花還被路過機車濺濕整件上衣狼狽衝進店裡。看見二樓除濕機旁衣架上掛著一套乾淨筆挺的備用衣物（旁邊貼著老闆去對面買豆花、淋濕先借穿的便利貼），夏風完全沒細看就不顧阿魯狂汪警告直接衝進洗手間換上（中途秋雪順口聊起口袋薄荷糖黏成一塊巨型糖磚的無關小插曲）。13:56 夏風換完出來拍照才赫然發現這竟是衣領印著『保健室備用』的舊款神木高中制服，胸前更憑空浮出藍色老繡字『720114 周美玲』！眾人滴水實測更發現雨水落在白袖口竟顆顆彈開、滴水不沾，完全保持乾燥（Lv.1 異常初現）。14:05 夏風坐上鼓椅時，練團室隔音玻璃倒影中的她胸前竟多出一朵大紅畢業生胸花、身後更映出數十年前的木造大禮堂與『75級 畢業典禮』紅布條！14:10 一名穿著復古短袖襯衫的老老師突然推開練團室門，親切又焦急地直呼夏風『周美玲同學』，催促她別再摸魚、快到大禮堂參加七十五年畢業典禮預演並領全勤獎，塞給她一朵真實的大紅絲帶『畢業生 周美玲』胸花與紫色油印程序表後便匆匆下樓。眾人順著『換件衣服就被叫成別人』自然輕觸『心理投射』與『個體化』的高中生開放提問（四則短訊，不說教不給標準答案）。14:18 練團室地毯上，阿魯脖子上的格紋便當包巾意外勾到吉他架彎鉤鬆脫，封印暫解讓全場清清楚楚聽見阿魯大聲實話譏諷與說教——除了毒舌吐槽夏風昨晚才發誓絕不借制服今天秒破功、點出老制服裡卡著數十年前畢業典禮的執念外，還順口公開處刑冬月抽不到藍凳、秋雪想買第十八片撥片與春花忘帶小肉乾，逼得三人急忙拜託春花把便當包巾綁回去。14:28 眾人下樓詢問剛買豆花回來的樂器行老闆，老闆卻疑惑表示樓下根本沒見過什麼老老師進門。正當 14:30 預演時間已過、眾人還沒決定要不要處理這套制服時，14:35 夏風在櫃檯邊驚見一整罐『彩色卡祖笛 特價 $35』，瞬間引爆無關日常副本全面接管（side_thread_takeover），三人（含還穿著老制服別著紅胸花的夏風與一臉正經的冬月）徹底把畢業典禮拋在腦後，在樂器行合奏起魔性卡祖笛逼得阿魯趴地摀耳，於笑鬧中結束發現篇（事件尚未解決，不解鎖 021）。",
+            "participants": {
+              "on_site": [
+                "qx",
+                "dy",
+                "ch",
+                "xf"
+              ],
+              "remote_chat": []
+            },
+            "open_threads": [],
+            "pages": [
+              "assets/hyaku/8dee7a73720f.webp",
+              "assets/hyaku/cbc2cd389ceb.webp",
+              "assets/hyaku/8e6369c95aa3.webp",
+              "assets/hyaku/5f6caa7a2c34.webp",
+              "assets/hyaku/cb04da31bff3.webp",
+              "assets/hyaku/afa2166896a8.webp",
+              "assets/hyaku/93c1c64399fe.webp",
+              "assets/hyaku/e1dccb67f9a1.webp",
+              "assets/hyaku/f8b8556e9c27.webp",
+              "assets/hyaku/d635cee889b0.webp",
+              "assets/hyaku/8ac393eba3a4.webp",
+              "assets/hyaku/03c87cf348a3.webp",
+              "assets/hyaku/af8352fc3977.webp",
+              "assets/hyaku/971c5aa61c61.webp",
+              "assets/hyaku/25f2ee629ccd.webp",
+              "assets/hyaku/bd810e526fb9.webp",
+              "assets/hyaku/9fa199e11db0.webp",
+              "assets/hyaku/04157c8d042c.webp"
+            ],
+            "page_count": 18,
+            "photos": [
+              {
+                "id": "qx_rainy_music_shop_arrival",
+                "src": "assets/hyaku/e9690bd8c25f.webp"
+              },
+              {
+                "id": "dy_gacha_no_parking_keychain_closeup",
+                "src": "assets/hyaku/5f57c58e77c8.webp"
+              },
+              {
+                "id": "xf_soaked_flipped_umbrella_selfie",
+                "src": "assets/hyaku/98ca3af4d510.webp"
+              },
+              {
+                "id": "ch_studio_rack_spare_uniform_candid",
+                "src": "assets/hyaku/67ce1fda491d.webp"
+              },
+              {
+                "id": "xf_changed_into_spare_uniform_selfie",
+                "src": "assets/hyaku/aa38cef9d014.webp"
+              },
+              {
+                "id": "qx_anomaly_uniform_water_repel_closeup",
+                "src": "assets/hyaku/e729610bf035.webp"
+              },
+              {
+                "id": "dy_anomaly_studio_glass_auditorium_reflection",
+                "src": "assets/hyaku/bf8e74274d3c.webp"
+              },
+              {
+                "id": "ch_anomaly_hallway_teacher_corsage_handover",
+                "src": "assets/hyaku/42dc35921d57.webp"
+              },
+              {
+                "id": "xf_anomaly_corsage_program_snare_drum",
+                "src": "assets/hyaku/ef641de46d2f.webp"
+              },
+              {
+                "id": "qx_alu_cloth_snagged_unsealed_lecture",
+                "src": "assets/hyaku/08dafea6b4d4.webp"
+              },
+              {
+                "id": "ch_alu_retied_sulking_by_drum",
+                "src": "assets/hyaku/927f003d02d0.webp"
+              },
+              {
+                "id": "dy_downstairs_shop_uncle_confused_counter",
+                "src": "assets/hyaku/cfc382704e3f.webp"
+              },
+              {
+                "id": "xf_music_shop_kazoo_jar_discovery",
+                "src": "assets/hyaku/1a09df4466d2.webp"
+              },
+              {
+                "id": "ch_404_kazoo_jam_alu_despair_finale",
+                "src": "assets/hyaku/b7b9b535f366.webp"
+              }
+            ],
+            "cover": "assets/hyaku/e9690bd8c25f.webp"
+          }
+        ],
+        "total_pages": 18
       },
       {
         "number": 21,
@@ -11469,10 +11571,111 @@ window.FREQ404_DATA = {
           }
         ],
         "cover": "assets/hyaku/8875962c36c9.webp"
+      },
+      {
+        "seq": 67,
+        "scene_id": "hyaku-020-discovery-01",
+        "story_number": 20,
+        "story_code": "SMH-020",
+        "stage": "discovery",
+        "part": 1,
+        "stage_label": "發現篇①",
+        "summary": "完成 SMH-020《雨天借出的制服》發現篇第一段場景 JSON 初稿（Lv.1 假日神木鎮日常，鎮上「木音堂樂器行與二樓練團室」，全員換穿全新雨天便服與髮型並承接前篇桃園扭蛋連貫）。夏風雨天傘開花淋濕後陰錯陽差換上除濕機旁永遠乾燥的保健室備用老制服，胸口浮現「720114 周美玲」老繡字、滴水不沾、隔音玻璃倒影顯現數十年前的 75 級畢業典禮禮堂，並被神秘老老師直呼周美玲催促預演、硬塞大紅「畢業生 周美玲」胸花與 75 年紫色油印程序表。劇中自然輕觸「心理投射」與「個體化」四則高中生開放提問，中途安排阿魯便當包巾意外勾鬆引發全場毒舌實話掃射與緊急重新封印；尾聲下樓後依抽籤結果（side_thread_takeover）被櫃檯 35 元彩色卡祖笛徹底歪樓接管。全篇規劃 14 張 100% 寫實手機生活照（含 5 張核心異常照與 2 處 021/022 遠景微伏筆）、25 張已核對本人貼圖與 109 則短訊（每則文字氣泡均不超過 2 行、無斷裂顏文字），預估排版 18 頁，尚未結案、不解鎖 021。",
+        "time_relation": "承接前篇 hyaku-019-ending-01（週六晚間 18:38 桃園中原文創園區出口，四人解決 019《體育館裡的影子少一個》並見證神秘事件簿正式顯現 020《雨天借出的制服》——夏風當場發誓下雨天淋濕也絕不借制服；最後在街角扭蛋機被台灣街景小物徹底歪樓，秋雪掛了迷你橘白三角錐、夏風抽到迷你紅塑膠圓凳，冬月趕在公車來前六分鐘衝去想抽藍色辦桌凳）。本篇為隔天週日下午 13:42–14:46，神木鎮下起傾盆山雨，四人換穿全新的雨天週末便服、攜帶正式樂器（事前預約之鎮上練團室）與脖繫格紋便當包巾的阿魯，相約鎮上的『木音堂樂器行・二樓練團室』練團。13:42 秋雪、冬月與春花帶著阿魯先抵達躲雨，冬月淡定亮出昨晚趕在公車前抽到的其實是『禁止停車』迷你立牌；13:48 遲到的夏風雨傘開花還被路過機車濺濕整件上衣狼狽衝進店裡。看見二樓除濕機旁衣架上掛著一套乾淨筆挺的備用衣物（旁邊貼著老闆去對面買豆花、淋濕先借穿的便利貼），夏風完全沒細看就不顧阿魯狂汪警告直接衝進洗手間換上（中途秋雪順口聊起口袋薄荷糖黏成一塊巨型糖磚的無關小插曲）。13:56 夏風換完出來拍照才赫然發現這竟是衣領印著『保健室備用』的舊款神木高中制服，胸前更憑空浮出藍色老繡字『720114 周美玲』！眾人滴水實測更發現雨水落在白袖口竟顆顆彈開、滴水不沾，完全保持乾燥（Lv.1 異常初現）。14:05 夏風坐上鼓椅時，練團室隔音玻璃倒影中的她胸前竟多出一朵大紅畢業生胸花、身後更映出數十年前的木造大禮堂與『75級 畢業典禮』紅布條！14:10 一名穿著復古短袖襯衫的老老師突然推開練團室門，親切又焦急地直呼夏風『周美玲同學』，催促她別再摸魚、快到大禮堂參加七十五年畢業典禮預演並領全勤獎，塞給她一朵真實的大紅絲帶『畢業生 周美玲』胸花與紫色油印程序表後便匆匆下樓。眾人順著『換件衣服就被叫成別人』自然輕觸『心理投射』與『個體化』的高中生開放提問（四則短訊，不說教不給標準答案）。14:18 練團室地毯上，阿魯脖子上的格紋便當包巾意外勾到吉他架彎鉤鬆脫，封印暫解讓全場清清楚楚聽見阿魯大聲實話譏諷與說教——除了毒舌吐槽夏風昨晚才發誓絕不借制服今天秒破功、點出老制服裡卡著數十年前畢業典禮的執念外，還順口公開處刑冬月抽不到藍凳、秋雪想買第十八片撥片與春花忘帶小肉乾，逼得三人急忙拜託春花把便當包巾綁回去。14:28 眾人下樓詢問剛買豆花回來的樂器行老闆，老闆卻疑惑表示樓下根本沒見過什麼老老師進門。正當 14:30 預演時間已過、眾人還沒決定要不要處理這套制服時，14:35 夏風在櫃檯邊驚見一整罐『彩色卡祖笛 特價 $35』，瞬間引爆無關日常副本全面接管（side_thread_takeover），三人（含還穿著老制服別著紅胸花的夏風與一臉正經的冬月）徹底把畢業典禮拋在腦後，在樂器行合奏起魔性卡祖笛逼得阿魯趴地摀耳，於笑鬧中結束發現篇（事件尚未解決，不解鎖 021）。",
+        "participants": {
+          "on_site": [
+            "qx",
+            "dy",
+            "ch",
+            "xf"
+          ],
+          "remote_chat": []
+        },
+        "open_threads": [],
+        "pages": [
+          "assets/hyaku/8dee7a73720f.webp",
+          "assets/hyaku/cbc2cd389ceb.webp",
+          "assets/hyaku/8e6369c95aa3.webp",
+          "assets/hyaku/5f6caa7a2c34.webp",
+          "assets/hyaku/cb04da31bff3.webp",
+          "assets/hyaku/afa2166896a8.webp",
+          "assets/hyaku/93c1c64399fe.webp",
+          "assets/hyaku/e1dccb67f9a1.webp",
+          "assets/hyaku/f8b8556e9c27.webp",
+          "assets/hyaku/d635cee889b0.webp",
+          "assets/hyaku/8ac393eba3a4.webp",
+          "assets/hyaku/03c87cf348a3.webp",
+          "assets/hyaku/af8352fc3977.webp",
+          "assets/hyaku/971c5aa61c61.webp",
+          "assets/hyaku/25f2ee629ccd.webp",
+          "assets/hyaku/bd810e526fb9.webp",
+          "assets/hyaku/9fa199e11db0.webp",
+          "assets/hyaku/04157c8d042c.webp"
+        ],
+        "page_count": 18,
+        "photos": [
+          {
+            "id": "qx_rainy_music_shop_arrival",
+            "src": "assets/hyaku/e9690bd8c25f.webp"
+          },
+          {
+            "id": "dy_gacha_no_parking_keychain_closeup",
+            "src": "assets/hyaku/5f57c58e77c8.webp"
+          },
+          {
+            "id": "xf_soaked_flipped_umbrella_selfie",
+            "src": "assets/hyaku/98ca3af4d510.webp"
+          },
+          {
+            "id": "ch_studio_rack_spare_uniform_candid",
+            "src": "assets/hyaku/67ce1fda491d.webp"
+          },
+          {
+            "id": "xf_changed_into_spare_uniform_selfie",
+            "src": "assets/hyaku/aa38cef9d014.webp"
+          },
+          {
+            "id": "qx_anomaly_uniform_water_repel_closeup",
+            "src": "assets/hyaku/e729610bf035.webp"
+          },
+          {
+            "id": "dy_anomaly_studio_glass_auditorium_reflection",
+            "src": "assets/hyaku/bf8e74274d3c.webp"
+          },
+          {
+            "id": "ch_anomaly_hallway_teacher_corsage_handover",
+            "src": "assets/hyaku/42dc35921d57.webp"
+          },
+          {
+            "id": "xf_anomaly_corsage_program_snare_drum",
+            "src": "assets/hyaku/ef641de46d2f.webp"
+          },
+          {
+            "id": "qx_alu_cloth_snagged_unsealed_lecture",
+            "src": "assets/hyaku/08dafea6b4d4.webp"
+          },
+          {
+            "id": "ch_alu_retied_sulking_by_drum",
+            "src": "assets/hyaku/927f003d02d0.webp"
+          },
+          {
+            "id": "dy_downstairs_shop_uncle_confused_counter",
+            "src": "assets/hyaku/cfc382704e3f.webp"
+          },
+          {
+            "id": "xf_music_shop_kazoo_jar_discovery",
+            "src": "assets/hyaku/1a09df4466d2.webp"
+          },
+          {
+            "id": "ch_404_kazoo_jam_alu_despair_finale",
+            "src": "assets/hyaku/b7b9b535f366.webp"
+          }
+        ],
+        "cover": "assets/hyaku/e9690bd8c25f.webp"
       }
     ],
-    "published_count": 19,
-    "total_chapter_count": 66,
+    "published_count": 20,
+    "total_chapter_count": 67,
     "total_story_count": 100
   },
   "gallery": {
